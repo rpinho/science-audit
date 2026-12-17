@@ -1,0 +1,129 @@
+{
+ "identifier_db_counts": {
+  "dois": 19606,
+  "pmcids": 14204,
+  "pmids": 12076,
+  "titles": 7773,
+  "openalex_ids": 7802,
+  "paper_keys": 8521,
+  "filenames": 9540,
+  "pids": 7802,
+  "packet_tokens": 719,
+  "author_full_names": 9950,
+  "author_surnames": 7139
+ },
+ "article_xml_parsed": 719,
+ "reviewed_papers": 719,
+ "surname_word_allowlist_method_eponyms": [
+  "Bonferroni",
+  "Clopper",
+  "Cohen",
+  "Horvitz",
+  "Pearson",
+  "Thompson",
+  "Wilson"
+ ],
+ "files": {
+  "FINAL_REPORT_A2_A3_PYRAMID.md": {
+   "sha256": "4b1725d3172d567ed9c61f8e535ed3a75e387a08f4556bb52c46e154be5b8b8f",
+   "leak_counts": {},
+   "total": 0,
+   "surname_word_matches_count": 4
+  },
+  "results/final_summary_a2_a3.json": {
+   "sha256": "5eb6b2f62ebb727fb0180ff65afaadd7a3d5781840ece3c010286748ce1cba82",
+   "leak_counts": {},
+   "total": 0,
+   "surname_word_matches_count": 0
+  },
+  "referee/REFEREE_R1_CODEX.md": {
+   "sha256": "1e2d21829f3bb2404ca9c329550605c163e20a53c5c5db18d1eee7ec03d9740c",
+   "leak_counts": {},
+   "total": 0,
+   "surname_word_matches_count": 0
+  },
+  "referee/RESPONSE_R1.md": {
+   "sha256": "2f3f4d0858a9189dcc5c21ea895c66a79850e57be5bc6afaac9bcf1fe42c8fe1",
+   "leak_counts": {},
+   "total": 0,
+   "surname_word_matches_count": 2
+  },
+  "referee/REFEREE_R2_CODEX.md": {
+   "sha256": "c5459198fddb45537feeaeb6c69d7d43a1e3e515806e90bf2b2a45b7fc138f19",
+   "leak_counts": {},
+   "total": 0,
+   "surname_word_matches_count": 0
+  }
+ },
+ "positive_controls": {
+  "FINAL_REPORT_A2_A3_PYRAMID.md": {
+   "dois": true,
+   "pmcids": true,
+   "pmids": true,
+   "titles": true,
+   "openalex_ids": true,
+   "paper_keys": true,
+   "filenames": true,
+   "pids": true,
+   "packet_tokens": true,
+   "author_full_names": true,
+   "author_surnames": true
+  },
+  "results/final_summary_a2_a3.json": {
+   "dois": true,
+   "pmcids": true,
+   "pmids": true,
+   "titles": true,
+   "openalex_ids": true,
+   "paper_keys": true,
+   "filenames": true,
+   "pids": true,
+   "packet_tokens": true,
+   "author_full_names": true,
+   "author_surnames": true
+  },
+  "referee/REFEREE_R1_CODEX.md": {
+   "dois": true,
+   "pmcids": true,
+   "pmids": true,
+   "titles": true,
+   "openalex_ids": true,
+   "paper_keys": true,
+   "filenames": true,
+   "pids": true,
+   "packet_tokens": true,
+   "author_full_names": true,
+   "author_surnames": true
+  },
+  "referee/RESPONSE_R1.md": {
+   "dois": true,
+   "pmcids": true,
+   "pmids": true,
+   "titles": true,
+   "openalex_ids": true,
+   "paper_keys": true,
+   "filenames": true,
+   "pids": true,
+   "packet_tokens": true,
+   "author_full_names": true,
+   "author_surnames": true
+  },
+  "referee/REFEREE_R2_CODEX.md": {
+   "dois": true,
+   "pmcids": true,
+   "pmids": true,
+   "titles": true,
+   "openalex_ids": true,
+   "paper_keys": true,
+   "filenames": true,
+   "pids": true,
+   "packet_tokens": true,
+   "author_full_names": true,
+   "author_surnames": true
+  }
+ },
+ "total_leaks": 0,
+ "positive_controls_all_detected": true,
+ "privacy_gate_pass": true,
+ "scanner_sha256": "2a6e195348ed907fc4b85ff77916592de435d3cbdb8d7dc5eb0c83e46df16349"
+}

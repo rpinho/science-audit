@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 
-**Repository:** <https://github.com/rpinho/conclusion-impact-pyramid-2026>  
+**Repository:** <https://github.com/rpinho/science-audit>\
 **Zenodo Concept DOI (all versions):** <https://doi.org/10.5281/zenodo.25312212>  
 **Zenodo v4.0.0 DOI:** <https://doi.org/10.5281/zenodo.25336936> (v3.0.0: <https://doi.org/10.5281/zenodo.25330577>; v2.0.0: <https://doi.org/10.5281/zenodo.25313693>; v1.0.0: <https://doi.org/10.5281/zenodo.25312213>)  
 **Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))
@@ -17,6 +17,10 @@ This is unrefereed open-science work directed by me and executed with AI agents 
 ## Method in One Sentence
 
 I classified confirmed discrepancies across two probability-sampled corpus audits and four public third-party sleuth datasets under an operational four-tier consequence rubric ([`RUBRIC.md`](RUBRIC.md)) and had an independent cross-model blind AI referee audit every cohort.
+
+## v5.0.0 Update
+
+Release `v5.0.0` adds a [spreadsheet source-data audit of eLife, PLOS, Science, PNAS, and Cell Press](science_pnas_cell_elife_plos_pyramid/). Among the assembled scannable papers, the estimated share with a confirmed discrepancy was **54.0%** for eLife + PLOS (N = 1,000) and **39.1%** for Science + PNAS + Cell Press (N = 400). The trigger-qualified estimates were **40.7%** and **33.3%**. A recheck of the ten nominated papers demonstrated a change in a primary comparison for 5 of 9 eLife/PLOS nominees and 0 of 1 Science/PNAS/Cell Press nominees. The [release README](science_pnas_cell_elife_plos_pyramid/README.md) details Amendment 01, reviewer agreement, the aggregate results, and the independent Codex referee's Round 2 **ACCEPT** decision.
 
 ## v4.0.0 Update (Dec 17, 2026)
 
@@ -100,6 +104,7 @@ This synthesis builds on two released parent audits (neither private paper cohor
 
 ## Repository Contents
 
+- [`science_pnas_cell_elife_plos_pyramid/`](science_pnas_cell_elife_plos_pyramid/) contains the **v5.0.0** spreadsheet source-data audit, aggregate results, privacy receipt, publication figure, and two rounds of AI referee review.
 - [`RUBRIC.md`](RUBRIC.md): Frozen four-tier consequence rubric (`TIER_1`, `TIER_2`, `TIER_3`, `TIER_U`) and tie-break rules.
 - [`reports/CONCLUSION_IMPACT_REPORT.md`](reports/CONCLUSION_IMPACT_REPORT.md): *Nature* Portfolio 82-paper impact report (maps to [`results/nature_impact_summary.json`](results/nature_impact_summary.json)).
 - [`reports/RCT_CONCLUSION_IMPACT_REPORT.md`](reports/RCT_CONCLUSION_IMPACT_REPORT.md): Clinical Trials 92-paper impact report (maps to [`results/rct_impact_summary.json`](results/rct_impact_summary.json)).
