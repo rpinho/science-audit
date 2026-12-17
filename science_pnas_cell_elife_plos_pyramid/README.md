@@ -1,5 +1,7 @@
 # Spreadsheet source-data audit of eLife, PLOS, Science, PNAS, and Cell Press
 
+[![v5.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25349464.svg)](https://doi.org/10.5281/zenodo.25349464)
+
 This audit asked how often a paper's deposited spreadsheets contained a discrepancy and how often correcting one changed a primary comparison. The assembled cohorts contained 1,000 papers from eLife and PLOS and 400 from Science, PNAS, and Cell Press. Each paper had at least one scannable workbook. eLife and PLOS used publisher and same-version PubMed Central retrieval routes. The other cohort required a matching public PubMed Central deposit. Estimates describe these assembled cohorts and their available deposits.
 
 | Paper-level estimate | eLife + PLOS (N = 1,000) | Science + PNAS + Cell Press (N = 400) |
@@ -77,3 +79,7 @@ The primary-comparison sensitivity assumes a 0.05 decision threshold for one eLi
 - [Final privacy receipt with per-file positive controls](results/privacy_scan_final.json)
 - [Round 1 referee report](referee/REFEREE_R1_CODEX.md), [author response](referee/RESPONSE_R1.md), and [Round 2 acceptance](referee/REFEREE_R2_CODEX.md)
 - [Publication figure](figures/science_pnas_cell_elife_plos_pyramid.png)
+
+## Citation
+
+Pinho, R. (2026). *The Conclusion-Impact Pyramid: Spreadsheet Source-Data Audit of eLife, PLOS, Science, PNAS, and Cell Press* (v5.0.0). Zenodo. [10.5281/zenodo.25349464](https://doi.org/10.5281/zenodo.25349464)

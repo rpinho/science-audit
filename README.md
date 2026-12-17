@@ -1,6 +1,7 @@
 # The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
+[![v5.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25349464.svg)](https://doi.org/10.5281/zenodo.25349464)
 [![v4.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25336936.svg)](https://doi.org/10.5281/zenodo.25336936)
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
@@ -21,6 +22,8 @@ I classified confirmed discrepancies across two probability-sampled corpus audit
 ## v5.0.0 Update
 
 Release `v5.0.0` adds a [spreadsheet source-data audit of eLife, PLOS, Science, PNAS, and Cell Press](science_pnas_cell_elife_plos_pyramid/). Among the assembled scannable papers, the estimated share with a confirmed discrepancy was **54.0%** for eLife + PLOS (N = 1,000) and **39.1%** for Science + PNAS + Cell Press (N = 400). The trigger-qualified estimates were **40.7%** and **33.3%**. A recheck of the ten nominated papers demonstrated a change in a primary comparison for 5 of 9 eLife/PLOS nominees and 0 of 1 Science/PNAS/Cell Press nominees. The [release README](science_pnas_cell_elife_plos_pyramid/README.md) details Amendment 01, reviewer agreement, the aggregate results, and the independent Codex referee's Round 2 **ACCEPT** decision.
+
+Pinho, R. (2026). *The Conclusion-Impact Pyramid: Spreadsheet Source-Data Audit of eLife, PLOS, Science, PNAS, and Cell Press* (v5.0.0). Zenodo. [10.5281/zenodo.25349464](https://doi.org/10.5281/zenodo.25349464)
 
 ## v4.0.0 Update (Dec 17, 2026)
 
