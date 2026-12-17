@@ -6,7 +6,7 @@ authors:
   - family-names: Pinho
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
-version: "2.0.0"
+version: "3.0.0"
 date-released: "2026-12-17"
 license:
   - CC-BY-4.0
@@ -30,8 +30,11 @@ abstract: >-
   Audit Science page 1 outcome filter, and Blacklight/Metascience Observatory RNG cases).
   Confirmed discrepancies were graded on a four-tier consequence rubric (Tier 1 cosmetic/display,
   Tier 2 secondary/control, Tier 3 primary conclusion/endpoint affected, Tier U unassessable)
-  and checked by cross-model blind AI referees (Claude and Codex). In the unfiltered corpus
-  audits, 10-21% of papers carry a verified error while 0.5-2.5% have one touching primary
-  evidence for a headline claim. The analysis and blind referee checks were executed by AI
-  agents under Ricardo Pinho's direction; not peer-reviewed. Zero private cohort identifiers
-  are published.
+  and checked by cross-model blind AI referees (Claude and Codex). Release v2.0.0 added the
+  Arm B BMJ/Lancet OA Medical Pyramid and expanded n=30 random-sample audits of Blacklight
+  Science RNG and Simmons Research/009. Release v3.0.0 adds a two-phase Oncology (N=1,000;
+  613 checkable) and Alzheimer's/dementia (N=837; 520 checkable) clinical-trial audit
+  comparing regex-only checks (27.3%/20.9%) against full dual-AI blind reads (69.0%/61.6%;
+  conclusion-changing Tier 3a 3.3%/0.9%). The analysis and blind referee checks were executed
+  by AI agents under Ricardo Pinho's direction; not peer-reviewed. Zero private cohort
+  identifiers are published.

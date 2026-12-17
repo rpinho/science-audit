@@ -1,0 +1,28 @@
+{
+ "date_utc": "2026-12-17T13:06:12Z",
+ "per_year": {
+  "oncology_2020": 1681,
+  "oncology_2021": 2005,
+  "oncology_2022": 2111,
+  "oncology_2023": 1977,
+  "oncology_2024": 2073,
+  "oncology_2025": 2677,
+  "oncology_2026": 2347,
+  "alzheimers_2020": 83,
+  "alzheimers_2021": 123,
+  "alzheimers_2022": 132,
+  "alzheimers_2023": 101,
+  "alzheimers_2024": 117,
+  "alzheimers_2025": 206,
+  "alzheimers_2026": 165
+ },
+ "intersection_dropped": 10,
+ "oncology": {
+  "pmids_after_intersection_drop": 13642,
+  "mapped_to_pmcid": 13642
+ },
+ "alzheimers": {
+  "pmids_after_intersection_drop": 858,
+  "mapped_to_pmcid": 858
+ }
+}

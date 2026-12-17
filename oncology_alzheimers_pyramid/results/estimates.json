@@ -1,0 +1,2036 @@
+{
+ "note": "All prevalences are floors, not ceilings: they count only printed contradictions the frozen checks and the bounded reviewer scan can see.",
+ "cohorts": {
+  "oncology": {
+   "N_analysis_set": 1000,
+   "N_checkable": 613,
+   "strata_N": {
+    "F1_PCT": 148,
+    "F2_SUM": 17,
+    "F3_STAT": 18,
+    "U_UNFLAGGED": 430
+   },
+   "strata_n": {
+    "F1_PCT": 37,
+    "F2_SUM": 11,
+    "F3_STAT": 12,
+    "U_UNFLAGGED": 50
+   },
+   "estimates": {
+    "any_confirmed_KPI": {
+     "point": 0.690331,
+     "point_pct": 69.03,
+     "n_hat_papers": 423.17,
+     "se": 0.046589,
+     "kish_n_eff": 98.5,
+     "wilson95": [
+      0.593319,
+      0.773052
+     ],
+     "clopper_pearson95": [
+      0.5892,
+      0.779657
+     ],
+     "bootstrap95": [
+      0.590209,
+      0.785778
+     ],
+     "bootstrap95_jeffreys": [
+      0.585777,
+      0.778006
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 37,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.9051,
+        1.0
+       ]
+      },
+      "F2_SUM": {
+       "k": 6,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.2338,
+        0.8325
+       ]
+      },
+      "F3_STAT": {
+       "k": 11,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.6152,
+        0.9979
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 29,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.4321,
+        0.7181
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 42.32,
+      "bootstrap95": [
+       0.361798,
+       0.481682
+      ],
+      "wilson95": [
+       0.363705,
+       0.473881
+      ]
+     }
+    },
+    "tier_1": {
+     "point": 0.329423,
+     "point_pct": 32.94,
+     "n_hat_papers": 201.94,
+     "se": 0.044865,
+     "kish_n_eff": 109.7,
+     "wilson95": [
+      0.248566,
+      0.421818
+     ],
+     "clopper_pearson95": [
+      0.242682,
+      0.425632
+     ],
+     "bootstrap95": [
+      0.238036,
+      0.424563
+     ],
+     "bootstrap95_jeffreys": [
+      0.243811,
+      0.430297
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 21,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.3949,
+        0.729
+       ]
+      },
+      "F2_SUM": {
+       "k": 3,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.0602,
+        0.6097
+       ]
+      },
+      "F3_STAT": {
+       "k": 1,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.0021,
+        0.3848
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 13,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.1463,
+        0.4034
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 20.19,
+      "bootstrap95": [
+       0.145916,
+       0.260257
+      ],
+      "wilson95": [
+       0.152371,
+       0.258574
+      ]
+     }
+    },
+    "tier_2": {
+     "point": 0.208646,
+     "point_pct": 20.86,
+     "n_hat_papers": 127.9,
+     "se": 0.039442,
+     "kish_n_eff": 106.1,
+     "wilson95": [
+      0.142201,
+      0.295446
+     ],
+     "clopper_pearson95": [
+      0.135838,
+      0.298342
+     ],
+     "bootstrap95": [
+      0.129394,
+      0.295016
+     ],
+     "bootstrap95_jeffreys": [
+      0.140152,
+      0.305245
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 10,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.1379,
+        0.4412
+       ]
+      },
+      "F2_SUM": {
+       "k": 0,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.0,
+        0.2849
+       ]
+      },
+      "F3_STAT": {
+       "k": 7,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.2767,
+        0.8483
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 9,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.0858,
+        0.3144
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 12.79,
+      "bootstrap95": [
+       0.079319,
+       0.180845
+      ],
+      "wilson95": [
+       0.087169,
+       0.181108
+      ]
+     }
+    },
+    "tier_3": {
+     "point": 0.138232,
+     "point_pct": 13.82,
+     "n_hat_papers": 84.74,
+     "se": 0.033353,
+     "kish_n_eff": 107.1,
+     "wilson95": [
+      0.085322,
+      0.216199
+     ],
+     "clopper_pearson95": [
+      0.079139,
+      0.21835
+     ],
+     "bootstrap95": [
+      0.073367,
+      0.212869
+     ],
+     "bootstrap95_jeffreys": [
+      0.083864,
+      0.225561
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 6,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.0619,
+        0.3201
+       ]
+      },
+      "F2_SUM": {
+       "k": 3,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.0602,
+        0.6097
+       ]
+      },
+      "F3_STAT": {
+       "k": 3,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.0549,
+        0.5719
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 6,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.0453,
+        0.2431
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 8.47,
+      "bootstrap95": [
+       0.044974,
+       0.130488
+      ],
+      "wilson95": [
+       0.052302,
+       0.13253
+      ]
+     }
+    },
+    "tier_U": {
+     "point": 0.014029,
+     "point_pct": 1.4,
+     "n_hat_papers": 8.6,
+     "se": 0.013189,
+     "kish_n_eff": 79.5,
+     "wilson95": [
+      0.002676,
+      0.070169
+     ],
+     "clopper_pearson95": [
+      0.000493,
+      0.070478
+     ],
+     "bootstrap95": [
+      0.0,
+      0.043167
+     ],
+     "bootstrap95_jeffreys": [
+      0.004346,
+      0.068159
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 0,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.0,
+        0.0949
+       ]
+      },
+      "F2_SUM": {
+       "k": 0,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.0,
+        0.2849
+       ]
+      },
+      "F3_STAT": {
+       "k": 0,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.0,
+        0.2646
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 1,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.0005,
+        0.1065
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 0.86,
+      "bootstrap95": [
+       0.0,
+       0.026461
+      ],
+      "wilson95": [
+       0.00164,
+       0.043013
+      ]
+     }
+    },
+    "tier_3a": {
+     "point": 0.032938,
+     "point_pct": 3.29,
+     "n_hat_papers": 20.19,
+     "se": 0.014656,
+     "kish_n_eff": 148.3,
+     "wilson95": [
+      0.014016,
+      0.075447
+     ],
+     "clopper_pearson95": [
+      0.010598,
+      0.075868
+     ],
+     "bootstrap95": [
+      0.007613,
+      0.069305
+     ],
+     "bootstrap95_jeffreys": [
+      0.017495,
+      0.088443
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 1,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.0007,
+        0.1416
+       ]
+      },
+      "F2_SUM": {
+       "k": 2,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.0228,
+        0.5178
+       ]
+      },
+      "F3_STAT": {
+       "k": 3,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.0549,
+        0.5719
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 1,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.0005,
+        0.1065
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 2.02,
+      "bootstrap95": [
+       0.004667,
+       0.042484
+      ],
+      "wilson95": [
+       0.008592,
+       0.046249
+      ]
+     }
+    },
+    "tier_3b_only": {
+     "point": 0.105294,
+     "point_pct": 10.53,
+     "n_hat_papers": 64.55,
+     "se": 0.030706,
+     "kish_n_eff": 99.9,
+     "wilson95": [
+      0.059068,
+      0.180747
+     ],
+     "clopper_pearson95": [
+      0.052778,
+      0.182676
+     ],
+     "bootstrap95": [
+      0.046518,
+      0.174753
+     ],
+     "bootstrap95_jeffreys": [
+      0.059033,
+      0.189155
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 5,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.0454,
+        0.2877
+       ]
+      },
+      "F2_SUM": {
+       "k": 1,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.0023,
+        0.4128
+       ]
+      },
+      "F3_STAT": {
+       "k": 0,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.0,
+        0.2646
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 5,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.0333,
+        0.2181
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 6.45,
+      "bootstrap95": [
+       0.028516,
+       0.107124
+      ],
+      "wilson95": [
+       0.036209,
+       0.110798
+      ]
+     }
+    },
+    "tier_2_or_3": {
+     "point": 0.346878,
+     "point_pct": 34.69,
+     "n_hat_papers": 212.64,
+     "se": 0.046591,
+     "kish_n_eff": 104.4,
+     "wilson95": [
+      0.262469,
+      0.442159
+     ],
+     "clopper_pearson95": [
+      0.256365,
+      0.446329
+     ],
+     "bootstrap95": [
+      0.248867,
+      0.445905
+     ],
+     "bootstrap95_jeffreys": [
+      0.256513,
+      0.449418
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 16,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.271,
+        0.6051
+       ]
+      },
+      "F2_SUM": {
+       "k": 3,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.0602,
+        0.6097
+       ]
+      },
+      "F3_STAT": {
+       "k": 10,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.5159,
+        0.9791
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 15,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.1786,
+        0.4461
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 21.26,
+      "bootstrap95": [
+       0.152556,
+       0.27334
+      ],
+      "wilson95": [
+       0.160894,
+       0.271043
+      ]
+     }
+    },
+    "touches_primary_or_headline": {
+     "point": 0.488863,
+     "point_pct": 48.89,
+     "n_hat_papers": 299.67,
+     "se": 0.050308,
+     "kish_n_eff": 98.7,
+     "wilson95": [
+      0.39254,
+      0.586019
+     ],
+     "clopper_pearson95": [
+      0.386883,
+      0.591528
+     ],
+     "bootstrap95": [
+      0.383894,
+      0.595703
+     ],
+     "bootstrap95_jeffreys": [
+      0.385956,
+      0.592349
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 18,
+       "n": 37,
+       "N": 148,
+       "cp95": [
+        0.3192,
+        0.656
+       ]
+      },
+      "F2_SUM": {
+       "k": 6,
+       "n": 11,
+       "N": 17,
+       "cp95": [
+        0.2338,
+        0.8325
+       ]
+      },
+      "F3_STAT": {
+       "k": 8,
+       "n": 12,
+       "N": 18,
+       "cp95": [
+        0.3489,
+        0.9008
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 24,
+       "n": 50,
+       "N": 430,
+       "cp95": [
+        0.3366,
+        0.6258
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 29.97,
+      "bootstrap95": [
+       0.235327,
+       0.365166
+      ],
+      "wilson95": [
+       0.240627,
+       0.35923
+      ]
+     }
+    }
+   },
+   "conditional_tier_mix_among_confirmed_HT": {
+    "tier_1": 0.4772,
+    "tier_2": 0.3022,
+    "tier_3": 0.2003,
+    "tier_U": 0.0203
+   },
+   "sensitivity": {
+    "S1_uncertain_up_promoted": {
+     "tier_3": {
+      "point_pct": 24.18,
+      "bootstrap95": [
+       0.156509,
+       0.332879
+      ],
+      "wilson95": [
+       0.169484,
+       0.332666
+      ]
+     },
+     "tier_2_or_3": {
+      "point_pct": 37.74,
+      "bootstrap95": [
+       0.276991,
+       0.479031
+      ],
+      "wilson95": [
+       0.289499,
+       0.474145
+      ]
+     }
+    },
+    "S2_tier3_3a_only": {
+     "tier_3": {
+      "point_pct": 3.29,
+      "bootstrap95": [
+       0.007613,
+       0.069305
+      ],
+      "wilson95": [
+       0.014016,
+       0.075447
+      ]
+     }
+    },
+    "S3_tierU_to_tier1": {
+     "tier_3": {
+      "point_pct": 13.82,
+      "bootstrap95": [
+       0.073367,
+       0.212869
+      ],
+      "wilson95": [
+       0.085322,
+       0.216199
+      ]
+     },
+     "tier_1": {
+      "point_pct": 34.35,
+      "bootstrap95": [
+       0.249991,
+       0.441201
+      ],
+      "wilson95": [
+       0.260541,
+       0.437151
+      ]
+     }
+    },
+    "S3_tierU_to_tier3": {
+     "tier_3": {
+      "point_pct": 15.23,
+      "bootstrap95": [
+       0.081973,
+       0.231657
+      ],
+      "wilson95": [
+       0.095671,
+       0.233676
+      ]
+     }
+    },
+    "S4_rater_A_only": {
+     "any": {
+      "point_pct": 45.43,
+      "bootstrap95": [
+       0.366635,
+       0.54862
+      ],
+      "wilson95": [
+       0.374641,
+       0.536356
+      ]
+     },
+     "tier_3": {
+      "point_pct": 6.91,
+      "bootstrap95": [
+       0.022673,
+       0.12594
+      ],
+      "wilson95": [
+       0.034579,
+       0.13325
+      ]
+     }
+    },
+    "S4_rater_B_only": {
+     "any": {
+      "point_pct": 73.24,
+      "bootstrap95": [
+       0.635695,
+       0.824175
+      ],
+      "wilson95": [
+       0.635884,
+       0.810968
+      ]
+     },
+     "tier_3": {
+      "point_pct": 27.79,
+      "bootstrap95": [
+       0.190215,
+       0.373176
+      ],
+      "wilson95": [
+       0.201313,
+       0.370232
+      ]
+     }
+    },
+    "S_HIGH_single_adjudicator_confirmations": {
+     "any": {
+      "point_pct": 76.05,
+      "bootstrap95": [
+       0.664698,
+       0.849403
+      ],
+      "wilson95": [
+       0.665014,
+       0.835467
+      ]
+     },
+     "tier_3": {
+      "point_pct": 18.59,
+      "bootstrap95": [
+       0.109594,
+       0.269558
+      ],
+      "wilson95": [
+       0.1233,
+       0.270391
+      ]
+     }
+    },
+    "S5_checker_listed_items_only": {
+     "any": {
+      "point_pct": 27.35,
+      "bootstrap95": [
+       0.230132,
+       0.321581
+      ],
+      "wilson95": [
+       0.245851,
+       0.302975
+      ]
+     },
+     "tier_3": {
+      "point_pct": 0.49,
+      "bootstrap95": [
+       0.0,
+       0.013051
+      ],
+      "wilson95": [
+       0.00232,
+       0.010294
+      ]
+     }
+    },
+    "S7_posthoc_pvalue_only_tier3_demoted": {
+     "tier_3": {
+      "point_pct": 6.91,
+      "bootstrap95": [
+       0.026667,
+       0.120843
+      ],
+      "wilson95": [
+       0.037351,
+       0.124229
+      ]
+     },
+     "tier_2_or_3": {
+      "point_pct": 34.69,
+      "bootstrap95": [
+       0.248867,
+       0.445905
+      ],
+      "wilson95": [
+       0.262469,
+       0.442159
+      ]
+     }
+    },
+    "S8_strict_same_item_agreement": {
+     "any": {
+      "point_pct": 69.03,
+      "bootstrap95": [
+       0.590209,
+       0.785778
+      ],
+      "wilson95": [
+       0.593319,
+       0.773052
+      ]
+     },
+     "tier_3": {
+      "point_pct": 13.82,
+      "bootstrap95": [
+       0.073367,
+       0.212869
+      ],
+      "wilson95": [
+       0.085322,
+       0.216199
+      ]
+     }
+    },
+    "S6_no_duplicate_value_findings": {
+     "any": {
+      "point_pct": 48.38,
+      "bootstrap95": [
+       0.39286,
+       0.578553
+      ],
+      "wilson95": [
+       0.400731,
+       0.567843
+      ]
+     },
+     "tier_3": {
+      "point_pct": 7.55,
+      "bootstrap95": [
+       0.02879,
+       0.133677
+      ],
+      "wilson95": [
+       0.039489,
+       0.139683
+      ]
+     }
+    }
+   },
+   "flag_item_verification": {
+    "by_family": {
+     "PCT": {
+      "confirmed": 65,
+      "shown": 71,
+      "rate": 0.9155,
+      "wilson95": [
+       0.8276,
+       0.9607
+      ]
+     },
+     "STAT": {
+      "confirmed": 18,
+      "shown": 26,
+      "rate": 0.6923,
+      "wilson95": [
+       0.5001,
+       0.835
+      ]
+     },
+     "SUM": {
+      "confirmed": 2,
+      "shown": 14,
+      "rate": 0.1429,
+      "wilson95": [
+       0.0401,
+       0.3994
+      ]
+     }
+    },
+    "all": {
+     "confirmed": 85,
+     "shown": 111,
+     "rate": 0.7658,
+     "paper_cluster_bootstrap95": [
+      0.6421,
+      0.8739
+     ],
+     "wilson95": [
+      0.6789,
+      0.8348
+     ]
+    },
+    "not_confirmed_reasons": {
+     "CONSISTENT": 6,
+     "MIXED": 14,
+     "METHOD_EXPLAINED": 6
+    },
+    "unadjudicated_items_in_agreed_papers": 3
+   },
+   "flagged_sample_papers": {
+    "design_weighted_share_with_any_confirmed": 0.9496,
+    "n": 60,
+    "no_confirmed_discrepancy_benign_or_explained": 6,
+    "rate": 0.1,
+    "wilson95": [
+     0.0466,
+     0.2015
+    ]
+   },
+   "unflagged_sample_papers": {
+    "n": 50,
+    "with_confirmed_discrepancy": 29,
+    "cp95": [
+     0.4321,
+     0.7181
+    ]
+   },
+   "outcome_counts_by_stratum_raw": {
+    "F1_PCT": {
+     "TIER_3": 6,
+     "TIER_1": 21,
+     "TIER_2": 10
+    },
+    "F2_SUM": {
+     "NONE": 5,
+     "TIER_3": 3,
+     "TIER_1": 3
+    },
+    "F3_STAT": {
+     "TIER_3": 3,
+     "TIER_2": 7,
+     "NONE": 1,
+     "TIER_1": 1
+    },
+    "U_UNFLAGGED": {
+     "NONE": 21,
+     "TIER_1": 13,
+     "TIER_3": 6,
+     "TIER_2": 9,
+     "TIER_U": 1
+    }
+   },
+   "routes": {
+    "adjudicated": 74,
+    "agreed": 36
+   }
+  },
+  "alzheimers": {
+   "N_analysis_set": 837,
+   "N_checkable": 520,
+   "strata_N": {
+    "F1_PCT": 109,
+    "F2_SUM": 19,
+    "F3_STAT": 17,
+    "U_UNFLAGGED": 375
+   },
+   "strata_n": {
+    "F1_PCT": 35,
+    "F2_SUM": 13,
+    "F3_STAT": 12,
+    "U_UNFLAGGED": 50
+   },
+   "estimates": {
+    "any_confirmed_KPI": {
+     "point": 0.616375,
+     "point_pct": 61.64,
+     "n_hat_papers": 320.52,
+     "se": 0.048533,
+     "kish_n_eff": 100.4,
+     "wilson95": [
+      0.518635,
+      0.705537
+     ],
+     "clopper_pearson95": [
+      0.513989,
+      0.711704
+     ],
+     "bootstrap95": [
+      0.512713,
+      0.719322
+     ],
+     "bootstrap95_jeffreys": [
+      0.510733,
+      0.711948
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 33,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.8084,
+        0.993
+       ]
+      },
+      "F2_SUM": {
+       "k": 11,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.5455,
+        0.9808
+       ]
+      },
+      "F3_STAT": {
+       "k": 10,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.5159,
+        0.9791
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 25,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.3553,
+        0.6447
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 38.29,
+      "bootstrap95": [
+       0.318531,
+       0.446891
+      ],
+      "wilson95": [
+       0.32221,
+       0.438327
+      ]
+     }
+    },
+    "tier_1": {
+     "point": 0.324058,
+     "point_pct": 32.41,
+     "n_hat_papers": 168.51,
+     "se": 0.044667,
+     "kish_n_eff": 109.8,
+     "wilson95": [
+      0.243748,
+      0.416264
+     ],
+     "clopper_pearson95": [
+      0.237846,
+      0.420035
+     ],
+     "bootstrap95": [
+      0.229961,
+      0.421979
+     ],
+     "bootstrap95_jeffreys": [
+      0.238536,
+      0.426557
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 20,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.3935,
+        0.7368
+       ]
+      },
+      "F2_SUM": {
+       "k": 5,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.1386,
+        0.6842
+       ]
+      },
+      "F3_STAT": {
+       "k": 1,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.0021,
+        0.3848
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 13,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.1463,
+        0.4034
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 20.13,
+      "bootstrap95": [
+       0.142867,
+       0.262161
+      ],
+      "wilson95": [
+       0.151432,
+       0.258611
+      ]
+     }
+    },
+    "tier_2": {
+     "point": 0.179815,
+     "point_pct": 17.98,
+     "n_hat_papers": 93.5,
+     "se": 0.037442,
+     "kish_n_eff": 105.2,
+     "wilson95": [
+      0.118138,
+      0.264053
+     ],
+     "clopper_pearson95": [
+      0.111738,
+      0.266693
+     ],
+     "bootstrap95": [
+      0.105049,
+      0.264737
+     ],
+     "bootstrap95_jeffreys": [
+      0.116017,
+      0.273685
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 8,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.1042,
+        0.4014
+       ]
+      },
+      "F2_SUM": {
+       "k": 2,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.0192,
+        0.4545
+       ]
+      },
+      "F3_STAT": {
+       "k": 4,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.0992,
+        0.6511
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 8,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.0717,
+        0.2911
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 11.17,
+      "bootstrap95": [
+       0.065264,
+       0.164472
+      ],
+      "wilson95": [
+       0.073395,
+       0.164047
+      ]
+     }
+    },
+    "tier_3": {
+     "point": 0.086101,
+     "point_pct": 8.61,
+     "n_hat_papers": 44.77,
+     "se": 0.024535,
+     "kish_n_eff": 130.7,
+     "wilson95": [
+      0.04907,
+      0.146764
+     ],
+     "clopper_pearson95": [
+      0.044169,
+      0.147958
+     ],
+     "bootstrap95": [
+      0.038048,
+      0.144419
+     ],
+     "bootstrap95_jeffreys": [
+      0.050414,
+      0.160788
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 3,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.018,
+        0.2306
+       ]
+      },
+      "F2_SUM": {
+       "k": 4,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.0909,
+        0.6143
+       ]
+      },
+      "F3_STAT": {
+       "k": 5,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.1517,
+        0.7233
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 3,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.0125,
+        0.1655
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 5.35,
+      "bootstrap95": [
+       0.023638,
+       0.089723
+      ],
+      "wilson95": [
+       0.030485,
+       0.09118
+      ]
+     }
+    },
+    "tier_U": {
+     "point": 0.026401,
+     "point_pct": 2.64,
+     "n_hat_papers": 13.73,
+     "se": 0.015085,
+     "kish_n_eff": 113.0,
+     "wilson95": [
+      0.008992,
+      0.074963
+     ],
+     "clopper_pearson95": [
+      0.005442,
+      0.075429
+     ],
+     "bootstrap95": [
+      0.0,
+      0.063902
+     ],
+     "bootstrap95_jeffreys": [
+      0.011273,
+      0.083967
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 2,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.007,
+        0.1916
+       ]
+      },
+      "F2_SUM": {
+       "k": 0,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.0,
+        0.2471
+       ]
+      },
+      "F3_STAT": {
+       "k": 0,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.0,
+        0.2646
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 1,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.0005,
+        0.1065
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 1.64,
+      "bootstrap95": [
+       0.0,
+       0.0397
+      ],
+      "wilson95": [
+       0.005587,
+       0.046572
+      ]
+     }
+    },
+    "tier_3a": {
+     "point": 0.0088,
+     "point_pct": 0.88,
+     "n_hat_papers": 4.58,
+     "se": 0.005181,
+     "kish_n_eff": 324.9,
+     "wilson95": [
+      0.002926,
+      0.026153
+     ],
+     "clopper_pearson95": [
+      0.001723,
+      0.0261
+     ],
+     "bootstrap95": [
+      0.0,
+      0.023736
+     ],
+     "bootstrap95_jeffreys": [
+      0.00491,
+      0.052138
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 1,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.0007,
+        0.1492
+       ]
+      },
+      "F2_SUM": {
+       "k": 1,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.0019,
+        0.3603
+       ]
+      },
+      "F3_STAT": {
+       "k": 0,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.0,
+        0.2646
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 0,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.0,
+        0.0711
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 0.55,
+      "bootstrap95": [
+       0.0,
+       0.014747
+      ],
+      "wilson95": [
+       0.001818,
+       0.016248
+      ]
+     }
+    },
+    "tier_3b_only": {
+     "point": 0.077301,
+     "point_pct": 7.73,
+     "n_hat_papers": 40.2,
+     "se": 0.024067,
+     "kish_n_eff": 123.1,
+     "wilson95": [
+      0.041909,
+      0.138269
+     ],
+     "clopper_pearson95": [
+      0.036884,
+      0.139451
+     ],
+     "bootstrap95": [
+      0.030519,
+      0.134161
+     ],
+     "bootstrap95_jeffreys": [
+      0.043896,
+      0.150085
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 2,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.007,
+        0.1916
+       ]
+      },
+      "F2_SUM": {
+       "k": 3,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.0504,
+        0.5381
+       ]
+      },
+      "F3_STAT": {
+       "k": 5,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.1517,
+        0.7233
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 3,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.0125,
+        0.1655
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 4.8,
+      "bootstrap95": [
+       0.018961,
+       0.08335
+      ],
+      "wilson95": [
+       0.026036,
+       0.085902
+      ]
+     }
+    },
+    "tier_2_or_3": {
+     "point": 0.265916,
+     "point_pct": 26.59,
+     "n_hat_papers": 138.28,
+     "se": 0.042209,
+     "kish_n_eff": 109.6,
+     "wilson95": [
+      0.192144,
+      0.355546
+     ],
+     "clopper_pearson95": [
+      0.186048,
+      0.358848
+     ],
+     "bootstrap95": [
+      0.178748,
+      0.359332
+     ],
+     "bootstrap95_jeffreys": [
+      0.187558,
+      0.366178
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 11,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.1685,
+        0.4929
+       ]
+      },
+      "F2_SUM": {
+       "k": 6,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.1922,
+        0.7487
+       ]
+      },
+      "F3_STAT": {
+       "k": 9,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.4281,
+        0.9451
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 11,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.1153,
+        0.3596
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 16.52,
+      "bootstrap95": [
+       0.11105,
+       0.223241
+      ],
+      "wilson95": [
+       0.119373,
+       0.220889
+      ]
+     }
+    },
+    "touches_primary_or_headline": {
+     "point": 0.3422,
+     "point_pct": 34.22,
+     "n_hat_papers": 177.94,
+     "se": 0.045667,
+     "kish_n_eff": 107.9,
+     "wilson95": [
+      0.259501,
+      0.435745
+     ],
+     "clopper_pearson95": [
+      0.253574,
+      0.43973
+     ],
+     "bootstrap95": [
+      0.248805,
+      0.438785
+     ],
+     "bootstrap95_jeffreys": [
+      0.252858,
+      0.443937
+     ],
+     "per_stratum": {
+      "F1_PCT": {
+       "k": 16,
+       "n": 35,
+       "N": 109,
+       "cp95": [
+        0.2883,
+        0.6335
+       ]
+      },
+      "F2_SUM": {
+       "k": 10,
+       "n": 13,
+       "N": 19,
+       "cp95": [
+        0.4619,
+        0.9496
+       ]
+      },
+      "F3_STAT": {
+       "k": 6,
+       "n": 12,
+       "N": 17,
+       "cp95": [
+        0.2109,
+        0.7891
+       ]
+      },
+      "U_UNFLAGGED": {
+       "k": 14,
+       "n": 50,
+       "N": 375,
+       "cp95": [
+        0.1623,
+        0.4249
+       ]
+      }
+     },
+     "over_all_analysis_set": {
+      "point_pct": 21.26,
+      "bootstrap95": [
+       0.154574,
+       0.272602
+      ],
+      "wilson95": [
+       0.161219,
+       0.270714
+      ]
+     }
+    }
+   },
+   "conditional_tier_mix_among_confirmed_HT": {
+    "tier_1": 0.5257,
+    "tier_2": 0.2917,
+    "tier_3": 0.1397,
+    "tier_U": 0.0428
+   },
+   "sensitivity": {
+    "S1_uncertain_up_promoted": {
+     "tier_3": {
+      "point_pct": 14.44,
+      "bootstrap95": [
+       0.082136,
+       0.215808
+      ],
+      "wilson95": [
+       0.093523,
+       0.216453
+      ]
+     },
+     "tier_2_or_3": {
+      "point_pct": 30.63,
+      "bootstrap95": [
+       0.214598,
+       0.403044
+      ],
+      "wilson95": [
+       0.227025,
+       0.398938
+      ]
+     }
+    },
+    "S2_tier3_3a_only": {
+     "tier_3": {
+      "point_pct": 0.88,
+      "bootstrap95": [
+       0.0,
+       0.023736
+      ],
+      "wilson95": [
+       0.002926,
+       0.026153
+      ]
+     }
+    },
+    "S3_tierU_to_tier1": {
+     "tier_3": {
+      "point_pct": 8.61,
+      "bootstrap95": [
+       0.038048,
+       0.144419
+      ],
+      "wilson95": [
+       0.04907,
+       0.146764
+      ]
+     },
+     "tier_1": {
+      "point_pct": 35.05,
+      "bootstrap95": [
+       0.254967,
+       0.450011
+      ],
+      "wilson95": [
+       0.267711,
+       0.4433
+      ]
+     }
+    },
+    "S3_tierU_to_tier3": {
+     "tier_3": {
+      "point_pct": 11.25,
+      "bootstrap95": [
+       0.056026,
+       0.178913
+      ],
+      "wilson95": [
+       0.068282,
+       0.179831
+      ]
+     }
+    },
+    "S4_rater_A_only": {
+     "any": {
+      "point_pct": 42.9,
+      "bootstrap95": [
+       0.339736,
+       0.523724
+      ],
+      "wilson95": [
+       0.347809,
+       0.514126
+      ]
+     },
+     "tier_3": {
+      "point_pct": 3.17,
+      "bootstrap95": [
+       0.011391,
+       0.056944
+      ],
+      "wilson95": [
+       0.018419,
+       0.053947
+      ]
+     }
+    },
+    "S4_rater_B_only": {
+     "any": {
+      "point_pct": 58.44,
+      "bootstrap95": [
+       0.481467,
+       0.687323
+      ],
+      "wilson95": [
+       0.487778,
+       0.674852
+      ]
+     },
+     "tier_3": {
+      "point_pct": 20.49,
+      "bootstrap95": [
+       0.128471,
+       0.28917
+      ],
+      "wilson95": [
+       0.1414,
+       0.287253
+      ]
+     }
+    },
+    "S_HIGH_single_adjudicator_confirmations": {
+     "any": {
+      "point_pct": 64.8,
+      "bootstrap95": [
+       0.544747,
+       0.749546
+      ],
+      "wilson95": [
+       0.549284,
+       0.73556
+      ]
+     },
+     "tier_3": {
+      "point_pct": 10.9,
+      "bootstrap95": [
+       0.053794,
+       0.172577
+      ],
+      "wilson95": [
+       0.065893,
+       0.174893
+      ]
+     }
+    },
+    "S5_checker_listed_items_only": {
+     "any": {
+      "point_pct": 20.86,
+      "bootstrap95": [
+       0.166991,
+       0.253508
+      ],
+      "wilson95": [
+       0.184417,
+       0.235087
+      ]
+     },
+     "tier_3": {
+      "point_pct": 1.09,
+      "bootstrap95": [
+       0.002404,
+       0.023077
+      ],
+      "wilson95": [
+       0.006946,
+       0.017058
+      ]
+     }
+    },
+    "S7_posthoc_pvalue_only_tier3_demoted": {
+     "tier_3": {
+      "point_pct": 6.97,
+      "bootstrap95": [
+       0.023315,
+       0.127456
+      ],
+      "wilson95": [
+       0.03513,
+       0.133466
+      ]
+     },
+     "tier_2_or_3": {
+      "point_pct": 26.59,
+      "bootstrap95": [
+       0.178748,
+       0.359332
+      ],
+      "wilson95": [
+       0.192144,
+       0.355546
+      ]
+     }
+    },
+    "S8_strict_same_item_agreement": {
+     "any": {
+      "point_pct": 61.37,
+      "bootstrap95": [
+       0.510153,
+       0.717331
+      ],
+      "wilson95": [
+       0.515993,
+       0.702948
+      ]
+     },
+     "tier_3": {
+      "point_pct": 8.61,
+      "bootstrap95": [
+       0.038048,
+       0.144419
+      ],
+      "wilson95": [
+       0.04907,
+       0.146764
+      ]
+     }
+    },
+    "S6_no_duplicate_value_findings": {
+     "any": {
+      "point_pct": 51.51,
+      "bootstrap95": [
+       0.413749,
+       0.618658
+      ],
+      "wilson95": [
+       0.421615,
+       0.607445
+      ]
+     },
+     "tier_3": {
+      "point_pct": 3.97,
+      "bootstrap95": [
+       0.00625,
+       0.084648
+      ],
+      "wilson95": [
+       0.015927,
+       0.095713
+      ]
+     }
+    }
+   },
+   "flag_item_verification": {
+    "by_family": {
+     "PCT": {
+      "confirmed": 47,
+      "shown": 81,
+      "rate": 0.5802,
+      "wilson95": [
+       0.4715,
+       0.6817
+      ]
+     },
+     "STAT": {
+      "confirmed": 16,
+      "shown": 22,
+      "rate": 0.7273,
+      "wilson95": [
+       0.5185,
+       0.8685
+      ]
+     },
+     "SUM": {
+      "confirmed": 17,
+      "shown": 28,
+      "rate": 0.6071,
+      "wilson95": [
+       0.4241,
+       0.7643
+      ]
+     }
+    },
+    "all": {
+     "confirmed": 80,
+     "shown": 131,
+     "rate": 0.6107,
+     "paper_cluster_bootstrap95": [
+      0.4748,
+      0.75
+     ],
+     "wilson95": [
+      0.5252,
+      0.6899
+     ]
+    },
+    "not_confirmed_reasons": {
+     "CONSISTENT": 25,
+     "UNSPECIFIED": 1,
+     "METHOD_EXPLAINED": 12,
+     "EXTRACTION_ARTIFACT": 2,
+     "MIXED": 11
+    },
+    "unadjudicated_items_in_agreed_papers": 3
+   },
+   "flagged_sample_papers": {
+    "design_weighted_share_with_any_confirmed": 0.9173,
+    "n": 60,
+    "no_confirmed_discrepancy_benign_or_explained": 6,
+    "rate": 0.1,
+    "wilson95": [
+     0.0466,
+     0.2015
+    ]
+   },
+   "unflagged_sample_papers": {
+    "n": 50,
+    "with_confirmed_discrepancy": 25,
+    "cp95": [
+     0.3553,
+     0.6447
+    ]
+   },
+   "outcome_counts_by_stratum_raw": {
+    "F1_PCT": {
+     "TIER_1": 20,
+     "TIER_U": 2,
+     "TIER_3": 3,
+     "TIER_2": 8,
+     "NONE": 2
+    },
+    "F2_SUM": {
+     "TIER_1": 5,
+     "TIER_3": 4,
+     "TIER_2": 2,
+     "NONE": 2
+    },
+    "F3_STAT": {
+     "TIER_2": 4,
+     "TIER_3": 5,
+     "NONE": 2,
+     "TIER_1": 1
+    },
+    "U_UNFLAGGED": {
+     "TIER_2": 8,
+     "TIER_1": 13,
+     "NONE": 25,
+     "TIER_3": 3,
+     "TIER_U": 1
+    }
+   },
+   "routes": {
+    "adjudicated": 75,
+    "agreed": 35
+   }
+  }
+ }
+}

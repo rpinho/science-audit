@@ -1,0 +1,332 @@
+{
+ "oncology": {
+  "N_analysis_set": 1000,
+  "scan_errors": 0,
+  "N_checkable": 613,
+  "checkable_rate": {
+   "k": 613,
+   "n": 1000,
+   "rate": 0.613,
+   "wilson95": [
+    0.582434,
+    0.642701
+   ],
+   "clopper_pearson95": [
+    0.582015,
+    0.643317
+   ]
+  },
+  "N_flagged": 183,
+  "raw_flag_rate_among_checkable": {
+   "k": 183,
+   "n": 613,
+   "rate": 0.298532,
+   "wilson95": [
+    0.263652,
+    0.335921
+   ],
+   "clopper_pearson95": [
+    0.262535,
+    0.336482
+   ]
+  },
+  "raw_flag_rate_among_all": {
+   "k": 183,
+   "n": 1000,
+   "rate": 0.183,
+   "wilson95": [
+    0.160263,
+    0.208163
+   ],
+   "clopper_pearson95": [
+    0.159496,
+    0.208387
+   ]
+  },
+  "strata_N": {
+   "F1_PCT": 148,
+   "F2_SUM": 17,
+   "F3_STAT": 18,
+   "U_UNFLAGGED": 430,
+   "NC_NOT_CHECKABLE": 387
+  },
+  "papers_with_family_flag": {
+   "PCT": {
+    "k": 148,
+    "n": 613,
+    "rate": 0.241436,
+    "wilson95": [
+     0.209235,
+     0.276856
+    ],
+    "clopper_pearson95": [
+     0.208056,
+     0.277328
+    ]
+   },
+   "SUM": {
+    "k": 26,
+    "n": 613,
+    "rate": 0.042414,
+    "wilson95": [
+     0.029107,
+     0.061421
+    ],
+    "clopper_pearson95": [
+     0.02789,
+     0.061532
+    ]
+   },
+   "STAT": {
+    "k": 25,
+    "n": 613,
+    "rate": 0.040783,
+    "wilson95": [
+     0.027775,
+     0.059511
+    ],
+    "clopper_pearson95": [
+     0.026564,
+     0.059617
+    ]
+   }
+  },
+  "items_parsed_by_check": {
+   "C1": 159,
+   "C2": 54397,
+   "C3": 77,
+   "C4": 795,
+   "C5_C5a": 204,
+   "C5_C5b": 2389
+  },
+  "items_checkable_by_check": {
+   "C1": 159,
+   "C2": 34002,
+   "C3": 14,
+   "C4": 791,
+   "C5_C5a": 204,
+   "C5_C5b": 2389
+  },
+  "items_flagged_by_check": {
+   "C1": 21,
+   "C2": 474,
+   "C4": 22,
+   "C5_C5a": 19,
+   "C5_C5b": 13
+  },
+  "by_year": {
+   "2019": {
+    "N": 14,
+    "checkable": 5,
+    "flagged": 2
+   },
+   "2020": {
+    "N": 109,
+    "checkable": 63,
+    "flagged": 21
+   },
+   "2021": {
+    "N": 126,
+    "checkable": 70,
+    "flagged": 19
+   },
+   "2022": {
+    "N": 165,
+    "checkable": 106,
+    "flagged": 33
+   },
+   "2023": {
+    "N": 123,
+    "checkable": 76,
+    "flagged": 23
+   },
+   "2024": {
+    "N": 129,
+    "checkable": 80,
+    "flagged": 19
+   },
+   "2025": {
+    "N": 168,
+    "checkable": 101,
+    "flagged": 36
+   },
+   "2026": {
+    "N": 166,
+    "checkable": 112,
+    "flagged": 30
+   }
+  },
+  "caps_and_truncations": {
+   "items_per_paper_cap": null,
+   "note": "no item cap in phase 1; every parsed item is checked"
+  }
+ },
+ "alzheimers": {
+  "N_analysis_set": 837,
+  "scan_errors": 0,
+  "N_checkable": 520,
+  "checkable_rate": {
+   "k": 520,
+   "n": 837,
+   "rate": 0.621266,
+   "wilson95": [
+    0.587921,
+    0.653504
+   ],
+   "clopper_pearson95": [
+    0.587427,
+    0.654249
+   ]
+  },
+  "N_flagged": 145,
+  "raw_flag_rate_among_checkable": {
+   "k": 145,
+   "n": 520,
+   "rate": 0.278846,
+   "wilson95": [
+    0.242033,
+    0.318903
+   ],
+   "clopper_pearson95": [
+    0.240693,
+    0.319535
+   ]
+  },
+  "raw_flag_rate_among_all": {
+   "k": 145,
+   "n": 837,
+   "rate": 0.173238,
+   "wilson95": [
+    0.149107,
+    0.200354
+   ],
+   "clopper_pearson95": [
+    0.148188,
+    0.200612
+   ]
+  },
+  "strata_N": {
+   "F1_PCT": 109,
+   "F2_SUM": 19,
+   "F3_STAT": 17,
+   "U_UNFLAGGED": 375,
+   "NC_NOT_CHECKABLE": 317
+  },
+  "papers_with_family_flag": {
+   "PCT": {
+    "k": 109,
+    "n": 520,
+    "rate": 0.209615,
+    "wilson95": [
+     0.176824,
+     0.246666
+    ],
+    "clopper_pearson95": [
+     0.175403,
+     0.247167
+    ]
+   },
+   "SUM": {
+    "k": 27,
+    "n": 520,
+    "rate": 0.051923,
+    "wilson95": [
+     0.035927,
+     0.074491
+    ],
+    "clopper_pearson95": [
+     0.034493,
+     0.074649
+    ]
+   },
+   "STAT": {
+    "k": 19,
+    "n": 520,
+    "rate": 0.036538,
+    "wilson95": [
+     0.023514,
+     0.05636
+    ],
+    "clopper_pearson95": [
+     0.022139,
+     0.056473
+    ]
+   }
+  },
+  "items_parsed_by_check": {
+   "C1": 847,
+   "C2": 28936,
+   "C3": 1070,
+   "C4": 113,
+   "C5_C5a": 202,
+   "C5_C5b": 1692
+  },
+  "items_checkable_by_check": {
+   "C1": 847,
+   "C2": 21282,
+   "C3": 264,
+   "C4": 111,
+   "C5_C5a": 202,
+   "C5_C5b": 1692
+  },
+  "items_flagged_by_check": {
+   "C1": 37,
+   "C2": 676,
+   "C3": 6,
+   "C4": 1,
+   "C5_C5a": 18,
+   "C5_C5b": 32
+  },
+  "by_year": {
+   "2018": {
+    "N": 2,
+    "checkable": 0,
+    "flagged": 0
+   },
+   "2019": {
+    "N": 11,
+    "checkable": 6,
+    "flagged": 0
+   },
+   "2020": {
+    "N": 67,
+    "checkable": 33,
+    "flagged": 5
+   },
+   "2021": {
+    "N": 115,
+    "checkable": 65,
+    "flagged": 17
+   },
+   "2022": {
+    "N": 113,
+    "checkable": 61,
+    "flagged": 21
+   },
+   "2023": {
+    "N": 87,
+    "checkable": 54,
+    "flagged": 18
+   },
+   "2024": {
+    "N": 103,
+    "checkable": 72,
+    "flagged": 21
+   },
+   "2025": {
+    "N": 195,
+    "checkable": 134,
+    "flagged": 37
+   },
+   "2026": {
+    "N": 144,
+    "checkable": 95,
+    "flagged": 26
+   }
+  },
+  "caps_and_truncations": {
+   "items_per_paper_cap": null,
+   "note": "no item cap in phase 1; every parsed item is checked"
+  }
+ }
+}

@@ -18,6 +18,19 @@ This is unrefereed open-science work directed by me and executed with AI agents 
 
 I classified confirmed discrepancies across two probability-sampled corpus audits and four public third-party sleuth datasets under an operational four-tier consequence rubric ([`RUBRIC.md`](RUBRIC.md)) and had an independent cross-model blind AI referee audit every cohort.
 
+## v3.0.0 Update (Dec 17, 2026)
+
+Release `v3.0.0` adds the **Oncology & Alzheimer's/Dementia Clinical-Trial Audit** ([`oncology_alzheimers_pyramid/`](oncology_alzheimers_pyramid/)), a two-phase probability-sampled audit of recent PMC Open Access clinical trials across **Oncology** (`N = 1,000` seeded random sample; `613` checkable) and **Alzheimer's / dementia** (`N = 837` all usable; `520` checkable), evaluated by dual blind AI raters and dual adjudicators, audited by a blind Codex referee ([`REFEREE_R1_CODEX.md`](oncology_alzheimers_pyramid/referee/REFEREE_R1_CODEX.md), response in [`RESPONSE_R1.md`](oncology_alzheimers_pyramid/referee/RESPONSE_R1.md)), and verified by a zero-ID privacy scan with positive control ([`privacy_scan.json`](oncology_alzheimers_pyramid/results/privacy_scan.json)):
+
+- **Regex-only vs. full dual-AI blind read (floor, not ceiling):** Automated regex checks alone confirmed discrepancies in **`27.3%`** of checkable Oncology trials and **`20.9%`** of checkable Alzheimer's/dementia trials, whereas a full dual-AI blind read of abstract, tables, and primary-endpoint material raised the confirmed discrepancy rate to **`69.0%`** (`95% CI 59.0%–78.6%`) in Oncology and **`61.6%`** (`95% CI 51.3%–71.9%`) in Alzheimer's/dementia.
+- **Plain-English severity breakdown (of checkable papers, HT-weighted):**
+  - **Harmless typos / baseline table slips (Tier 1):** `32.9%` (Oncology) / `32.4%` (Alzheimer's)
+  - **Side-table / secondary / subgroup mistakes (Tier 2):** `20.9%` (Oncology) / `18.0%` (Alzheimer's)
+  - **Wrong headline numbers without changing the conclusion (Tier 3b):** `10.5%` (Oncology) / `7.7%` (Alzheimer's)
+  - **Conclusion-changing discrepancies (Tier 3a):** **`3.3%`** (`95% CI 0.8%–6.9%`, Oncology) / **`0.9%`** (`95% CI 0.0%–2.4%`, Alzheimer's)
+  - *(Unassessable / Tier U: `1.4%` Oncology / `2.6%` Alzheimer's.)*
+- Full report: [`ONCOLOGY_ALZHEIMERS_PYRAMID.md`](oncology_alzheimers_pyramid/ONCOLOGY_ALZHEIMERS_PYRAMID.md); frozen protocol: [`PROTOCOL_FROZEN.md`](oncology_alzheimers_pyramid/PROTOCOL_FROZEN.md); figure: [`figures/pyramid.png`](oncology_alzheimers_pyramid/figures/pyramid.png).
+
 ## v2 Update (Dec 16, 2026)
 
 Release `v2.0.0` adds two newly completed, cross-model blind-refereed studies expanding both the unfiltered medical corpus and the third-party sleuth benchmarks:
@@ -68,7 +81,7 @@ This synthesis builds on two released parent audits (neither private paper cohor
 - **Clinical Trials Arithmetic Audit (2024-2026 PMC OA):** [rpinho/rct-arithmetic-consistency-audit-2026](https://github.com/rpinho/rct-arithmetic-consistency-audit-2026) ([`doi:10.5281/zenodo.25244664`](https://doi.org/10.5281/zenodo.25244664))
 - ***Nature* Portfolio Source Data Census (`v2` Holdout):** [rpinho/nature-sourcedata-consistency-audit-2026](https://github.com/rpinho/nature-sourcedata-consistency-audit-2026) ([`doi:10.5281/zenodo.25309614`](https://doi.org/10.5281/zenodo.25309614))
 
-**Zero private cohort identifiers are shipped.** No DOIs, PMCIDs, PMIDs, NCT IDs, titles, author names, workbook filenames, or internal review packet IDs from the *Nature* Portfolio, Clinical Trials, or Arm B *BMJ*/*Lancet* cohorts appear anywhere in this repository (verified in [`arm_b_medical_pyramid/results/privacy_scan.json`](arm_b_medical_pyramid/results/privacy_scan.json)). External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, `results/auditsc_rng_summary.json`, and `expanded_thirdparty_audits/` refer strictly to publicly published third-party audit ledgers and named public case studies.
+**Zero private cohort identifiers are shipped.** No DOIs, PMCIDs, PMIDs, NCT IDs, titles, author names, workbook filenames, or internal review packet IDs from the *Nature* Portfolio, Clinical Trials, Arm B *BMJ*/*Lancet*, or Oncology & Alzheimer's/dementia clinical-trial cohorts appear anywhere in this repository (verified in [`arm_b_medical_pyramid/results/privacy_scan.json`](arm_b_medical_pyramid/results/privacy_scan.json) and [`oncology_alzheimers_pyramid/results/privacy_scan.json`](oncology_alzheimers_pyramid/results/privacy_scan.json)). External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, `results/auditsc_rng_summary.json`, and `expanded_thirdparty_audits/` refer strictly to publicly published third-party audit ledgers and named public case studies.
 
 ## Repository Contents
 
@@ -81,6 +94,7 @@ This synthesis builds on two released parent audits (neither private paper cohor
 - [`referee_reports/REFEREE_PYRAMID_CLAUDE.md`](referee_reports/REFEREE_PYRAMID_CLAUDE.md): Independent Claude blind referee report on Clinical Trials, Audit Science, Blacklight/Baker, and Observatory.
 - [`arm_b_medical_pyramid/`](arm_b_medical_pyramid/): **v2** Arm B *BMJ*/*Lancet* OA conclusion-impact study (`ARM_B_CONCLUSION_IMPACT.md`, frozen rubric, freeze manifest, Codex referee report, Claude response, aggregate `results/summary.json`, and `results/privacy_scan.json`).
 - [`expanded_thirdparty_audits/`](expanded_thirdparty_audits/): **v2** expanded `n = 30` random-sample audits of Blacklight Science RNG (`n = 30/500`) and Simmons Research/009 Psychology (`n = 30/298`) (`EXPANDED_THIRDPARTY_IMPACT.md`, Claude referee report, Codex response, and `results/summary.json`).
+- [`oncology_alzheimers_pyramid/`](oncology_alzheimers_pyramid/): **v3** Oncology (`N = 1,000`, `613` checkable) and Alzheimer's/dementia (`N = 837`, `520` checkable) clinical-trial audit (`ONCOLOGY_ALZHEIMERS_PYRAMID.md`, `PROTOCOL_FROZEN.md`, `FREEZE_MANIFEST.json`, `referee/REFEREE_R1_CODEX.md`, `referee/RESPONSE_R1.md`, `figures/pyramid.png`, and aggregate `results/*.json` including zero-ID `privacy_scan.json` with positive control).
 - [`figures/fig_pyramid_6studies.png`](figures/fig_pyramid_6studies.png): Reconciled 6-dataset summary figure (`Panel A`: tier composition; `Panel B`: corpus prevalence funnel).
 - [`code/`](code/): Public aggregate reproduction scripts (`recompute_rct_tiers.py`, `build_fig6.py`) and the two-phase Horvitz-Thompson impact estimator (`compute_impact.py`).
 

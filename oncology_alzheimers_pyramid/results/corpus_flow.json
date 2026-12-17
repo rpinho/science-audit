@@ -1,0 +1,26 @@
+{
+ "oncology": {
+  "candidates": 13642,
+  "examined_in_seeded_order": 1018,
+  "not_examined_target_reached": 12624,
+  "status_of_examined": {
+   "usable": 1000,
+   "protocol_title": 5,
+   "excluded_type": 10,
+   "not_in_bucket": 3
+  },
+  "analysis_set": 1000
+ },
+ "alzheimers": {
+  "candidates": 858,
+  "examined_in_seeded_order": 858,
+  "not_examined_target_reached": 0,
+  "status_of_examined": {
+   "usable": 837,
+   "excluded_type": 11,
+   "protocol_title": 9,
+   "not_in_bucket": 1
+  },
+  "analysis_set": 837
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "protocol_version": "oa_pyramid_protocol_v1.0",
+ "freeze_utc": "2026-12-17T13:05:57+00:00",
+ "state_at_freeze": {
+  "full_text_xml_downloaded": 0,
+  "xml_files_on_disk": 0,
+  "ratings_started": 0,
+  "pre_freeze_network_calls": "count-only PubMed esearch (retmax=0) to size cohorts: onc 13652, ad 868, both 10"
+ },
+ "seeds": {
+  "sample": 20261217,
+  "bootstrap": 20261218,
+  "B": 10000
+ },
+ "sha256": {
+  "PROTOCOL_FROZEN.md": "149b5767be9f52002f634ca376ebe720f7a6441415ed8a881570bec2677f727c",
+  "code/01_fetch_ids.py": "3dd08527af028d743d15a252e4aecca5f8f27e879ab0a9734e010e733a3d5cfb",
+  "code/02_fetch_xml.py": "e8e5ff753c86be673a96f6276c8aea18cd24682478ab29d94de62064e7e3c83f",
+  "code/03_scan.py": "ae2d7237734a7be6e4376b5af2d495a7367985d568e6cf68b63668a1bab59793",
+  "code/04_phase1.py": "0939e808cb46d027af9836292a236d7dfc81eed822c9c5d575672d674b61c510",
+  "code/05_sample.py": "15aad6a1ae7907446de965d97c319f0add89d36e1f9bae9d2e63ac4c6f1c208f",
+  "code/checks.py": "7aaeceec0198b0f85f90f926620571f05e19e5ebb6dc4b112b4e1e4bfa0c35a5",
+  "code/classify.py": "c2dcd0cdda3cd3054b0fab6560c8a745900af3fa6ba98d4eac72c1afd82e3556",
+  "code/common.py": "9a35bed149a5e685000f958cc1b85ae87379bb8f882a93b2eb6c8e27d1772aef",
+  "code/extract.py": "da9ffdcc479ff8ebf8fc3b8bde2703fee5ab23d9c678130f951fffe81e25a554",
+  "code/integer_vars.py": "9353d8f1469ceadc9dde1c9bd250a06f2d2a95f219f8f3b7942f3664fdf1b995",
+  "code/splits.py": "178dbc5b0c6e77dfc54d6a1cce11d8f9acc31c81bc1110ab5e8bba30d5562b4c",
+  "code/subgroup.py": "e6ac5c9e10c6e11c24ae13c6985d6e7b8262e7e24056c8dc7d1d680b4ee19252",
+  "tests/test_checks.py": "07cf3a3cc0b64492100b1630e6ce0483c896475d71b3d2f0661041da8ac67188",
+  "tests/test_extract.py": "2b854afe1e310be8d06dd04833509f46e242392c6b83b67792b14b5f7aa7360d",
+  "tests/test_published_cases.py": "bd4f976cdb4745161c192f9c7f3d1c85f1a540bc02dd26a81bf77e58ec5a8146",
+  "tests/test_subgroup.py": "f08f8c30a0bbe4f8183c14e6c4c2a5def4472b93554a186a8c9812256ca86666",
+  "requirements.txt": "3fa808d3df853f04ab6a945176133b60bd329085111108f14ef3b4f38cb45dd7",
+  ".gitignore": "8f7778a64945da006201c80678207434fbf2f53175a9261c60b559d1c95311c4"
+ },
+ "reused_unchanged_from_trial_stats_audit_1215": {
+  "checks.py": {
+   "here": "7aaeceec0198b0f85f90f926620571f05e19e5ebb6dc4b112b4e1e4bfa0c35a5",
+   "source": "7aaeceec0198b0f85f90f926620571f05e19e5ebb6dc4b112b4e1e4bfa0c35a5",
+   "identical": true
+  },
+  "extract.py": {
+   "here": "da9ffdcc479ff8ebf8fc3b8bde2703fee5ab23d9c678130f951fffe81e25a554",
+   "source": "da9ffdcc479ff8ebf8fc3b8bde2703fee5ab23d9c678130f951fffe81e25a554",
+   "identical": true
+  },
+  "integer_vars.py": {
+   "here": "9353d8f1469ceadc9dde1c9bd250a06f2d2a95f219f8f3b7942f3664fdf1b995",
+   "source": "9353d8f1469ceadc9dde1c9bd250a06f2d2a95f219f8f3b7942f3664fdf1b995",
+   "identical": true
+  },
+  "splits.py": {
+   "here": "178dbc5b0c6e77dfc54d6a1cce11d8f9acc31c81bc1110ab5e8bba30d5562b4c",
+   "source": "178dbc5b0c6e77dfc54d6a1cce11d8f9acc31c81bc1110ab5e8bba30d5562b4c",
+   "identical": true
+  }
+ },
+ "tests_at_freeze": "141 passed (132 inherited + 9 new C5)",
+ "addendum_A_pre_rating": {
+  "recorded_utc": "2026-12-17T13:10:36+00:00",
+  "ratings_started": 0,
+  "protocol_sha256_recheck": "149b5767be9f52002f634ca376ebe720f7a6441415ed8a881570bec2677f727c",
+  "sha256": {
+   "private/RATER_BRIEF.md": "0b03998d7cbd0aeb03221886b25ec982e9b3268b9193c37efa4f470520df9b16",
+   "private/ADJUDICATOR_BRIEF.md": "94a7e40908cb2b13309c889e882bf20d693050bb676da6b692fa4c1e3aa10739",
+   "code/05_sample.py": "6bf20d8bec2a125f0a418e6a8bfd633bbc1db64c5ff6978f73d58dd85811d323",
+   "code/06_batches.py": "d7f688da92a11c17932d63ae44ff3946b1bd163ae1d238a8056fa4eb2eec5c64",
+   "code/07_reconcile.py": "9da0bd7a0cc3e55f36b2f7b54991fa18e32fb938067205852e2422bb72e104d4",
+   "code/08_finalize.py": "087e2d8cab79933fac2bce798d3776d6be5365c7c2c795f8382b847babf54689",
+   "code/run_rater.sh": "07d18e414ab45cafa547efca8ddc7742e69847800833a0b4f84bf3aa20341d2e",
+   "code/run_adjudicator.sh": "b432a217c579e151af9fa6d980d517215777d67358d4b7b0819823c50dad7d2b",
+   "code/classify.py": "c2dcd0cdda3cd3054b0fab6560c8a745900af3fa6ba98d4eac72c1afd82e3556",
+   "code/04_phase1.py": "0939e808cb46d027af9836292a236d7dfc81eed822c9c5d575672d674b61c510",
+   "private/dossiers/* (digest of sorted per-file digests)": "904652cb70959d4186fbe06b3bcb193c6432c5af0f6ca55819017dde151bb300",
+   "private/packets/* (digest)": "7fda2f427027cbb0173888559e6ad880c2633235b943bc109acac8e30d5616d2",
+   "private/ratings/batches/* (digest)": "ebdf0140723e7f3e3104e066e85abc30cb1236e8bdafee7eeda494ed37560682",
+   "private/design.json": "96d4f2c810cec18403a4f7a454808b22009df11357a1cd26cbeca404c2a81e6d"
+  },
+  "deviations": {
+   "D0a_bugfix_05_sample": "After phase-1 counts were computed and before any rating: fixed three bugs in code/05_sample.py (KeyError on C5 item labels; row labels containing ' | ' were mis-split so dossiers showed the header as the cell; NCT/DOI masking regex missed IDs glued to preceding letters). Sampling, allocation and blind IDs do not depend on these functions and are unchanged (220 units, same seeds).",
+   "D0b_adjudication_routing": "Clarifies the protocol's 'scan finding reported by only one rater' rule, fixed before any rating: matching scan findings across raters is done by the two adjudicators, so every paper with >=1 scan finding from either rater goes to dual adjudication; a paper with no scan findings whose two rater outcomes are equal is final without adjudication. In adjudicated papers, listed items on which A and B agree (verdict and tier interval) are fixed and not re-ruled.",
+   "D0c_code_written_after_freeze": "code/05-08, run_rater.sh, run_adjudicator.sh and both briefs were written after the protocol freeze and after phase-1 counts were seen; they implement the frozen protocol and are hashed here before any rating."
+  }
+ },
+ "deviation_D1_env_note": {
+  "recorded_utc": "2026-12-17T13:13:25+00:00",
+  "ratings_completed_at_time": "Rater A batch 01 only; other batches in progress",
+  "change": "Added one environment line to both briefs: the lane venv python has scipy (system python3 does not). No rubric or task change. Batches already started used the earlier brief.",
+  "private/RATER_BRIEF.md": "c9e8469a201aae655e79d9f58c85714a53a7ec1229c0b358934a94a685ecdd91",
+  "private/ADJUDICATOR_BRIEF.md": "7d2b4c6f5a7a4e9d5e234dbae8ca6ef872b792ef18a889f6710e7d7fa93c8865"
+ },
+ "addendum_B_pre_adjudication": {
+  "recorded_utc": "2026-12-17T13:34:08+00:00",
+  "adjudications_started": 0,
+  "rater_A_outputs_digest": "a7e7a1744c13c16c956a5291bf80b9f22a515d4e2532d6a0c075682850e57c44",
+  "rater_B_outputs_digest": "7af4ef31df8bd382152ab06c568b0195e9ec8899df221654b25eb60dfed089a7",
+  "adj_packets_digest": "808cf7d8e8b2f49680599032c8edc1a521fc2d1b922988db321c2de5265142ed",
+  "adj_batches_digest": "9a118833c69287826a37c6c81b429c7a58373a16cfedd017a08dc259571a983c",
+  "code/run_adjudicator.sh": "90b3e30703ab6db86d96a779934ed63d4bb39a66a634ead360d92ef49989ab4c",
+  "private/ADJUDICATOR_BRIEF.md": "7d2b4c6f5a7a4e9d5e234dbae8ca6ef872b792ef18a889f6710e7d7fa93c8865",
+  "code/07_reconcile.py": "9da0bd7a0cc3e55f36b2f7b54991fa18e32fb938067205852e2422bb72e104d4",
+  "note_duplicate_rater_B_runs": "Correction: Rater B batches 32 and 34 were not duplicate runs. Each had already written and self-validated its output (5 records, all items) and was terminated in its final turn, after the output file was complete; those outputs were used. No batch ran twice.",
+  "deviation_D2_parallelism": "Added mkdir locks to run_rater.sh mid-run so additional worker pools could share the batch queue; no change to prompts or briefs."
+ },
+ "deviation_D3_posthoc_S7": {
+  "recorded_utc": "2026-12-17T13:50:01+00:00",
+  "after_unblinding": true,
+  "change": "New post-hoc sensitivity S7 (not pre-specified): Tier 3 papers resting only on p-value differences with unchanged significance are demoted to Tier 2. The frozen rubric's 3b text ('conflicting printed values differ by >=10% relative') does not exclude p-values, so the main estimate keeps them in Tier 3. 12 of 33 Tier 3 papers in the sample are affected. Classification by the orchestrator, non-blind.",
+  "private/posthoc_S7.json": "64718ba3b3c12414e80fdf0c2203169eae7eb17ccdca9b7f599e5f5179237372"
+ },
+ "deviation_D4_post_referee": {
+  "recorded_utc": "2026-12-17T14:01:38+00:00",
+  "after_unblinding": true,
+  "change": "After blind referee round 1 (MAJOR): completeness assertions in 08_finalize.py; sensitivity S8 (same-item agreement); design-weighted share and paper-clustered bootstrap for flag verification in 09_estimate.py; new 13_validate_and_flow.py; write-up wording. Main estimates unchanged (KPI 69.03/61.64, Tier 3 13.82/8.61)."
+ },
+ "addendum_C_final_hashes": {
+  "recorded_utc": "2026-12-17T14:01:38+00:00",
+  "sha256": {
+   "PROTOCOL_FROZEN.md": "149b5767be9f52002f634ca376ebe720f7a6441415ed8a881570bec2677f727c",
+   "code/01_fetch_ids.py": "3dd08527af028d743d15a252e4aecca5f8f27e879ab0a9734e010e733a3d5cfb",
+   "code/02_fetch_xml.py": "e8e5ff753c86be673a96f6276c8aea18cd24682478ab29d94de62064e7e3c83f",
+   "code/03_scan.py": "ae2d7237734a7be6e4376b5af2d495a7367985d568e6cf68b63668a1bab59793",
+   "code/04_phase1.py": "0939e808cb46d027af9836292a236d7dfc81eed822c9c5d575672d674b61c510",
+   "code/05_sample.py": "6bf20d8bec2a125f0a418e6a8bfd633bbc1db64c5ff6978f73d58dd85811d323",
+   "code/06_batches.py": "d7f688da92a11c17932d63ae44ff3946b1bd163ae1d238a8056fa4eb2eec5c64",
+   "code/07_reconcile.py": "9da0bd7a0cc3e55f36b2f7b54991fa18e32fb938067205852e2422bb72e104d4",
+   "code/08_finalize.py": "34d64266c2bceb1bede2c99eee4cea3cf842ab6875fa9b2d908aa2e831646ec2",
+   "code/09_estimate.py": "0574ab040dbb9716e89cdf430033e05ae0c0d65d7017d718ebc91eb40191cff4",
+   "code/10_privacy_scan.py": "e0e71af82931e06a84733394f24b9d4d104f3a0d92ba6ba4554c49fd2fb54dbc",
+   "code/11_summary.py": "a0d23bc57eb72784be428fb70223aa87ef98fb39dfea2138d87faaadb63d7282",
+   "code/12_adj_stats.py": "4b24da9c18b79645c6ddc6dc2e950472dbcecc9c988e28cbbd81ecc4b7456d1e",
+   "code/13_validate_and_flow.py": "dcb45f516f98f301cf0fee4c36853dd060ec18ff628e256a7109af13a8a05f2c",
+   "code/checks.py": "7aaeceec0198b0f85f90f926620571f05e19e5ebb6dc4b112b4e1e4bfa0c35a5",
+   "code/classify.py": "c2dcd0cdda3cd3054b0fab6560c8a745900af3fa6ba98d4eac72c1afd82e3556",
+   "code/common.py": "9a35bed149a5e685000f958cc1b85ae87379bb8f882a93b2eb6c8e27d1772aef",
+   "code/extract.py": "da9ffdcc479ff8ebf8fc3b8bde2703fee5ab23d9c678130f951fffe81e25a554",
+   "code/integer_vars.py": "9353d8f1469ceadc9dde1c9bd250a06f2d2a95f219f8f3b7942f3664fdf1b995",
+   "code/run_adjudicator.sh": "90b3e30703ab6db86d96a779934ed63d4bb39a66a634ead360d92ef49989ab4c",
+   "code/run_rater.sh": "fa8f6bfceb6c0f168e19f9f3353334c360ae5f6af47f4d6ca0b4b6b1c0c9885d",
+   "code/splits.py": "178dbc5b0c6e77dfc54d6a1cce11d8f9acc31c81bc1110ab5e8bba30d5562b4c",
+   "code/subgroup.py": "e6ac5c9e10c6e11c24ae13c6985d6e7b8262e7e24056c8dc7d1d680b4ee19252",
+   "private/ADJUDICATOR_BRIEF.md": "7d2b4c6f5a7a4e9d5e234dbae8ca6ef872b792ef18a889f6710e7d7fa93c8865",
+   "private/RATER_BRIEF.md": "c9e8469a201aae655e79d9f58c85714a53a7ec1229c0b358934a94a685ecdd91",
+   "private/posthoc_S7.json": "64718ba3b3c12414e80fdf0c2203169eae7eb17ccdca9b7f599e5f5179237372",
+   "referee/REFEREE_R1_CODEX.md": "9a0df85214cb86ca119b97bab83ec3dd4a69a8ed2359c1adb33c0f6044392ff5",
+   "referee/RESPONSE_R1.md": "dc694fcafb5f053f0ef7227a51df10919fc1ceedf6d083534f886b48bf320b95",
+   "tests/test_checks.py": "07cf3a3cc0b64492100b1630e6ce0483c896475d71b3d2f0661041da8ac67188",
+   "tests/test_extract.py": "2b854afe1e310be8d06dd04833509f46e242392c6b83b67792b14b5f7aa7360d",
+   "tests/test_published_cases.py": "bd4f976cdb4745161c192f9c7f3d1c85f1a540bc02dd26a81bf77e58ec5a8146",
+   "tests/test_subgroup.py": "f08f8c30a0bbe4f8183c14e6c4c2a5def4472b93554a186a8c9812256ca86666"
+  },
+  "protocol_sha256_recheck": "149b5767be9f52002f634ca376ebe720f7a6441415ed8a881570bec2677f727c",
+  "notes": {
+   "erratum_D0c": "D0c said code/05-08 were written after the freeze. Correction: 05_sample.py existed at the freeze and is hashed in the top-level sha256 block; D0a explains why its hash changed before rating. 06_batches.py, 07_reconcile.py, 08_finalize.py, run_rater.sh, run_adjudicator.sh and both briefs were written after the freeze and hashed in addendum A before any rating.",
+   "run_rater.sh": "hash differs from addendum A because of the D2 lock edit (mid-rating, no prompt change); final hash above.",
+   "run_adjudicator.sh": "hash in addendum A = first version; addendum B = after adding locks and renaming the scratch folder to scratch_<R>/adjNN, both before any adjudication started; unchanged since.",
+   "09_estimate.py": "written after phase-2 ratings began, not hashed before unblinding. Edited after unblinding: OA_FINAL/OA_EST_OUT environment overrides (used only for a dry run on mock adjudications written to /tmp), S7 (D3) and the D4 additions. No pre-S7 copy was kept. The main-estimate functions (ht, block, boot) were not edited after the first real run.",
+   "10_privacy_scan.py, 11_summary.py, 12_adj_stats.py, 13_validate_and_flow.py": "written after the freeze; hashed here only."
+  }
+ }
+}

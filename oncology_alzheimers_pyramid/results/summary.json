@@ -1,0 +1,1505 @@
+{
+ "title": "Oncology & Alzheimer's clinical-trial arithmetic and conclusion-impact pyramid audit",
+ "protocol_version": "oa_pyramid_protocol_v1.0",
+ "protocol_freeze_utc": "2026-12-17T13:05:57+00:00",
+ "protocol_sha256": "149b5767be9f52002f634ca376ebe720f7a6441415ed8a881570bec2677f727c",
+ "floor_not_ceiling": "Every prevalence counts only printed internal contradictions visible to the frozen checks and the bounded reviewer scan. It is a lower bound (floor), not a ceiling.",
+ "corpus_snapshot_utc": "2026-12-17T13:06:12Z",
+ "cohorts": {
+  "oncology": {
+   "candidates_after_overlap_drop": 13642,
+   "N_target": 1000,
+   "N_analysis_set": 1000,
+   "denominator_checkable_papers": 613,
+   "checkable_rate_pct": 61.3,
+   "checkable_rate_wilson95_pct": [
+    58.24,
+    64.27
+   ],
+   "raw_flag_rate_among_checkable_pct": 29.85,
+   "raw_flag_rate_wilson95_pct": [
+    26.37,
+    33.59
+   ],
+   "raw_flag_rate_clopper_pearson95_pct": [
+    26.25,
+    33.65
+   ],
+   "raw_flagged_papers": 183,
+   "papers_with_family_flag": {
+    "PCT": 148,
+    "SUM": 26,
+    "STAT": 25
+   },
+   "phase1_strata_N": {
+    "F1_PCT": 148,
+    "F2_SUM": 17,
+    "F3_STAT": 18,
+    "U_UNFLAGGED": 430,
+    "NC_NOT_CHECKABLE": 387
+   },
+   "phase2_sample_n": {
+    "F1_PCT": 37,
+    "F2_SUM": 11,
+    "F3_STAT": 12,
+    "U_UNFLAGGED": 50
+   },
+   "items_checkable_by_check": {
+    "C1": 159,
+    "C2": 34002,
+    "C3": 14,
+    "C4": 791,
+    "C5_C5a": 204,
+    "C5_C5b": 2389
+   },
+   "items_flagged_by_check": {
+    "C1": 21,
+    "C2": 474,
+    "C4": 22,
+    "C5_C5a": 19,
+    "C5_C5b": 13
+   },
+   "caps_and_truncations": {
+    "oncology_random_subset": "1000 of 13642 candidates (seeded order)",
+    "phase1_item_cap": "none",
+    "phase2_items_shown_per_paper_max": 6,
+    "phase2_flag_items_shown_max": 4,
+    "flagged_sample_cap": 60,
+    "unflagged_sample_cap": 50,
+    "reviewer_scan_findings_max_per_rater": 3
+   },
+   "KPI_confirmed_discrepancy_prevalence_among_checkable": {
+    "point_pct": 69.03,
+    "wilson95": [
+     0.593319,
+     0.773052
+    ],
+    "clopper_pearson95": [
+     0.5892,
+     0.779657
+    ],
+    "bootstrap95": [
+     0.590209,
+     0.785778
+    ],
+    "bootstrap95_jeffreys": [
+     0.585777,
+     0.778006
+    ],
+    "kish_n_eff": 98.5
+   },
+   "KPI_over_all_analysis_set": {
+    "point_pct": 42.32,
+    "bootstrap95": [
+     0.361798,
+     0.481682
+    ],
+    "wilson95": [
+     0.363705,
+     0.473881
+    ]
+   },
+   "pyramid_prevalence_among_checkable": {
+    "tier_1": {
+     "point_pct": 32.94,
+     "wilson95": [
+      0.248566,
+      0.421818
+     ],
+     "clopper_pearson95": [
+      0.242682,
+      0.425632
+     ],
+     "bootstrap95": [
+      0.238036,
+      0.424563
+     ],
+     "bootstrap95_jeffreys": [
+      0.243811,
+      0.430297
+     ]
+    },
+    "tier_2": {
+     "point_pct": 20.86,
+     "wilson95": [
+      0.142201,
+      0.295446
+     ],
+     "clopper_pearson95": [
+      0.135838,
+      0.298342
+     ],
+     "bootstrap95": [
+      0.129394,
+      0.295016
+     ],
+     "bootstrap95_jeffreys": [
+      0.140152,
+      0.305245
+     ]
+    },
+    "tier_3": {
+     "point_pct": 13.82,
+     "wilson95": [
+      0.085322,
+      0.216199
+     ],
+     "clopper_pearson95": [
+      0.079139,
+      0.21835
+     ],
+     "bootstrap95": [
+      0.073367,
+      0.212869
+     ],
+     "bootstrap95_jeffreys": [
+      0.083864,
+      0.225561
+     ]
+    },
+    "tier_3a": {
+     "point_pct": 3.29,
+     "wilson95": [
+      0.014016,
+      0.075447
+     ],
+     "clopper_pearson95": [
+      0.010598,
+      0.075868
+     ],
+     "bootstrap95": [
+      0.007613,
+      0.069305
+     ],
+     "bootstrap95_jeffreys": [
+      0.017495,
+      0.088443
+     ]
+    },
+    "tier_3b_only": {
+     "point_pct": 10.53,
+     "wilson95": [
+      0.059068,
+      0.180747
+     ],
+     "clopper_pearson95": [
+      0.052778,
+      0.182676
+     ],
+     "bootstrap95": [
+      0.046518,
+      0.174753
+     ],
+     "bootstrap95_jeffreys": [
+      0.059033,
+      0.189155
+     ]
+    },
+    "tier_U": {
+     "point_pct": 1.4,
+     "wilson95": [
+      0.002676,
+      0.070169
+     ],
+     "clopper_pearson95": [
+      0.000493,
+      0.070478
+     ],
+     "bootstrap95": [
+      0.0,
+      0.043167
+     ],
+     "bootstrap95_jeffreys": [
+      0.004346,
+      0.068159
+     ]
+    },
+    "tier_2_or_3": {
+     "point_pct": 34.69,
+     "wilson95": [
+      0.262469,
+      0.442159
+     ],
+     "clopper_pearson95": [
+      0.256365,
+      0.446329
+     ],
+     "bootstrap95": [
+      0.248867,
+      0.445905
+     ],
+     "bootstrap95_jeffreys": [
+      0.256513,
+      0.449418
+     ]
+    },
+    "touches_primary_or_headline": {
+     "point_pct": 48.89,
+     "wilson95": [
+      0.39254,
+      0.586019
+     ],
+     "clopper_pearson95": [
+      0.386883,
+      0.591528
+     ],
+     "bootstrap95": [
+      0.383894,
+      0.595703
+     ],
+     "bootstrap95_jeffreys": [
+      0.385956,
+      0.592349
+     ]
+    }
+   },
+   "pyramid_mix_among_confirmed": {
+    "tier_1": 0.4772,
+    "tier_2": 0.3022,
+    "tier_3": 0.2003,
+    "tier_U": 0.0203
+   },
+   "per_stratum_raw": {
+    "F1_PCT": {
+     "k": 37,
+     "n": 37,
+     "N": 148,
+     "cp95": [
+      0.9051,
+      1.0
+     ]
+    },
+    "F2_SUM": {
+     "k": 6,
+     "n": 11,
+     "N": 17,
+     "cp95": [
+      0.2338,
+      0.8325
+     ]
+    },
+    "F3_STAT": {
+     "k": 11,
+     "n": 12,
+     "N": 18,
+     "cp95": [
+      0.6152,
+      0.9979
+     ]
+    },
+    "U_UNFLAGGED": {
+     "k": 29,
+     "n": 50,
+     "N": 430,
+     "cp95": [
+      0.4321,
+      0.7181
+     ]
+    }
+   },
+   "tier3_per_stratum_raw": {
+    "F1_PCT": {
+     "k": 6,
+     "n": 37,
+     "N": 148,
+     "cp95": [
+      0.0619,
+      0.3201
+     ]
+    },
+    "F2_SUM": {
+     "k": 3,
+     "n": 11,
+     "N": 17,
+     "cp95": [
+      0.0602,
+      0.6097
+     ]
+    },
+    "F3_STAT": {
+     "k": 3,
+     "n": 12,
+     "N": 18,
+     "cp95": [
+      0.0549,
+      0.5719
+     ]
+    },
+    "U_UNFLAGGED": {
+     "k": 6,
+     "n": 50,
+     "N": 430,
+     "cp95": [
+      0.0453,
+      0.2431
+     ]
+    }
+   },
+   "flag_verification": {
+    "by_family": {
+     "PCT": {
+      "confirmed": 65,
+      "shown": 71,
+      "rate": 0.9155,
+      "wilson95": [
+       0.8276,
+       0.9607
+      ]
+     },
+     "STAT": {
+      "confirmed": 18,
+      "shown": 26,
+      "rate": 0.6923,
+      "wilson95": [
+       0.5001,
+       0.835
+      ]
+     },
+     "SUM": {
+      "confirmed": 2,
+      "shown": 14,
+      "rate": 0.1429,
+      "wilson95": [
+       0.0401,
+       0.3994
+      ]
+     }
+    },
+    "all": {
+     "confirmed": 85,
+     "shown": 111,
+     "rate": 0.7658,
+     "paper_cluster_bootstrap95": [
+      0.6421,
+      0.8739
+     ],
+     "wilson95": [
+      0.6789,
+      0.8348
+     ]
+    },
+    "not_confirmed_reasons": {
+     "CONSISTENT": 6,
+     "MIXED": 14,
+     "METHOD_EXPLAINED": 6
+    },
+    "unadjudicated_items_in_agreed_papers": 3
+   },
+   "flagged_sample_papers": {
+    "design_weighted_share_with_any_confirmed": 0.9496,
+    "n": 60,
+    "no_confirmed_discrepancy_benign_or_explained": 6,
+    "rate": 0.1,
+    "wilson95": [
+     0.0466,
+     0.2015
+    ]
+   },
+   "unflagged_sample_papers": {
+    "n": 50,
+    "with_confirmed_discrepancy": 29,
+    "cp95": [
+     0.4321,
+     0.7181
+    ]
+   },
+   "sensitivity": {
+    "S1_uncertain_up_promoted": {
+     "tier_3": {
+      "point_pct": 24.18,
+      "bootstrap95": [
+       0.156509,
+       0.332879
+      ],
+      "wilson95": [
+       0.169484,
+       0.332666
+      ]
+     },
+     "tier_2_or_3": {
+      "point_pct": 37.74,
+      "bootstrap95": [
+       0.276991,
+       0.479031
+      ],
+      "wilson95": [
+       0.289499,
+       0.474145
+      ]
+     }
+    },
+    "S2_tier3_3a_only": {
+     "tier_3": {
+      "point_pct": 3.29,
+      "bootstrap95": [
+       0.007613,
+       0.069305
+      ],
+      "wilson95": [
+       0.014016,
+       0.075447
+      ]
+     }
+    },
+    "S3_tierU_to_tier1": {
+     "tier_3": {
+      "point_pct": 13.82,
+      "bootstrap95": [
+       0.073367,
+       0.212869
+      ],
+      "wilson95": [
+       0.085322,
+       0.216199
+      ]
+     },
+     "tier_1": {
+      "point_pct": 34.35,
+      "bootstrap95": [
+       0.249991,
+       0.441201
+      ],
+      "wilson95": [
+       0.260541,
+       0.437151
+      ]
+     }
+    },
+    "S3_tierU_to_tier3": {
+     "tier_3": {
+      "point_pct": 15.23,
+      "bootstrap95": [
+       0.081973,
+       0.231657
+      ],
+      "wilson95": [
+       0.095671,
+       0.233676
+      ]
+     }
+    },
+    "S4_rater_A_only": {
+     "any": {
+      "point_pct": 45.43,
+      "bootstrap95": [
+       0.366635,
+       0.54862
+      ],
+      "wilson95": [
+       0.374641,
+       0.536356
+      ]
+     },
+     "tier_3": {
+      "point_pct": 6.91,
+      "bootstrap95": [
+       0.022673,
+       0.12594
+      ],
+      "wilson95": [
+       0.034579,
+       0.13325
+      ]
+     }
+    },
+    "S4_rater_B_only": {
+     "any": {
+      "point_pct": 73.24,
+      "bootstrap95": [
+       0.635695,
+       0.824175
+      ],
+      "wilson95": [
+       0.635884,
+       0.810968
+      ]
+     },
+     "tier_3": {
+      "point_pct": 27.79,
+      "bootstrap95": [
+       0.190215,
+       0.373176
+      ],
+      "wilson95": [
+       0.201313,
+       0.370232
+      ]
+     }
+    },
+    "S_HIGH_single_adjudicator_confirmations": {
+     "any": {
+      "point_pct": 76.05,
+      "bootstrap95": [
+       0.664698,
+       0.849403
+      ],
+      "wilson95": [
+       0.665014,
+       0.835467
+      ]
+     },
+     "tier_3": {
+      "point_pct": 18.59,
+      "bootstrap95": [
+       0.109594,
+       0.269558
+      ],
+      "wilson95": [
+       0.1233,
+       0.270391
+      ]
+     }
+    },
+    "S5_checker_listed_items_only": {
+     "any": {
+      "point_pct": 27.35,
+      "bootstrap95": [
+       0.230132,
+       0.321581
+      ],
+      "wilson95": [
+       0.245851,
+       0.302975
+      ]
+     },
+     "tier_3": {
+      "point_pct": 0.49,
+      "bootstrap95": [
+       0.0,
+       0.013051
+      ],
+      "wilson95": [
+       0.00232,
+       0.010294
+      ]
+     }
+    },
+    "S7_posthoc_pvalue_only_tier3_demoted": {
+     "tier_3": {
+      "point_pct": 6.91,
+      "bootstrap95": [
+       0.026667,
+       0.120843
+      ],
+      "wilson95": [
+       0.037351,
+       0.124229
+      ]
+     },
+     "tier_2_or_3": {
+      "point_pct": 34.69,
+      "bootstrap95": [
+       0.248867,
+       0.445905
+      ],
+      "wilson95": [
+       0.262469,
+       0.442159
+      ]
+     }
+    },
+    "S8_strict_same_item_agreement": {
+     "any": {
+      "point_pct": 69.03,
+      "bootstrap95": [
+       0.590209,
+       0.785778
+      ],
+      "wilson95": [
+       0.593319,
+       0.773052
+      ]
+     },
+     "tier_3": {
+      "point_pct": 13.82,
+      "bootstrap95": [
+       0.073367,
+       0.212869
+      ],
+      "wilson95": [
+       0.085322,
+       0.216199
+      ]
+     }
+    },
+    "S6_no_duplicate_value_findings": {
+     "any": {
+      "point_pct": 48.38,
+      "bootstrap95": [
+       0.39286,
+       0.578553
+      ],
+      "wilson95": [
+       0.400731,
+       0.567843
+      ]
+     },
+     "tier_3": {
+      "point_pct": 7.55,
+      "bootstrap95": [
+       0.02879,
+       0.133677
+      ],
+      "wilson95": [
+       0.039489,
+       0.139683
+      ]
+     }
+    }
+   },
+   "agreement_A_vs_B": {
+    "n_papers": 110,
+    "confirmed_yes_no": {
+     "raw_agreement": 0.7273,
+     "cohen_kappa": 0.3991,
+     "A_yes": 64,
+     "B_yes": 86
+    },
+    "paper_outcome_5cat": {
+     "raw_agreement": 0.5091,
+     "cohen_kappa": 0.3509,
+     "A_counts": {
+      "TIER_3": 9,
+      "NONE": 46,
+      "TIER_2": 19,
+      "TIER_1": 36
+     },
+     "B_counts": {
+      "TIER_3": 35,
+      "NONE": 24,
+      "TIER_1": 33,
+      "TIER_2": 18
+     }
+    },
+    "ordered_linear_weighted_kappa_excl_U": {
+     "n": 110,
+     "kappa_w": 0.3601
+    },
+    "sent_to_adjudication": 74
+   },
+   "routes": {
+    "adjudicated": 74,
+    "agreed": 36
+   }
+  },
+  "alzheimers": {
+   "candidates_after_overlap_drop": 858,
+   "N_target": 1000,
+   "N_analysis_set": 837,
+   "denominator_checkable_papers": 520,
+   "checkable_rate_pct": 62.13,
+   "checkable_rate_wilson95_pct": [
+    58.79,
+    65.35
+   ],
+   "raw_flag_rate_among_checkable_pct": 27.88,
+   "raw_flag_rate_wilson95_pct": [
+    24.2,
+    31.89
+   ],
+   "raw_flag_rate_clopper_pearson95_pct": [
+    24.07,
+    31.95
+   ],
+   "raw_flagged_papers": 145,
+   "papers_with_family_flag": {
+    "PCT": 109,
+    "SUM": 27,
+    "STAT": 19
+   },
+   "phase1_strata_N": {
+    "F1_PCT": 109,
+    "F2_SUM": 19,
+    "F3_STAT": 17,
+    "U_UNFLAGGED": 375,
+    "NC_NOT_CHECKABLE": 317
+   },
+   "phase2_sample_n": {
+    "F1_PCT": 35,
+    "F2_SUM": 13,
+    "F3_STAT": 12,
+    "U_UNFLAGGED": 50
+   },
+   "items_checkable_by_check": {
+    "C1": 847,
+    "C2": 21282,
+    "C3": 264,
+    "C4": 111,
+    "C5_C5a": 202,
+    "C5_C5b": 1692
+   },
+   "items_flagged_by_check": {
+    "C1": 37,
+    "C2": 676,
+    "C3": 6,
+    "C4": 1,
+    "C5_C5a": 18,
+    "C5_C5b": 32
+   },
+   "caps_and_truncations": {
+    "oncology_random_subset": "all usable candidates",
+    "phase1_item_cap": "none",
+    "phase2_items_shown_per_paper_max": 6,
+    "phase2_flag_items_shown_max": 4,
+    "flagged_sample_cap": 60,
+    "unflagged_sample_cap": 50,
+    "reviewer_scan_findings_max_per_rater": 3
+   },
+   "KPI_confirmed_discrepancy_prevalence_among_checkable": {
+    "point_pct": 61.64,
+    "wilson95": [
+     0.518635,
+     0.705537
+    ],
+    "clopper_pearson95": [
+     0.513989,
+     0.711704
+    ],
+    "bootstrap95": [
+     0.512713,
+     0.719322
+    ],
+    "bootstrap95_jeffreys": [
+     0.510733,
+     0.711948
+    ],
+    "kish_n_eff": 100.4
+   },
+   "KPI_over_all_analysis_set": {
+    "point_pct": 38.29,
+    "bootstrap95": [
+     0.318531,
+     0.446891
+    ],
+    "wilson95": [
+     0.32221,
+     0.438327
+    ]
+   },
+   "pyramid_prevalence_among_checkable": {
+    "tier_1": {
+     "point_pct": 32.41,
+     "wilson95": [
+      0.243748,
+      0.416264
+     ],
+     "clopper_pearson95": [
+      0.237846,
+      0.420035
+     ],
+     "bootstrap95": [
+      0.229961,
+      0.421979
+     ],
+     "bootstrap95_jeffreys": [
+      0.238536,
+      0.426557
+     ]
+    },
+    "tier_2": {
+     "point_pct": 17.98,
+     "wilson95": [
+      0.118138,
+      0.264053
+     ],
+     "clopper_pearson95": [
+      0.111738,
+      0.266693
+     ],
+     "bootstrap95": [
+      0.105049,
+      0.264737
+     ],
+     "bootstrap95_jeffreys": [
+      0.116017,
+      0.273685
+     ]
+    },
+    "tier_3": {
+     "point_pct": 8.61,
+     "wilson95": [
+      0.04907,
+      0.146764
+     ],
+     "clopper_pearson95": [
+      0.044169,
+      0.147958
+     ],
+     "bootstrap95": [
+      0.038048,
+      0.144419
+     ],
+     "bootstrap95_jeffreys": [
+      0.050414,
+      0.160788
+     ]
+    },
+    "tier_3a": {
+     "point_pct": 0.88,
+     "wilson95": [
+      0.002926,
+      0.026153
+     ],
+     "clopper_pearson95": [
+      0.001723,
+      0.0261
+     ],
+     "bootstrap95": [
+      0.0,
+      0.023736
+     ],
+     "bootstrap95_jeffreys": [
+      0.00491,
+      0.052138
+     ]
+    },
+    "tier_3b_only": {
+     "point_pct": 7.73,
+     "wilson95": [
+      0.041909,
+      0.138269
+     ],
+     "clopper_pearson95": [
+      0.036884,
+      0.139451
+     ],
+     "bootstrap95": [
+      0.030519,
+      0.134161
+     ],
+     "bootstrap95_jeffreys": [
+      0.043896,
+      0.150085
+     ]
+    },
+    "tier_U": {
+     "point_pct": 2.64,
+     "wilson95": [
+      0.008992,
+      0.074963
+     ],
+     "clopper_pearson95": [
+      0.005442,
+      0.075429
+     ],
+     "bootstrap95": [
+      0.0,
+      0.063902
+     ],
+     "bootstrap95_jeffreys": [
+      0.011273,
+      0.083967
+     ]
+    },
+    "tier_2_or_3": {
+     "point_pct": 26.59,
+     "wilson95": [
+      0.192144,
+      0.355546
+     ],
+     "clopper_pearson95": [
+      0.186048,
+      0.358848
+     ],
+     "bootstrap95": [
+      0.178748,
+      0.359332
+     ],
+     "bootstrap95_jeffreys": [
+      0.187558,
+      0.366178
+     ]
+    },
+    "touches_primary_or_headline": {
+     "point_pct": 34.22,
+     "wilson95": [
+      0.259501,
+      0.435745
+     ],
+     "clopper_pearson95": [
+      0.253574,
+      0.43973
+     ],
+     "bootstrap95": [
+      0.248805,
+      0.438785
+     ],
+     "bootstrap95_jeffreys": [
+      0.252858,
+      0.443937
+     ]
+    }
+   },
+   "pyramid_mix_among_confirmed": {
+    "tier_1": 0.5257,
+    "tier_2": 0.2917,
+    "tier_3": 0.1397,
+    "tier_U": 0.0428
+   },
+   "per_stratum_raw": {
+    "F1_PCT": {
+     "k": 33,
+     "n": 35,
+     "N": 109,
+     "cp95": [
+      0.8084,
+      0.993
+     ]
+    },
+    "F2_SUM": {
+     "k": 11,
+     "n": 13,
+     "N": 19,
+     "cp95": [
+      0.5455,
+      0.9808
+     ]
+    },
+    "F3_STAT": {
+     "k": 10,
+     "n": 12,
+     "N": 17,
+     "cp95": [
+      0.5159,
+      0.9791
+     ]
+    },
+    "U_UNFLAGGED": {
+     "k": 25,
+     "n": 50,
+     "N": 375,
+     "cp95": [
+      0.3553,
+      0.6447
+     ]
+    }
+   },
+   "tier3_per_stratum_raw": {
+    "F1_PCT": {
+     "k": 3,
+     "n": 35,
+     "N": 109,
+     "cp95": [
+      0.018,
+      0.2306
+     ]
+    },
+    "F2_SUM": {
+     "k": 4,
+     "n": 13,
+     "N": 19,
+     "cp95": [
+      0.0909,
+      0.6143
+     ]
+    },
+    "F3_STAT": {
+     "k": 5,
+     "n": 12,
+     "N": 17,
+     "cp95": [
+      0.1517,
+      0.7233
+     ]
+    },
+    "U_UNFLAGGED": {
+     "k": 3,
+     "n": 50,
+     "N": 375,
+     "cp95": [
+      0.0125,
+      0.1655
+     ]
+    }
+   },
+   "flag_verification": {
+    "by_family": {
+     "PCT": {
+      "confirmed": 47,
+      "shown": 81,
+      "rate": 0.5802,
+      "wilson95": [
+       0.4715,
+       0.6817
+      ]
+     },
+     "STAT": {
+      "confirmed": 16,
+      "shown": 22,
+      "rate": 0.7273,
+      "wilson95": [
+       0.5185,
+       0.8685
+      ]
+     },
+     "SUM": {
+      "confirmed": 17,
+      "shown": 28,
+      "rate": 0.6071,
+      "wilson95": [
+       0.4241,
+       0.7643
+      ]
+     }
+    },
+    "all": {
+     "confirmed": 80,
+     "shown": 131,
+     "rate": 0.6107,
+     "paper_cluster_bootstrap95": [
+      0.4748,
+      0.75
+     ],
+     "wilson95": [
+      0.5252,
+      0.6899
+     ]
+    },
+    "not_confirmed_reasons": {
+     "CONSISTENT": 25,
+     "UNSPECIFIED": 1,
+     "METHOD_EXPLAINED": 12,
+     "EXTRACTION_ARTIFACT": 2,
+     "MIXED": 11
+    },
+    "unadjudicated_items_in_agreed_papers": 3
+   },
+   "flagged_sample_papers": {
+    "design_weighted_share_with_any_confirmed": 0.9173,
+    "n": 60,
+    "no_confirmed_discrepancy_benign_or_explained": 6,
+    "rate": 0.1,
+    "wilson95": [
+     0.0466,
+     0.2015
+    ]
+   },
+   "unflagged_sample_papers": {
+    "n": 50,
+    "with_confirmed_discrepancy": 25,
+    "cp95": [
+     0.3553,
+     0.6447
+    ]
+   },
+   "sensitivity": {
+    "S1_uncertain_up_promoted": {
+     "tier_3": {
+      "point_pct": 14.44,
+      "bootstrap95": [
+       0.082136,
+       0.215808
+      ],
+      "wilson95": [
+       0.093523,
+       0.216453
+      ]
+     },
+     "tier_2_or_3": {
+      "point_pct": 30.63,
+      "bootstrap95": [
+       0.214598,
+       0.403044
+      ],
+      "wilson95": [
+       0.227025,
+       0.398938
+      ]
+     }
+    },
+    "S2_tier3_3a_only": {
+     "tier_3": {
+      "point_pct": 0.88,
+      "bootstrap95": [
+       0.0,
+       0.023736
+      ],
+      "wilson95": [
+       0.002926,
+       0.026153
+      ]
+     }
+    },
+    "S3_tierU_to_tier1": {
+     "tier_3": {
+      "point_pct": 8.61,
+      "bootstrap95": [
+       0.038048,
+       0.144419
+      ],
+      "wilson95": [
+       0.04907,
+       0.146764
+      ]
+     },
+     "tier_1": {
+      "point_pct": 35.05,
+      "bootstrap95": [
+       0.254967,
+       0.450011
+      ],
+      "wilson95": [
+       0.267711,
+       0.4433
+      ]
+     }
+    },
+    "S3_tierU_to_tier3": {
+     "tier_3": {
+      "point_pct": 11.25,
+      "bootstrap95": [
+       0.056026,
+       0.178913
+      ],
+      "wilson95": [
+       0.068282,
+       0.179831
+      ]
+     }
+    },
+    "S4_rater_A_only": {
+     "any": {
+      "point_pct": 42.9,
+      "bootstrap95": [
+       0.339736,
+       0.523724
+      ],
+      "wilson95": [
+       0.347809,
+       0.514126
+      ]
+     },
+     "tier_3": {
+      "point_pct": 3.17,
+      "bootstrap95": [
+       0.011391,
+       0.056944
+      ],
+      "wilson95": [
+       0.018419,
+       0.053947
+      ]
+     }
+    },
+    "S4_rater_B_only": {
+     "any": {
+      "point_pct": 58.44,
+      "bootstrap95": [
+       0.481467,
+       0.687323
+      ],
+      "wilson95": [
+       0.487778,
+       0.674852
+      ]
+     },
+     "tier_3": {
+      "point_pct": 20.49,
+      "bootstrap95": [
+       0.128471,
+       0.28917
+      ],
+      "wilson95": [
+       0.1414,
+       0.287253
+      ]
+     }
+    },
+    "S_HIGH_single_adjudicator_confirmations": {
+     "any": {
+      "point_pct": 64.8,
+      "bootstrap95": [
+       0.544747,
+       0.749546
+      ],
+      "wilson95": [
+       0.549284,
+       0.73556
+      ]
+     },
+     "tier_3": {
+      "point_pct": 10.9,
+      "bootstrap95": [
+       0.053794,
+       0.172577
+      ],
+      "wilson95": [
+       0.065893,
+       0.174893
+      ]
+     }
+    },
+    "S5_checker_listed_items_only": {
+     "any": {
+      "point_pct": 20.86,
+      "bootstrap95": [
+       0.166991,
+       0.253508
+      ],
+      "wilson95": [
+       0.184417,
+       0.235087
+      ]
+     },
+     "tier_3": {
+      "point_pct": 1.09,
+      "bootstrap95": [
+       0.002404,
+       0.023077
+      ],
+      "wilson95": [
+       0.006946,
+       0.017058
+      ]
+     }
+    },
+    "S7_posthoc_pvalue_only_tier3_demoted": {
+     "tier_3": {
+      "point_pct": 6.97,
+      "bootstrap95": [
+       0.023315,
+       0.127456
+      ],
+      "wilson95": [
+       0.03513,
+       0.133466
+      ]
+     },
+     "tier_2_or_3": {
+      "point_pct": 26.59,
+      "bootstrap95": [
+       0.178748,
+       0.359332
+      ],
+      "wilson95": [
+       0.192144,
+       0.355546
+      ]
+     }
+    },
+    "S8_strict_same_item_agreement": {
+     "any": {
+      "point_pct": 61.37,
+      "bootstrap95": [
+       0.510153,
+       0.717331
+      ],
+      "wilson95": [
+       0.515993,
+       0.702948
+      ]
+     },
+     "tier_3": {
+      "point_pct": 8.61,
+      "bootstrap95": [
+       0.038048,
+       0.144419
+      ],
+      "wilson95": [
+       0.04907,
+       0.146764
+      ]
+     }
+    },
+    "S6_no_duplicate_value_findings": {
+     "any": {
+      "point_pct": 51.51,
+      "bootstrap95": [
+       0.413749,
+       0.618658
+      ],
+      "wilson95": [
+       0.421615,
+       0.607445
+      ]
+     },
+     "tier_3": {
+      "point_pct": 3.97,
+      "bootstrap95": [
+       0.00625,
+       0.084648
+      ],
+      "wilson95": [
+       0.015927,
+       0.095713
+      ]
+     }
+    }
+   },
+   "agreement_A_vs_B": {
+    "n_papers": 110,
+    "confirmed_yes_no": {
+     "raw_agreement": 0.7455,
+     "cohen_kappa": 0.4595,
+     "A_yes": 63,
+     "B_yes": 77
+    },
+    "paper_outcome_5cat": {
+     "raw_agreement": 0.5364,
+     "cohen_kappa": 0.367,
+     "A_counts": {
+      "TIER_1": 42,
+      "TIER_2": 13,
+      "NONE": 47,
+      "TIER_3": 8
+     },
+     "B_counts": {
+      "TIER_1": 29,
+      "TIER_2": 17,
+      "NONE": 33,
+      "TIER_3": 31
+     }
+    },
+    "ordered_linear_weighted_kappa_excl_U": {
+     "n": 110,
+     "kappa_w": 0.3867
+    },
+    "sent_to_adjudication": 75
+   },
+   "routes": {
+    "adjudicated": 75,
+    "agreed": 35
+   }
+  }
+ },
+ "agreement_all": {
+  "n_papers": 220,
+  "confirmed_yes_no": {
+   "raw_agreement": 0.7364,
+   "cohen_kappa": 0.4303,
+   "A_yes": 127,
+   "B_yes": 163
+  },
+  "paper_outcome_5cat": {
+   "raw_agreement": 0.5227,
+   "cohen_kappa": 0.3587,
+   "A_counts": {
+    "TIER_3": 17,
+    "TIER_1": 78,
+    "TIER_2": 32,
+    "NONE": 93
+   },
+   "B_counts": {
+    "TIER_3": 66,
+    "TIER_1": 62,
+    "TIER_2": 35,
+    "NONE": 57
+   }
+  },
+  "ordered_linear_weighted_kappa_excl_U": {
+   "n": 220,
+   "kappa_w": 0.3741
+  },
+  "sent_to_adjudication": 149
+ },
+ "raters": {
+  "A": "Claude Sonnet 5.5 (headless claude -p)",
+  "B": "Codex CLI (codex exec, default model)",
+  "adjudicator_C": "Claude Opus 5.5 (headless claude -p)",
+  "adjudicator_D": "Codex CLI"
+ },
+ "deviations": {
+  "addendum_A_pre_rating": {
+   "recorded_utc": "2026-12-17T13:10:36+00:00",
+   "ratings_started": 0,
+   "protocol_sha256_recheck": "149b5767be9f52002f634ca376ebe720f7a6441415ed8a881570bec2677f727c",
+   "sha256": {
+    "private/RATER_BRIEF.md": "0b03998d7cbd0aeb03221886b25ec982e9b3268b9193c37efa4f470520df9b16",
+    "private/ADJUDICATOR_BRIEF.md": "94a7e40908cb2b13309c889e882bf20d693050bb676da6b692fa4c1e3aa10739",
+    "code/05_sample.py": "6bf20d8bec2a125f0a418e6a8bfd633bbc1db64c5ff6978f73d58dd85811d323",
+    "code/06_batches.py": "d7f688da92a11c17932d63ae44ff3946b1bd163ae1d238a8056fa4eb2eec5c64",
+    "code/07_reconcile.py": "9da0bd7a0cc3e55f36b2f7b54991fa18e32fb938067205852e2422bb72e104d4",
+    "code/08_finalize.py": "087e2d8cab79933fac2bce798d3776d6be5365c7c2c795f8382b847babf54689",
+    "code/run_rater.sh": "07d18e414ab45cafa547efca8ddc7742e69847800833a0b4f84bf3aa20341d2e",
+    "code/run_adjudicator.sh": "b432a217c579e151af9fa6d980d517215777d67358d4b7b0819823c50dad7d2b",
+    "code/classify.py": "c2dcd0cdda3cd3054b0fab6560c8a745900af3fa6ba98d4eac72c1afd82e3556",
+    "code/04_phase1.py": "0939e808cb46d027af9836292a236d7dfc81eed822c9c5d575672d674b61c510",
+    "private/dossiers/* (digest of sorted per-file digests)": "904652cb70959d4186fbe06b3bcb193c6432c5af0f6ca55819017dde151bb300",
+    "private/packets/* (digest)": "7fda2f427027cbb0173888559e6ad880c2633235b943bc109acac8e30d5616d2",
+    "private/ratings/batches/* (digest)": "ebdf0140723e7f3e3104e066e85abc30cb1236e8bdafee7eeda494ed37560682",
+    "private/design.json": "96d4f2c810cec18403a4f7a454808b22009df11357a1cd26cbeca404c2a81e6d"
+   },
+   "deviations": {
+    "D0a_bugfix_05_sample": "After phase-1 counts were computed and before any rating: fixed three bugs in code/05_sample.py (KeyError on C5 item labels; row labels containing ' | ' were mis-split so dossiers showed the header as the cell; NCT/DOI masking regex missed IDs glued to preceding letters). Sampling, allocation and blind IDs do not depend on these functions and are unchanged (220 units, same seeds).",
+    "D0b_adjudication_routing": "Clarifies the protocol's 'scan finding reported by only one rater' rule, fixed before any rating: matching scan findings across raters is done by the two adjudicators, so every paper with >=1 scan finding from either rater goes to dual adjudication; a paper with no scan findings whose two rater outcomes are equal is final without adjudication. In adjudicated papers, listed items on which A and B agree (verdict and tier interval) are fixed and not re-ruled.",
+    "D0c_code_written_after_freeze": "code/05-08, run_rater.sh, run_adjudicator.sh and both briefs were written after the protocol freeze and after phase-1 counts were seen; they implement the frozen protocol and are hashed here before any rating."
+   }
+  },
+  "deviation_D1_env_note": {
+   "recorded_utc": "2026-12-17T13:13:25+00:00",
+   "ratings_completed_at_time": "Rater A batch 01 only; other batches in progress",
+   "change": "Added one environment line to both briefs: the lane venv python has scipy (system python3 does not). No rubric or task change. Batches already started used the earlier brief.",
+   "private/RATER_BRIEF.md": "c9e8469a201aae655e79d9f58c85714a53a7ec1229c0b358934a94a685ecdd91",
+   "private/ADJUDICATOR_BRIEF.md": "7d2b4c6f5a7a4e9d5e234dbae8ca6ef872b792ef18a889f6710e7d7fa93c8865"
+  },
+  "addendum_B_pre_adjudication": {
+   "recorded_utc": "2026-12-17T13:34:08+00:00",
+   "adjudications_started": 0,
+   "rater_A_outputs_digest": "a7e7a1744c13c16c956a5291bf80b9f22a515d4e2532d6a0c075682850e57c44",
+   "rater_B_outputs_digest": "7af4ef31df8bd382152ab06c568b0195e9ec8899df221654b25eb60dfed089a7",
+   "adj_packets_digest": "808cf7d8e8b2f49680599032c8edc1a521fc2d1b922988db321c2de5265142ed",
+   "adj_batches_digest": "9a118833c69287826a37c6c81b429c7a58373a16cfedd017a08dc259571a983c",
+   "code/run_adjudicator.sh": "90b3e30703ab6db86d96a779934ed63d4bb39a66a634ead360d92ef49989ab4c",
+   "private/ADJUDICATOR_BRIEF.md": "7d2b4c6f5a7a4e9d5e234dbae8ca6ef872b792ef18a889f6710e7d7fa93c8865",
+   "code/07_reconcile.py": "9da0bd7a0cc3e55f36b2f7b54991fa18e32fb938067205852e2422bb72e104d4",
+   "note_duplicate_rater_B_runs": "Correction: Rater B batches 32 and 34 were not duplicate runs. Each had already written and self-validated its output (5 records, all items) and was terminated in its final turn, after the output file was complete; those outputs were used. No batch ran twice.",
+   "deviation_D2_parallelism": "Added mkdir locks to run_rater.sh mid-run so additional worker pools could share the batch queue; no change to prompts or briefs."
+  },
+  "deviation_D3_posthoc_S7": {
+   "recorded_utc": "2026-12-17T13:50:01+00:00",
+   "after_unblinding": true,
+   "change": "New post-hoc sensitivity S7 (not pre-specified): Tier 3 papers resting only on p-value differences with unchanged significance are demoted to Tier 2. The frozen rubric's 3b text ('conflicting printed values differ by >=10% relative') does not exclude p-values, so the main estimate keeps them in Tier 3. 12 of 33 Tier 3 papers in the sample are affected. Classification by the orchestrator, non-blind.",
+   "private/posthoc_S7.json": "64718ba3b3c12414e80fdf0c2203169eae7eb17ccdca9b7f599e5f5179237372"
+  },
+  "deviation_D4_post_referee": {
+   "recorded_utc": "2026-12-17T14:01:38+00:00",
+   "after_unblinding": true,
+   "change": "After blind referee round 1 (MAJOR): completeness assertions in 08_finalize.py; sensitivity S8 (same-item agreement); design-weighted share and paper-clustered bootstrap for flag verification in 09_estimate.py; new 13_validate_and_flow.py; write-up wording. Main estimates unchanged (KPI 69.03/61.64, Tier 3 13.82/8.61)."
+  },
+  "addendum_C_final_hashes": {
+   "recorded_utc": "2026-12-17T14:01:38+00:00",
+   "sha256": {
+    "PROTOCOL_FROZEN.md": "149b5767be9f52002f634ca376ebe720f7a6441415ed8a881570bec2677f727c",
+    "code/01_fetch_ids.py": "3dd08527af028d743d15a252e4aecca5f8f27e879ab0a9734e010e733a3d5cfb",
+    "code/02_fetch_xml.py": "e8e5ff753c86be673a96f6276c8aea18cd24682478ab29d94de62064e7e3c83f",
+    "code/03_scan.py": "ae2d7237734a7be6e4376b5af2d495a7367985d568e6cf68b63668a1bab59793",
+    "code/04_phase1.py": "0939e808cb46d027af9836292a236d7dfc81eed822c9c5d575672d674b61c510",
+    "code/05_sample.py": "6bf20d8bec2a125f0a418e6a8bfd633bbc1db64c5ff6978f73d58dd85811d323",
+    "code/06_batches.py": "d7f688da92a11c17932d63ae44ff3946b1bd163ae1d238a8056fa4eb2eec5c64",
+    "code/07_reconcile.py": "9da0bd7a0cc3e55f36b2f7b54991fa18e32fb938067205852e2422bb72e104d4",
+    "code/08_finalize.py": "34d64266c2bceb1bede2c99eee4cea3cf842ab6875fa9b2d908aa2e831646ec2",
+    "code/09_estimate.py": "0574ab040dbb9716e89cdf430033e05ae0c0d65d7017d718ebc91eb40191cff4",
+    "code/10_privacy_scan.py": "e0e71af82931e06a84733394f24b9d4d104f3a0d92ba6ba4554c49fd2fb54dbc",
+    "code/11_summary.py": "a0d23bc57eb72784be428fb70223aa87ef98fb39dfea2138d87faaadb63d7282",
+    "code/12_adj_stats.py": "4b24da9c18b79645c6ddc6dc2e950472dbcecc9c988e28cbbd81ecc4b7456d1e",
+    "code/13_validate_and_flow.py": "dcb45f516f98f301cf0fee4c36853dd060ec18ff628e256a7109af13a8a05f2c",
+    "code/checks.py": "7aaeceec0198b0f85f90f926620571f05e19e5ebb6dc4b112b4e1e4bfa0c35a5",
+    "code/classify.py": "c2dcd0cdda3cd3054b0fab6560c8a745900af3fa6ba98d4eac72c1afd82e3556",
+    "code/common.py": "9a35bed149a5e685000f958cc1b85ae87379bb8f882a93b2eb6c8e27d1772aef",
+    "code/extract.py": "da9ffdcc479ff8ebf8fc3b8bde2703fee5ab23d9c678130f951fffe81e25a554",
+    "code/integer_vars.py": "9353d8f1469ceadc9dde1c9bd250a06f2d2a95f219f8f3b7942f3664fdf1b995",
+    "code/run_adjudicator.sh": "90b3e30703ab6db86d96a779934ed63d4bb39a66a634ead360d92ef49989ab4c",
+    "code/run_rater.sh": "fa8f6bfceb6c0f168e19f9f3353334c360ae5f6af47f4d6ca0b4b6b1c0c9885d",
+    "code/splits.py": "178dbc5b0c6e77dfc54d6a1cce11d8f9acc31c81bc1110ab5e8bba30d5562b4c",
+    "code/subgroup.py": "e6ac5c9e10c6e11c24ae13c6985d6e7b8262e7e24056c8dc7d1d680b4ee19252",
+    "private/ADJUDICATOR_BRIEF.md": "7d2b4c6f5a7a4e9d5e234dbae8ca6ef872b792ef18a889f6710e7d7fa93c8865",
+    "private/RATER_BRIEF.md": "c9e8469a201aae655e79d9f58c85714a53a7ec1229c0b358934a94a685ecdd91",
+    "private/posthoc_S7.json": "64718ba3b3c12414e80fdf0c2203169eae7eb17ccdca9b7f599e5f5179237372",
+    "referee/REFEREE_R1_CODEX.md": "9a0df85214cb86ca119b97bab83ec3dd4a69a8ed2359c1adb33c0f6044392ff5",
+    "referee/RESPONSE_R1.md": "dc694fcafb5f053f0ef7227a51df10919fc1ceedf6d083534f886b48bf320b95",
+    "tests/test_checks.py": "07cf3a3cc0b64492100b1630e6ce0483c896475d71b3d2f0661041da8ac67188",
+    "tests/test_extract.py": "2b854afe1e310be8d06dd04833509f46e242392c6b83b67792b14b5f7aa7360d",
+    "tests/test_published_cases.py": "bd4f976cdb4745161c192f9c7f3d1c85f1a540bc02dd26a81bf77e58ec5a8146",
+    "tests/test_subgroup.py": "f08f8c30a0bbe4f8183c14e6c4c2a5def4472b93554a186a8c9812256ca86666"
+   },
+   "protocol_sha256_recheck": "149b5767be9f52002f634ca376ebe720f7a6441415ed8a881570bec2677f727c",
+   "notes": {
+    "erratum_D0c": "D0c said code/05-08 were written after the freeze. Correction: 05_sample.py existed at the freeze and is hashed in the top-level sha256 block; D0a explains why its hash changed before rating. 06_batches.py, 07_reconcile.py, 08_finalize.py, run_rater.sh, run_adjudicator.sh and both briefs were written after the freeze and hashed in addendum A before any rating.",
+    "run_rater.sh": "hash differs from addendum A because of the D2 lock edit (mid-rating, no prompt change); final hash above.",
+    "run_adjudicator.sh": "hash in addendum A = first version; addendum B = after adding locks and renaming the scratch folder to scratch_<R>/adjNN, both before any adjudication started; unchanged since.",
+    "09_estimate.py": "written after phase-2 ratings began, not hashed before unblinding. Edited after unblinding: OA_FINAL/OA_EST_OUT environment overrides (used only for a dry run on mock adjudications written to /tmp), S7 (D3) and the D4 additions. No pre-S7 copy was kept. The main-estimate functions (ht, block, boot) were not edited after the first real run.",
+    "10_privacy_scan.py, 11_summary.py, 12_adj_stats.py, 13_validate_and_flow.py": "written after the freeze; hashed here only."
+   }
+  }
+ }
+}

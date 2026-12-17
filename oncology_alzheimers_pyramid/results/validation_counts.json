@@ -1,0 +1,40 @@
+{
+ "sample_units": 220,
+ "final_units": 220,
+ "final_equals_sample": true,
+ "rater_A": {
+  "records": 220,
+  "unique_papers": 220,
+  "every_listed_item_exactly_once": true,
+  "listed_items_rated": 1243,
+  "scan_findings": 93
+ },
+ "rater_B": {
+  "records": 220,
+  "unique_papers": 220,
+  "every_listed_item_exactly_once": true,
+  "listed_items_rated": 1243,
+  "scan_findings": 224
+ },
+ "adjudicator_C": {
+  "records": 149,
+  "unique_papers": 149,
+  "papers_expected": 149,
+  "expected_rulings": 348,
+  "every_expected_ruling_present_once": true,
+  "extra_rulings": 0
+ },
+ "adjudicator_D": {
+  "records": 149,
+  "unique_papers": 149,
+  "papers_expected": 149,
+  "expected_rulings": 348,
+  "every_expected_ruling_present_once": true,
+  "extra_rulings": 0
+ },
+ "routes": {
+  "adjudicated": 149,
+  "agreed": 71
+ },
+ "agreed_route_papers_positive_with_items_confirmed_by_only_one_rater": 1
+}

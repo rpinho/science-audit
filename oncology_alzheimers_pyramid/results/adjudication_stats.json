@@ -1,0 +1,46 @@
+{
+ "oncology": {
+  "rulings": 174,
+  "verdict_agreement": 0.8333,
+  "both_confirmed": 134,
+  "one_confirmed_only": 29,
+  "tier_interval_agreement_when_both_confirmed": 0.8209,
+  "confirmed_by_both_family": {
+   "DUP": 63,
+   "STAT": 32,
+   "PCT": 22,
+   "SUM": 13,
+   "GRIM": 4
+  },
+  "confirmed_by_both_source": {
+   "scan": 124,
+   "listed": 10
+  },
+  "papers_final_by_route": {
+   "adjudicated": 74,
+   "agreed": 36
+  }
+ },
+ "alzheimers": {
+  "rulings": 174,
+  "verdict_agreement": 0.9253,
+  "both_confirmed": 145,
+  "one_confirmed_only": 13,
+  "tier_interval_agreement_when_both_confirmed": 0.7655,
+  "confirmed_by_both_family": {
+   "DUP": 75,
+   "SUM": 20,
+   "STAT": 23,
+   "PCT": 25,
+   "GRIM": 2
+  },
+  "confirmed_by_both_source": {
+   "scan": 136,
+   "listed": 9
+  },
+  "papers_final_by_route": {
+   "adjudicated": 75,
+   "agreed": 35
+  }
+ }
+}

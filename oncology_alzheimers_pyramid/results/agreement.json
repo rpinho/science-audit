@@ -1,0 +1,92 @@
+{
+ "all": {
+  "n_papers": 220,
+  "confirmed_yes_no": {
+   "raw_agreement": 0.7364,
+   "cohen_kappa": 0.4303,
+   "A_yes": 127,
+   "B_yes": 163
+  },
+  "paper_outcome_5cat": {
+   "raw_agreement": 0.5227,
+   "cohen_kappa": 0.3587,
+   "A_counts": {
+    "TIER_3": 17,
+    "TIER_1": 78,
+    "TIER_2": 32,
+    "NONE": 93
+   },
+   "B_counts": {
+    "TIER_3": 66,
+    "TIER_1": 62,
+    "TIER_2": 35,
+    "NONE": 57
+   }
+  },
+  "ordered_linear_weighted_kappa_excl_U": {
+   "n": 220,
+   "kappa_w": 0.3741
+  },
+  "sent_to_adjudication": 149
+ },
+ "oncology": {
+  "n_papers": 110,
+  "confirmed_yes_no": {
+   "raw_agreement": 0.7273,
+   "cohen_kappa": 0.3991,
+   "A_yes": 64,
+   "B_yes": 86
+  },
+  "paper_outcome_5cat": {
+   "raw_agreement": 0.5091,
+   "cohen_kappa": 0.3509,
+   "A_counts": {
+    "TIER_3": 9,
+    "NONE": 46,
+    "TIER_2": 19,
+    "TIER_1": 36
+   },
+   "B_counts": {
+    "TIER_3": 35,
+    "NONE": 24,
+    "TIER_1": 33,
+    "TIER_2": 18
+   }
+  },
+  "ordered_linear_weighted_kappa_excl_U": {
+   "n": 110,
+   "kappa_w": 0.3601
+  },
+  "sent_to_adjudication": 74
+ },
+ "alzheimers": {
+  "n_papers": 110,
+  "confirmed_yes_no": {
+   "raw_agreement": 0.7455,
+   "cohen_kappa": 0.4595,
+   "A_yes": 63,
+   "B_yes": 77
+  },
+  "paper_outcome_5cat": {
+   "raw_agreement": 0.5364,
+   "cohen_kappa": 0.367,
+   "A_counts": {
+    "TIER_1": 42,
+    "TIER_2": 13,
+    "NONE": 47,
+    "TIER_3": 8
+   },
+   "B_counts": {
+    "TIER_1": 29,
+    "TIER_2": 17,
+    "NONE": 33,
+    "TIER_3": 31
+   }
+  },
+  "ordered_linear_weighted_kappa_excl_U": {
+   "n": 110,
+   "kappa_w": 0.3867
+  },
+  "sent_to_adjudication": 75
+ }
+}
