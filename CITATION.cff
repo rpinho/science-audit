@@ -6,7 +6,7 @@ authors:
   - family-names: Pinho
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
-version: "3.0.0"
+version: "4.0.0"
 date-released: "2026-12-17"
 license:
   - CC-BY-4.0
@@ -32,9 +32,14 @@ abstract: >-
   Tier 2 secondary/control, Tier 3 primary conclusion/endpoint affected, Tier U unassessable)
   and checked by cross-model blind AI referees (Claude and Codex). Release v2.0.0 added the
   Arm B BMJ/Lancet OA Medical Pyramid and expanded n=30 random-sample audits of Blacklight
-  Science RNG and Simmons Research/009. Release v3.0.0 adds a two-phase Oncology (N=1,000;
+  Science RNG and Simmons Research/009. Release v3.0.0 added a two-phase Oncology (N=1,000;
   613 checkable) and Alzheimer's/dementia (N=837; 520 checkable) clinical-trial audit
   comparing regex-only checks (27.3%/20.9%) against full dual-AI blind reads (69.0%/61.6%;
-  conclusion-changing Tier 3a 3.3%/0.9%). The analysis and blind referee checks were executed
-  by AI agents under Ricardo Pinho's direction; not peer-reviewed. Zero private cohort
-  identifiers are published.
+  conclusion-changing Tier 3a 3.3%/0.9%). Release v4.0.0 adds a ClinicalTrials.gov vs.
+  published paper audit (120 blind Phase 2/3 pairs: Industry 10.0% vs. Academic/NIH 26.7%
+  material discrepancies, p=0.032, 0/60 final conclusion-changing each, with Phase 3 and
+  sponsor-style caveats) plus a 17,269-trial FDA/generic-repurposing/peptide results-submission
+  census (85.7% vs. 87.0% when FDA-regulated; 87% of generic repurposing academic-led with
+  ~60% unposted; peptides 443 vs. 1,011 median days). The analysis and blind referee checks
+  were executed by AI agents under Ricardo Pinho's direction; not peer-reviewed. Zero private
+  cohort identifiers are published.

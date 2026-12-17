@@ -1,0 +1,1115 @@
+{
+ "cohort_rows_downloaded": 17277,
+ "cohort_after_filters": 17269,
+ "filters": "completed, interventional, phase 2/3, PCD ACTUAL 2019-01-01..2024-12-17",
+ "subsets": {
+  "all": {
+   "A_industry": {
+    "n": 8019,
+    "r1_within_1y": {
+     "k": 2746,
+     "p": 0.34243671280708315,
+     "wilson95": [
+      0.3321284025840268,
+      0.3528959104389238
+     ]
+    },
+    "r2_ever": {
+     "k": 5243,
+     "p": 0.6538221723406908,
+     "wilson95": [
+      0.6433379549109564,
+      0.6641590849673105
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 677.0,
+     "ci95": [
+      647.0,
+      709.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 39,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 2707,
+     "p": 0.3375732634991894,
+     "wilson95": [
+      0.3273032079284775,
+      0.3479988638660561
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 595,
+     "p": 0.07419877790248161,
+     "wilson95": [
+      0.0686639320480908,
+      0.0801413839921667
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 9250,
+    "r1_within_1y": {
+     "k": 1963,
+     "p": 0.21221621621621622,
+     "wilson95": [
+      0.20400415586891726,
+      0.22066720643055224
+     ]
+    },
+    "r2_ever": {
+     "k": 3861,
+     "p": 0.4174054054054054,
+     "wilson95": [
+      0.4073923346821323,
+      0.4274870495390528
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 38,
+     "first_post_before_first_submission": 4
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 1925,
+     "p": 0.20810810810810812,
+     "wilson95": [
+      0.1999572672583923,
+      0.21650128954422515
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 698,
+     "p": 0.07545945945945946,
+     "wilson95": [
+      0.07025126609038165,
+      0.08102012374809192
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": 0.13022049659086693,
+    "newcombe95": [
+     0.1168908118512502,
+     0.1435183441704409
+    ],
+    "fisher_p": 8.949803156161402e-82
+   },
+   "r2_compare": {
+    "diff_A_minus_B": 0.23641676693528546,
+    "newcombe95": [
+     0.221871720921214,
+     0.25080820008002946
+    ],
+    "fisher_p": 1.036697830683038e-213
+   },
+   "logrank": {
+    "chi2": 836.795356086192,
+    "p": 5.39896062078376e-184
+   }
+  },
+  "fda_regulated_drug": {
+   "A_industry": {
+    "n": 4992,
+    "r1_within_1y": {
+     "k": 2203,
+     "p": 0.44130608974358976,
+     "wilson95": [
+      0.42758220137840247,
+      0.45512024127710776
+     ]
+    },
+    "r2_ever": {
+     "k": 4280,
+     "p": 0.8573717948717948,
+     "wilson95": [
+      0.8473962488670275,
+      0.8667977521656338
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 423.0,
+     "ci95": [
+      404.0,
+      441.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 29,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 2174,
+     "p": 0.4354967948717949,
+     "wilson95": [
+      0.4217973564078237,
+      0.4492954304013036
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 469,
+     "p": 0.09395032051282051,
+     "wilson95": [
+      0.08616614264916818,
+      0.10235894698468558
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 3008,
+    "r1_within_1y": {
+     "k": 1411,
+     "p": 0.46908244680851063,
+     "wilson95": [
+      0.4512992735457325,
+      0.4869444877733544
+     ]
+    },
+    "r2_ever": {
+     "k": 2616,
+     "p": 0.8696808510638298,
+     "wilson95": [
+      0.8571770085667284,
+      0.8812416732953711
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 369.0,
+     "ci95": [
+      366.0,
+      377.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 17,
+     "first_post_before_first_submission": 2
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 1394,
+     "p": 0.4634308510638298,
+     "wilson95": [
+      0.44566852141836744,
+      0.4812864650880795
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 485,
+     "p": 0.1612367021276596,
+     "wilson95": [
+      0.14852807556413697,
+      0.17480948125467646
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": -0.027776357064920876,
+    "newcombe95": [
+     -0.05030184527916121,
+     -0.005258097054765022
+    ],
+    "fisher_p": 0.015884849022825498
+   },
+   "r2_compare": {
+    "diff_A_minus_B": -0.012309056192034928,
+    "newcombe95": [
+     -0.027578768984439693,
+     0.003349639414483331
+    ],
+    "fisher_p": 0.12385641111686904
+   },
+   "logrank": {
+    "chi2": 67.13205863104973,
+    "p": 2.539156015604762e-16
+   }
+  },
+  "not_fda_regulated_drug_or_missing": {
+   "A_industry": {
+    "n": 3027,
+    "r1_within_1y": {
+     "k": 543,
+     "p": 0.17938553022794845,
+     "wilson95": [
+      0.16612650994906386,
+      0.19345728010663682
+     ]
+    },
+    "r2_ever": {
+     "k": 963,
+     "p": 0.31813676907829536,
+     "wilson95": [
+      0.30178423806564825,
+      0.3349503074528094
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 10,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 533,
+     "p": 0.1760819293029402,
+     "wilson95": [
+      0.16292607412358687,
+      0.19005888842109578
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 126,
+     "p": 0.04162537165510406,
+     "wilson95": [
+      0.035071933512804326,
+      0.04934074933344473
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 6242,
+    "r1_within_1y": {
+     "k": 552,
+     "p": 0.08843319448894585,
+     "wilson95": [
+      0.0816404500257527,
+      0.09573220122144542
+     ]
+    },
+    "r2_ever": {
+     "k": 1245,
+     "p": 0.1994553027875681,
+     "wilson95": [
+      0.1897285512532137,
+      0.2095517499300264
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 21,
+     "first_post_before_first_submission": 2
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 531,
+     "p": 0.08506888817686639,
+     "wilson95": [
+      0.07840056107636584,
+      0.09224761593034617
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 213,
+     "p": 0.03412367830823454,
+     "wilson95": [
+      0.029898732582985154,
+      0.038921691639222766
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": 0.0909523357390026,
+    "newcombe95": [
+     0.07581704195140314,
+     0.10657781243543038
+    ],
+    "fisher_p": 3.4528257051420075e-35
+   },
+   "r2_compare": {
+    "diff_A_minus_B": 0.11868146629072726,
+    "newcombe95": [
+     0.09946315430918112,
+     0.1381058007215983
+    ],
+    "fisher_p": 3.493355453524187e-35
+   },
+   "logrank": {
+    "chi2": 169.07149136713153,
+    "p": 1.1802260909948513e-38
+   }
+  },
+  "no_delay_certification": {
+   "A_industry": {
+    "n": 6719,
+    "r1_within_1y": {
+     "k": 2712,
+     "p": 0.40363149278166394,
+     "wilson95": [
+      0.39195849444254016,
+      0.415414621830952
+     ]
+    },
+    "r2_ever": {
+     "k": 4161,
+     "p": 0.6192885846108052,
+     "wilson95": [
+      0.6076133251546649,
+      0.6308275201067961
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 538.0,
+     "ci95": [
+      503.0,
+      569.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 32,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 2680,
+     "p": 0.3988688792975145,
+     "wilson95": [
+      0.3872215255235201,
+      0.4106318065349169
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 580,
+     "p": 0.08632236940020836,
+     "wilson95": [
+      0.07984138250113851,
+      0.09327611044430015
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 9060,
+    "r1_within_1y": {
+     "k": 1950,
+     "p": 0.2152317880794702,
+     "wilson95": [
+      0.20689073234749236,
+      0.2238142260916887
+     ]
+    },
+    "r2_ever": {
+     "k": 3679,
+     "p": 0.40607064017660044,
+     "wilson95": [
+      0.3960001621755831,
+      0.41622073690648775
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 38,
+     "first_post_before_first_submission": 4
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 1912,
+     "p": 0.211037527593819,
+     "wilson95": [
+      0.20275870381159017,
+      0.2195612888991758
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 697,
+     "p": 0.07693156732891832,
+     "wilson95": [
+      0.07162187584896096,
+      0.08259987054537288
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": 0.18839970470219375,
+    "newcombe95": [
+     0.17391118743993536,
+     0.2028363019784267
+    ],
+    "fisher_p": 2.927642567510824e-144
+   },
+   "r2_compare": {
+    "diff_A_minus_B": 0.21321794443420472,
+    "newcombe95": [
+     0.19774745164973723,
+     0.2285333471239682
+    ],
+    "fisher_p": 1.2380461161047474e-155
+   },
+   "logrank": {
+    "chi2": 722.6557344226262,
+    "p": 3.541412713145202e-159
+   }
+  },
+  "academic_without_industry_collaborator": {
+   "A_industry": {
+    "n": 8019,
+    "r1_within_1y": {
+     "k": 2746,
+     "p": 0.34243671280708315,
+     "wilson95": [
+      0.3321284025840268,
+      0.3528959104389238
+     ]
+    },
+    "r2_ever": {
+     "k": 5243,
+     "p": 0.6538221723406908,
+     "wilson95": [
+      0.6433379549109564,
+      0.6641590849673105
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 677.0,
+     "ci95": [
+      647.0,
+      709.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 39,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 2707,
+     "p": 0.3375732634991894,
+     "wilson95": [
+      0.3273032079284775,
+      0.3479988638660561
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 595,
+     "p": 0.07419877790248161,
+     "wilson95": [
+      0.0686639320480908,
+      0.0801413839921667
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 7455,
+    "r1_within_1y": {
+     "k": 1424,
+     "p": 0.1910127431254192,
+     "wilson95": [
+      0.18224944080902858,
+      0.2000943151972285
+     ]
+    },
+    "r2_ever": {
+     "k": 2831,
+     "p": 0.37974513749161637,
+     "wilson95": [
+      0.3687929343902128,
+      0.39082120811450166
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 28,
+     "first_post_before_first_submission": 4
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 1396,
+     "p": 0.18725687458081824,
+     "wilson95": [
+      0.1785631225043072,
+      0.19627276511392092
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 487,
+     "p": 0.0653252850435949,
+     "wilson95": [
+      0.05993700374296856,
+      0.07116129942103233
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": 0.15142396968166397,
+    "newcombe95": [
+     0.13768583986169813,
+     0.16506912569361043
+    ],
+    "fisher_p": 3.2244354069366065e-101
+   },
+   "r2_compare": {
+    "diff_A_minus_B": 0.2740770348490745,
+    "newcombe95": [
+     0.25882586585922024,
+     0.2891369988405574
+    ],
+    "fisher_p": 5.542181425776846e-258
+   },
+   "logrank": {
+    "chi2": 1027.294960303744,
+    "p": 2.096063704325052e-225
+   }
+  },
+  "peptide_flag": {
+   "A_industry": {
+    "n": 313,
+    "r1_within_1y": {
+     "k": 131,
+     "p": 0.4185303514376997,
+     "wilson95": [
+      0.36518983708386754,
+      0.47384637935754914
+     ]
+    },
+    "r2_ever": {
+     "k": 245,
+     "p": 0.7827476038338658,
+     "wilson95": [
+      0.7337835517786045,
+      0.8248554617482434
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 443.0,
+     "ci95": [
+      369.0,
+      514.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 0,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 131,
+     "p": 0.4185303514376997,
+     "wilson95": [
+      0.36518983708386754,
+      0.47384637935754914
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 15,
+     "p": 0.04792332268370607,
+     "wilson95": [
+      0.029254236577830335,
+      0.077554572302972
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 318,
+    "r1_within_1y": {
+     "k": 94,
+     "p": 0.29559748427672955,
+     "wilson95": [
+      0.24812493260185353,
+      0.34794948094215716
+     ]
+    },
+    "r2_ever": {
+     "k": 173,
+     "p": 0.5440251572327044,
+     "wilson95": [
+      0.489083595178754,
+      0.5979157619040745
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 1011.0,
+     "ci95": [
+      614.0,
+      1637.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 1,
+     "first_post_before_first_submission": 1
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 93,
+     "p": 0.29245283018867924,
+     "wilson95": [
+      0.2451710930259296,
+      0.3446890807264505
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 33,
+     "p": 0.10377358490566038,
+     "wilson95": [
+      0.07485088283942808,
+      0.14215490341511577
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": 0.12293286716097013,
+    "newcombe95": [
+     0.04819370723534401,
+     0.19582666735929521
+    ],
+    "fisher_p": 0.0015619769110424165
+   },
+   "r2_compare": {
+    "diff_A_minus_B": 0.23872244660116138,
+    "newcombe95": [
+     0.16590984009984028,
+     0.30794416962988624
+    ],
+    "fisher_p": 2.0974799339769908e-10
+   },
+   "logrank": {
+    "chi2": 33.42239131246339,
+    "p": 7.416515535291714e-09
+   }
+  },
+  "not_peptide": {
+   "A_industry": {
+    "n": 7706,
+    "r1_within_1y": {
+     "k": 2615,
+     "p": 0.3393459641837529,
+     "wilson95": [
+      0.32885671098068797,
+      0.34999531039683957
+     ]
+    },
+    "r2_ever": {
+     "k": 4998,
+     "p": 0.6485855177783545,
+     "wilson95": [
+      0.637854623527293,
+      0.6591683453925219
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 693.0,
+     "ci95": [
+      659.0,
+      725.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 39,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 2576,
+     "p": 0.33428497274850766,
+     "wilson95": [
+      0.3238372268177831,
+      0.34489785500701714
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 580,
+     "p": 0.07526602647287828,
+     "wilson95": [
+      0.0695849629017819,
+      0.08137034078856359
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 8932,
+    "r1_within_1y": {
+     "k": 1869,
+     "p": 0.20924764890282133,
+     "wilson95": [
+      0.2009377675620302,
+      0.21780751524813768
+     ]
+    },
+    "r2_ever": {
+     "k": 3688,
+     "p": 0.412897447380206,
+     "wilson95": [
+      0.4027264054608029,
+      0.4231433789159052
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 37,
+     "first_post_before_first_submission": 3
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 1832,
+     "p": 0.2051052395879982,
+     "wilson95": [
+      0.19685916222885103,
+      0.21360486354010627
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 665,
+     "p": 0.07445141065830721,
+     "wilson95": [
+      0.06918855192879417,
+      0.08008015040522504
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": 0.13009831528093158,
+    "newcombe95": [
+     0.11655963940004546,
+     0.14360619086017096
+    ],
+    "fisher_p": 2.8502253494342926e-79
+   },
+   "r2_compare": {
+    "diff_A_minus_B": 0.23568807039814849,
+    "newcombe95": [
+     0.22085125118169582,
+     0.2503661606703004
+    ],
+    "fisher_p": 2.09825930515268e-204
+   },
+   "logrank": {
+    "chi2": 801.783163082556,
+    "p": 2.2098861926342263e-176
+   }
+  },
+  "offpatent_generic_only_flag": {
+   "A_industry": {
+    "n": 258,
+    "r1_within_1y": {
+     "k": 47,
+     "p": 0.1821705426356589,
+     "wilson95": [
+      0.13984953792439767,
+      0.23381725747676443
+     ]
+    },
+    "r2_ever": {
+     "k": 131,
+     "p": 0.5077519379844961,
+     "wilson95": [
+      0.4470835660800718,
+      0.5681928535442902
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 1143.0,
+     "ci95": [
+      1081.0,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 0,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 47,
+     "p": 0.1821705426356589,
+     "wilson95": [
+      0.13984953792439767,
+      0.23381725747676443
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 15,
+     "p": 0.05813953488372093,
+     "wilson95": [
+      0.03554639107779677,
+      0.09369769033357492
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 1712,
+    "r1_within_1y": {
+     "k": 351,
+     "p": 0.2050233644859813,
+     "wilson95": [
+      0.18656993248589537,
+      0.22479759520271891
+     ]
+    },
+    "r2_ever": {
+     "k": 675,
+     "p": 0.3942757009345794,
+     "wilson95": [
+      0.3713880360169623,
+      0.41763676103578856
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 7,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 344,
+     "p": 0.20093457943925233,
+     "wilson95": [
+      0.18263276408710186,
+      0.22057550160907738
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 118,
+     "p": 0.0689252336448598,
+     "wilson95": [
+      0.05786508279917434,
+      0.08191558142695894
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": -0.02285282185032239,
+    "newcombe95": [
+     -0.06956564279071696,
+     0.03199161548346986
+    ],
+    "fisher_p": 0.45403651287370267
+   },
+   "r2_compare": {
+    "diff_A_minus_B": 0.11347623704991672,
+    "newcombe95": [
+     0.048465541940682214,
+     0.17810556072800632
+    ],
+    "fisher_p": 0.0006662328573759551
+   },
+   "logrank": {
+    "chi2": 5.950120004380613,
+    "p": 0.014716284256285976
+   }
+  },
+  "not_offpatent": {
+   "A_industry": {
+    "n": 7761,
+    "r1_within_1y": {
+     "k": 2699,
+     "p": 0.3477644633423528,
+     "wilson95": [
+      0.3372463236579999,
+      0.3584332323855196
+     ]
+    },
+    "r2_ever": {
+     "k": 5112,
+     "p": 0.6586780054116738,
+     "wilson95": [
+      0.648052901807365,
+      0.669146105160393
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": 658.0,
+     "ci95": [
+      629.0,
+      692.0
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 39,
+     "first_post_before_first_submission": 0
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 2660,
+     "p": 0.3427393377142121,
+     "wilson95": [
+      0.33226004453726943,
+      0.3533742323574539
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 580,
+     "p": 0.07473263754670789,
+     "wilson95": [
+      0.06909039385764569,
+      0.08079566176794535
+     ]
+    }
+   },
+   "B_academic": {
+    "n": 7538,
+    "r1_within_1y": {
+     "k": 1612,
+     "p": 0.21384982754046167,
+     "wilson95": [
+      0.2047407059465916,
+      0.2232504519748621
+     ]
+    },
+    "r2_ever": {
+     "k": 3186,
+     "p": 0.4226585301140886,
+     "wilson95": [
+      0.41154924809656257,
+      0.4338466003356152
+     ]
+    },
+    "km_median_days_to_results": {
+     "median": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "date_quality": {
+     "first_submission_before_primary_completion": 31,
+     "first_post_before_first_submission": 4
+    },
+    "sensitivity_r1_delay_0_to_365_only": {
+     "k": 1581,
+     "p": 0.20973733085699126,
+     "wilson95": [
+      0.20069573355961848,
+      0.21907462041912082
+     ]
+    },
+    "exploratory_r1_first_POSTED_within_365": {
+     "k": 580,
+     "p": 0.07694348633589812,
+     "wilson95": [
+      0.07114047493176767,
+      0.0831774678644844
+     ]
+    }
+   },
+   "r1_compare": {
+    "diff_A_minus_B": 0.1339146358018911,
+    "newcombe95": [
+     0.11980779341331224,
+     0.14794313283857843
+    ],
+    "fisher_p": 3.4839947981174356e-76
+   },
+   "r2_compare": {
+    "diff_A_minus_B": 0.23601947529758516,
+    "newcombe95": [
+     0.22059009611745917,
+     0.25128372304498703
+    ],
+    "fisher_p": 2.897757400761348e-190
+   },
+   "logrank": {
+    "chi2": 744.1802776821464,
+    "p": 7.393077758546339e-164
+   }
+  }
+ },
+ "share_of_peptide_trials_led_by_industry": {
+  "k": 313,
+  "n": 631,
+  "wilson95": [
+   0.4571689678214932,
+   0.5349550500249655
+  ]
+ },
+ "peptide_prevalence": {
+  "A_industry": 0.03903229829155755,
+  "B_academic": 0.03437837837837838
+ },
+ "share_of_offpatent_trials_led_by_industry": {
+  "k": 258,
+  "n": 1970,
+  "wilson95": [
+   0.11678246202680796,
+   0.1465828941407955
+  ]
+ },
+ "offpatent_prevalence": {
+  "A_industry": 0.032173587729143284,
+  "B_academic": 0.1850810810810811
+ },
+ "fda_regulated_drug_flag_share": {
+  "A": 0.6225215114104004,
+  "B": 0.3251891891891892
+ },
+ "delay_certification_share": {
+  "A": 0.16211497692979174,
+  "B": 0.02054054054054054
+ },
+ "logit_r1_exploratory": {
+  "const": {
+   "log_or": -1.3220662124972453,
+   "ci95": [
+    -1.3784755440191612,
+    -1.2656568809753295
+   ],
+   "p": 0.0
+  },
+  "industry": {
+   "log_or": 0.6796562017427998,
+   "ci95": [
+    0.6057499565341764,
+    0.7535624469514233
+   ],
+   "p": 1.25796238696908e-72
+  },
+  "peptide": {
+   "log_or": 0.4563007070189472,
+   "ci95": [
+    0.2095972344215865,
+    0.7030041796163079
+   ],
+   "p": 0.0002888125409975964
+  },
+  "offpatent": {
+   "log_or": -0.03945506394190932,
+   "ci95": [
+    -0.1693728703821316,
+    0.09046274249831299
+   ],
+   "p": 0.5516921656470628
+  },
+  "industry_x_peptide": {
+   "log_or": -0.1279569355781945,
+   "ci95": [
+    -0.4651046816027597,
+    0.20919081044637072
+   ],
+   "p": 0.4569607048765473
+  },
+  "industry_x_offpatent": {
+   "log_or": -0.8282677394655934,
+   "ci95": [
+    -1.1733147296378525,
+    -0.48322074929333425
+   ],
+   "p": 2.5412267006861735e-06
+  }
+ }
+}

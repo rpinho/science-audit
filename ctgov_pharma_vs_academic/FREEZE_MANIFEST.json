@@ -1,0 +1,90 @@
+{
+ "frozen_at_utc": "2026-12-17T15:58:25+00:00",
+ "note": "Hashes of frozen inputs, written before any trial results record or article full text was downloaded.",
+ "files": {
+  "PROTOCOL_FROZEN.md": "cd367400f4d38d13dabada8026040095c23367e0f663a55ccef5fd650e80786b",
+  "prompts/rater_prompt.md": "943dcabb35ffc5cab17eb19f1e4c7f5f2047d828f7b91bfa32e9e7b5c6d5d0fc",
+  "prompts/adjudicator_prompt.md": "6e0c2fb6c6496fb04ac32f2a9ddce3bd0798d4a51c57cb0ad6d35d4faad87ae0",
+  "config/study_config.json": "e1caf44489b5383eb1f0f026a6b15b32008e2fefb016aae2cac4ddbf6b637a7c"
+ },
+ "run_records": [
+  {
+   "label": "code_at_packet_build (amendment A1 applied)",
+   "at_utc": "2026-12-17T16:11:16+00:00",
+   "n_files": 10,
+   "aggregate_sha256": "32d4dddcd0b2211f71e37926b8b7fe7415e11562a2dace95cf0f0e9bf4ef0a49",
+   "files": {
+    "code/build_packets.py": "9c13b8009138b93268b7755d0898aabb10bc20981f53e2f9eac327327dad6a6d",
+    "code/common.py": "c028a275cff5ac5c90953d03c4eedea14d96b769c50047a95a6d1efc82dcc017",
+    "code/fetch_ctgov.py": "c03a466c7ef0002a93351b1dbcc81d1b38d586c48ccbf81885ea3916041f31cf",
+    "code/link_pmc.py": "a8c8e6541c83d471fb5e4436cc76939d8e8bd2025ad27ab75f32fa21dd0e92b5",
+    "code/manifest_record.py": "787ceb5b0e2ebbaaec3a3e301ab780af765c8b61c14131f55c0ed11677a82c48",
+    "code/parse_json_line.py": "1de6facd97159e089a04beb48b40be806b1918c27aef3e8c1d94a78325d609fd",
+    "code/redact.py": "aa5416d8d8d8036c1735e53124bf5a1af104179d8f264eb9ee2d3699998a4e21",
+    "code/run_raters.sh": "4b15bc8066fcb47ac707b4ceb17176bc66f5b451f83b0e03abe00412d5df0fb4",
+    "code/side_metric.py": "db45c2ff7ba569df1323582a60fc2c15c27bb1fcb8be444494b0adb5f3f82a38",
+    "code/stats_util.py": "316c7cdee607fc5f724a0039e90308b987cb837a043cf1378337cbe0fd77cdee"
+   }
+  },
+  {
+   "label": "blinded_packets_before_rating",
+   "at_utc": "2026-12-17T16:11:16+00:00",
+   "n_files": 120,
+   "aggregate_sha256": "3eb5af22561aae270ff1065ce95b720b91c1dff69f301af25e1486f06680b29f"
+  },
+  {
+   "label": "rater_outputs_before_adjudication",
+   "at_utc": "2026-12-17T16:21:13+00:00",
+   "n_files": 240,
+   "aggregate_sha256": "b669cb2d8b2ed2998fa46aac98825a3ff3852fe3e4d53c5886a91ed3a761597c"
+  },
+  {
+   "label": "final_categories_before_sponsor_join",
+   "at_utc": "2026-12-17T16:24:50+00:00",
+   "n_files": 39,
+   "aggregate_sha256": "50c06008a53f201b17f9fde5f3babbfc45547a4edefeecfffb5b74dd82a67b6f"
+  },
+  {
+   "label": "final_code_and_public_outputs_after_referee_R1",
+   "at_utc": "2026-12-17T16:47:40+00:00",
+   "n_files": 34,
+   "aggregate_sha256": "d9c79ab9d43cbc98b524613204ba8599afd05ba2fc19367a604c840a8c4a43d7",
+   "files": {
+    "AMENDMENTS.md": "80925326fb50d67eb9ee9ae2a275078a4a85bbc392ab1dccf46160eb96ba47e5",
+    "CTGOV_VS_PAPER_REPORT.md": "8a740e1200ca6a9a7ad214f997cbb8a741d9adaec523fe47beba7fc031aaeea5",
+    "code/adjudicate.py": "2f2e3e0070e02870ab5c8027d891c243ff61889d5cefde43c45295b4ef7ef478",
+    "code/analyze.py": "177fe16712279a51393d88207804c2b9606b68fd26760012bc7ef8f7ff5d0f34",
+    "code/build_packets.py": "9c13b8009138b93268b7755d0898aabb10bc20981f53e2f9eac327327dad6a6d",
+    "code/common.py": "c028a275cff5ac5c90953d03c4eedea14d96b769c50047a95a6d1efc82dcc017",
+    "code/exploratory.py": "1f12f17292c7202fd84de51cdf6fd66d789ed09ded4bedc5a569a4a0639496e8",
+    "code/fetch_ctgov.py": "c03a466c7ef0002a93351b1dbcc81d1b38d586c48ccbf81885ea3916041f31cf",
+    "code/link_pmc.py": "a8c8e6541c83d471fb5e4436cc76939d8e8bd2025ad27ab75f32fa21dd0e92b5",
+    "code/make_figure.py": "37dcdbd8e45a60ef54ce8ba15c7d781f4e58fa8fa0240410e91e07b67e3de0e9",
+    "code/manifest_record.py": "787ceb5b0e2ebbaaec3a3e301ab780af765c8b61c14131f55c0ed11677a82c48",
+    "code/parse_json_line.py": "1de6facd97159e089a04beb48b40be806b1918c27aef3e8c1d94a78325d609fd",
+    "code/privacy_scan.py": "8a38d9abc735cf9be1a8501ab835160a22a92133af87c6c87ea293bee3edc360",
+    "code/redact.py": "aa5416d8d8d8036c1735e53124bf5a1af104179d8f264eb9ee2d3699998a4e21",
+    "code/referee_part1.py": "5dc165373486e47e78b4a749d7bf451d0ff4e290296cecfb816ffaa6141bbb81",
+    "code/run_raters.sh": "cc3904a4b84b3e8775b6105ab404da67b1b38e5983a88732c1ceabfa5aeed981",
+    "code/side_metric.py": "c269f9ebe994f009658093537e80cb7b10204e8d17f5fe494dcf05dc825501bc",
+    "code/stats_util.py": "316c7cdee607fc5f724a0039e90308b987cb837a043cf1378337cbe0fd77cdee",
+    "figures/ctgov_pharma_vs_academic.png": "27523c1471ef9605ea56915b91479921b5f70ae09adf54e0d582717c9e465acf",
+    "prompts/adjudicator_prompt.md": "6e0c2fb6c6496fb04ac32f2a9ddce3bd0798d4a51c57cb0ad6d35d4faad87ae0",
+    "prompts/rater_prompt.md": "943dcabb35ffc5cab17eb19f1e4c7f5f2047d828f7b91bfa32e9e7b5c6d5d0fc",
+    "prompts/referee_part1_prompt.md": "fab59a0a561e1dbf4f2680026e7ffdb92c5f1c63e4bd063305355f1e07faa370",
+    "prompts/referee_part2_prompt.md": "09be60122f1ce7219c07aefc8f3986924846680ae3caf1dfd582c6030dd17dbb",
+    "referee/REFEREE_R1_CODEX.md": "286a7aa4f048f22673016f50a1f8adbda05c9880a03c60aa864c6cd6d0b5f950",
+    "referee/RESPONSE_R1.md": "d47200d0376dc338874ef79d2b97e3685a3179967da470c691b673ae7c5d833b",
+    "results/figure_data.json": "98da821aadc6d9be119a511c822913d6dd511729615705af602b7d6fcc28fd19",
+    "results/privacy_scan.json": "e53dff0170c0ba59119a68682260baad2c0828352d675042113258ed2b86e106",
+    "results/side_metric.json": "08174cd56e87c62946a837812c250a6e0c5c371b999eb0c483734dabe2cf6ef8",
+    "results/summary.json": "dbafb102e160280ecb0e24c79f04892789fff5cafed15fab510f137642250aa4",
+    "run_all.sh": "adda2650c188677208babcff01000e779558f1e422e529dd94b563e193864842",
+    "tests/test_parse.py": "73682a202f65d2d6b6d54bc1b15e564f9539c4cc1cf6ccecaaf416d6abf0566a",
+    "tests/test_redact.py": "77f4dd9a343021bf33eff908a1f300c2f08792570fb0e17d36194f9e6cc4d1a3",
+    "tests/test_side_flags.py": "159bac4893262dfb04ecb09221b0ae16bfee80bc2afd86fdad56c7ce4700df37",
+    "tests/test_stats.py": "74797aa3a7b4889513a7ed202b498ad8bd045a7127f9e072ea2267adbacb9db7"
+   }
+  }
+ ]
+}

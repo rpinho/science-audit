@@ -1,0 +1,1018 @@
+{
+ "study": "ClinicalTrials.gov statutory results vs published papers: Industry vs Academic/NIH",
+ "framing": "floor on detectable registry-vs-paper contradictions; discrepancies are not evidence of misconduct",
+ "n_audited": {
+  "A_industry": 60,
+  "B_academic": 60
+ },
+ "P1_primary_material_or_conclusion_changing_all_pairs": {
+  "A_industry": {
+   "k": 6,
+   "n": 60,
+   "p": 0.1,
+   "wilson95": [
+    0.04664283447388416,
+    0.20149464723978772
+   ],
+   "clopper_pearson95": [
+    0.037591269108566035,
+    0.20505773670806393
+   ],
+   "bootstrap95": [
+    0.03333333333333333,
+    0.18333333333333332
+   ]
+  },
+  "B_academic": {
+   "k": 16,
+   "n": 60,
+   "p": 0.26666666666666666,
+   "wilson95": [
+    0.17132640003280553,
+    0.39008713096683645
+   ],
+   "clopper_pearson95": [
+    0.1607464515904153,
+    0.39661034002549556
+   ],
+   "bootstrap95": [
+    0.16666666666666666,
+    0.38333333333333336
+   ]
+  },
+  "diff_A_minus_B": -0.16666666666666666,
+  "newcombe95": [
+   -0.301127062772921,
+   -0.02741534760596734
+  ],
+  "bootstrap95_stratified": [
+   -0.30000000000000004,
+   -0.033333333333333326
+  ],
+  "fisher_exact_p_two_sided": 0.032102691432071236,
+  "permutation_p_two_sided": 0.032396760323967606
+ },
+ "S1_conclusion_changing": {
+  "A_industry": {
+   "k": 0,
+   "n": 60,
+   "p": 0.0,
+   "wilson95": [
+    0.0,
+    0.06017185214208986
+   ],
+   "clopper_pearson95": [
+    0.0,
+    0.05962949228616691
+   ],
+   "bootstrap95": [
+    0.0,
+    0.0
+   ]
+  },
+  "B_academic": {
+   "k": 0,
+   "n": 60,
+   "p": 0.0,
+   "wilson95": [
+    0.0,
+    0.06017185214208986
+   ],
+   "clopper_pearson95": [
+    0.0,
+    0.05962949228616691
+   ],
+   "bootstrap95": [
+    0.0,
+    0.0
+   ]
+  },
+  "diff_A_minus_B": 0.0,
+  "newcombe95": [
+   -0.06017185214208986,
+   0.06017185214208986
+  ],
+  "bootstrap95_stratified": [
+   0.0,
+   0.0
+  ],
+  "fisher_exact_p_two_sided": 1.0,
+  "permutation_p_two_sided": 1.0
+ },
+ "S2_P1_assessable_denominator": {
+  "A_industry": {
+   "k": 6,
+   "n": 35,
+   "p": 0.17142857142857143,
+   "wilson95": [
+    0.08102640053701589,
+    0.3268228229904496
+   ],
+   "clopper_pearson95": [
+    0.06562180115625066,
+    0.3364983000181972
+   ],
+   "bootstrap95": [
+    0.05714285714285714,
+    0.3142857142857143
+   ]
+  },
+  "B_academic": {
+   "k": 16,
+   "n": 38,
+   "p": 0.42105263157894735,
+   "wilson95": [
+    0.27852501157758713,
+    0.5780765465632945
+   ],
+   "clopper_pearson95": [
+    0.26309823725148423,
+    0.5917855458800948
+   ],
+   "bootstrap95": [
+    0.2631578947368421,
+    0.5789473684210527
+   ]
+  },
+  "diff_A_minus_B": -0.24962406015037591,
+  "newcombe95": [
+   -0.43081198021934053,
+   -0.03876511231621732
+  ],
+  "bootstrap95_stratified": [
+   -0.4451127819548872,
+   -0.03909774436090224
+  ],
+  "fisher_exact_p_two_sided": 0.023912509235709593,
+  "permutation_p_two_sided": 0.025197480251974803
+ },
+ "S3_category_distribution": {
+  "A_industry": {
+   "clean_match": 25,
+   "harmless_reporting_slip": 4,
+   "primary_outcome_mismatch_conclusion_holds": 6,
+   "conclusion_changing_mismatch": 0,
+   "unassessable": 25
+  },
+  "B_academic": {
+   "clean_match": 14,
+   "harmless_reporting_slip": 8,
+   "primary_outcome_mismatch_conclusion_holds": 16,
+   "conclusion_changing_mismatch": 0,
+   "unassessable": 22
+  },
+  "A_industry_props": {
+   "clean_match": {
+    "k": 25,
+    "n": 60,
+    "p": 0.4166666666666667,
+    "wilson95": [
+     0.30064278558341617,
+     0.5427191897735989
+    ],
+    "clopper_pearson95": [
+     0.29068066647042273,
+     0.551162202245988
+    ],
+    "bootstrap95": [
+     0.3,
+     0.533749999999994
+    ]
+   },
+   "harmless_reporting_slip": {
+    "k": 4,
+    "n": 60,
+    "p": 0.06666666666666667,
+    "wilson95": [
+     0.026228698724506214,
+     0.1592535731319717
+    ],
+    "clopper_pearson95": [
+     0.0184617775758815,
+     0.1619867551977289
+    ],
+    "bootstrap95": [
+     0.016666666666666666,
+     0.13333333333333333
+    ]
+   },
+   "primary_outcome_mismatch_conclusion_holds": {
+    "k": 6,
+    "n": 60,
+    "p": 0.1,
+    "wilson95": [
+     0.04664283447388416,
+     0.20149464723978772
+    ],
+    "clopper_pearson95": [
+     0.037591269108566035,
+     0.20505773670806393
+    ],
+    "bootstrap95": [
+     0.03333333333333333,
+     0.18333333333333332
+    ]
+   },
+   "conclusion_changing_mismatch": {
+    "k": 0,
+    "n": 60,
+    "p": 0.0,
+    "wilson95": [
+     0.0,
+     0.06017185214208986
+    ],
+    "clopper_pearson95": [
+     0.0,
+     0.05962949228616691
+    ],
+    "bootstrap95": [
+     0.0,
+     0.0
+    ]
+   },
+   "unassessable": {
+    "k": 25,
+    "n": 60,
+    "p": 0.4166666666666667,
+    "wilson95": [
+     0.30064278558341617,
+     0.5427191897735989
+    ],
+    "clopper_pearson95": [
+     0.29068066647042273,
+     0.551162202245988
+    ],
+    "bootstrap95": [
+     0.3,
+     0.55
+    ]
+   }
+  },
+  "B_academic_props": {
+   "clean_match": {
+    "k": 14,
+    "n": 60,
+    "p": 0.23333333333333334,
+    "wilson95": [
+     0.1443956173664283,
+     0.35436270377601964
+    ],
+    "clopper_pearson95": [
+     0.13383734388884802,
+     0.3603827871057576
+    ],
+    "bootstrap95": [
+     0.13333333333333333,
+     0.35
+    ]
+   },
+   "harmless_reporting_slip": {
+    "k": 8,
+    "n": 60,
+    "p": 0.13333333333333333,
+    "wilson95": [
+     0.06914109480586972,
+     0.24165159676499615
+    ],
+    "clopper_pearson95": [
+     0.05936442270535719,
+     0.24592222113041987
+    ],
+    "bootstrap95": [
+     0.05,
+     0.21666666666666667
+    ]
+   },
+   "primary_outcome_mismatch_conclusion_holds": {
+    "k": 16,
+    "n": 60,
+    "p": 0.26666666666666666,
+    "wilson95": [
+     0.17132640003280553,
+     0.39008713096683645
+    ],
+    "clopper_pearson95": [
+     0.1607464515904153,
+     0.39661034002549556
+    ],
+    "bootstrap95": [
+     0.16666666666666666,
+     0.38333333333333336
+    ]
+   },
+   "conclusion_changing_mismatch": {
+    "k": 0,
+    "n": 60,
+    "p": 0.0,
+    "wilson95": [
+     0.0,
+     0.06017185214208986
+    ],
+    "clopper_pearson95": [
+     0.0,
+     0.05962949228616691
+    ],
+    "bootstrap95": [
+     0.0,
+     0.0
+    ]
+   },
+   "unassessable": {
+    "k": 22,
+    "n": 60,
+    "p": 0.36666666666666664,
+    "wilson95": [
+     0.25620916687225426,
+     0.49316999369896963
+    ],
+    "clopper_pearson95": [
+     0.24594061043728693,
+     0.5010307176437072
+    ],
+    "bootstrap95": [
+     0.25,
+     0.48333333333333334
+    ]
+   }
+  },
+  "permutation_chi2": {
+   "chi2": 9.17284134305411,
+   "p": 0.024897510248975102
+  }
+ },
+ "S4_agreement": {
+  "n_pairs_both_rated": 120,
+  "n_failed_ratings": {
+   "rater_a": 0,
+   "rater_b": 0
+  },
+  "raw_agreement_5cat": 0.8416666666666667,
+  "cohen_kappa_5cat": 0.7785977859778598,
+  "cohen_kappa_5cat_bootstrap95": [
+   0.6868287080638182,
+   0.8604062143867983
+  ],
+  "raw_agreement_5cat_bootstrap95": [
+   0.775,
+   0.9
+  ],
+  "raw_agreement_P1_binary": 0.9,
+  "raw_agreement_P1_binary_bootstrap95": [
+   0.8416666666666667,
+   0.95
+  ],
+  "cohen_kappa_P1_binary": 0.6778523489932887,
+  "cohen_kappa_P1_binary_bootstrap95": [
+   0.49019149521262,
+   0.8309280600663521
+  ],
+  "n_disagreements_adjudicated": 19,
+  "adjudicators_agree": 9,
+  "adjudicated_pairs_with_both": 19,
+  "routes": {
+   "raters_agree": 101,
+   "adjudicators_agree": 9,
+   "tie_break_least_claim": 10,
+   "single_adjudicator": 0
+  },
+  "rater_a_marginals": {
+   "clean_match": 35,
+   "harmless_reporting_slip": 20,
+   "primary_outcome_mismatch_conclusion_holds": 21,
+   "conclusion_changing_mismatch": 0,
+   "unassessable": 44
+  },
+  "rater_b_marginals": {
+   "clean_match": 38,
+   "harmless_reporting_slip": 10,
+   "primary_outcome_mismatch_conclusion_holds": 24,
+   "conclusion_changing_mismatch": 1,
+   "unassessable": 47
+  },
+  "confusion_rows_rater_a_cols_rater_b": [
+   [
+    31,
+    1,
+    2,
+    0,
+    1
+   ],
+   [
+    5,
+    9,
+    5,
+    1,
+    0
+   ],
+   [
+    2,
+    0,
+    17,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    44
+   ]
+  ]
+ },
+ "S5_tie_break_more_severe": {
+  "A_industry": {
+   "k": 8,
+   "n": 60,
+   "p": 0.13333333333333333,
+   "wilson95": [
+    0.06914109480586972,
+    0.24165159676499615
+   ],
+   "clopper_pearson95": [
+    0.05936442270535719,
+    0.24592222113041987
+   ],
+   "bootstrap95": [
+    0.05,
+    0.21666666666666667
+   ]
+  },
+  "B_academic": {
+   "k": 20,
+   "n": 60,
+   "p": 0.3333333333333333,
+   "wilson95": [
+    0.2272926152352268,
+    0.4594313354788031
+   ],
+   "clopper_pearson95": [
+    0.21686944543117032,
+    0.4668726747428306
+   ],
+   "bootstrap95": [
+    0.21666666666666667,
+    0.45
+   ]
+  },
+  "diff_A_minus_B": -0.19999999999999998,
+  "newcombe95": [
+   -0.341496818452733,
+   -0.048416755254371224
+  ],
+  "bootstrap95_stratified": [
+   -0.35000000000000003,
+   -0.05000000000000002
+  ],
+  "fisher_exact_p_two_sided": 0.016627184384338904,
+  "permutation_p_two_sided": 0.015498450154984501
+ },
+ "S6_rater_a_only": {
+  "A_industry": {
+   "k": 4,
+   "n": 60,
+   "p": 0.06666666666666667,
+   "wilson95": [
+    0.026228698724506214,
+    0.1592535731319717
+   ],
+   "clopper_pearson95": [
+    0.0184617775758815,
+    0.1619867551977289
+   ],
+   "bootstrap95": [
+    0.016666666666666666,
+    0.13333333333333333
+   ]
+  },
+  "B_academic": {
+   "k": 17,
+   "n": 60,
+   "p": 0.2833333333333333,
+   "wilson95": [
+    0.18506828428432714,
+    0.4076728516439118
+   ],
+   "clopper_pearson95": [
+    0.17450528351437516,
+    0.41443606894983004
+   ],
+   "bootstrap95": [
+    0.16666666666666666,
+    0.4
+   ]
+  },
+  "diff_A_minus_B": -0.21666666666666667,
+  "newcombe95": [
+   -0.3474165999936014,
+   -0.08165424089252271
+  ],
+  "bootstrap95_stratified": [
+   -0.35000000000000003,
+   -0.08333333333333334
+  ],
+  "fisher_exact_p_two_sided": 0.0031983183786437174,
+  "permutation_p_two_sided": 0.0024997500249975004
+ },
+ "S6_rater_b_only": {
+  "A_industry": {
+   "k": 7,
+   "n": 60,
+   "p": 0.11666666666666667,
+   "wilson95": [
+    0.0576772064005603,
+    0.2217878802417086
+   ],
+   "clopper_pearson95": [
+    0.04821484187134192,
+    0.22571615314564827
+   ],
+   "bootstrap95": [
+    0.05,
+    0.2
+   ]
+  },
+  "B_academic": {
+   "k": 18,
+   "n": 60,
+   "p": 0.3,
+   "wilson95": [
+    0.19898166138769108,
+    0.42508707946914487
+   ],
+   "clopper_pearson95": [
+    0.1884514454197227,
+    0.43208313387606173
+   ],
+   "bootstrap95": [
+    0.18333333333333332,
+    0.4166666666666667
+   ]
+  },
+  "diff_A_minus_B": -0.18333333333333332,
+  "newcombe95": [
+   -0.32163204580964927,
+   -0.03754178941023509
+  ],
+  "bootstrap95_stratified": [
+   -0.33333333333333337,
+   -0.04999999999999999
+  ],
+  "fisher_exact_p_two_sided": 0.023326824263961203,
+  "permutation_p_two_sided": 0.021597840215978402
+ },
+ "S7_blinding_sponsor_guess": {
+  "rater_a": {
+   "n_guesses": 120,
+   "cannot_tell": 2,
+   "named": 118,
+   "correct": 118,
+   "share_correct_of_named": 1.0,
+   "binom_p_vs_50pct": 6.018531076210112e-36,
+   "guessed_industry_when_A": 60,
+   "guessed_industry_when_B": 0
+  },
+  "rater_b": {
+   "n_guesses": 120,
+   "cannot_tell": 35,
+   "named": 85,
+   "correct": 85,
+   "share_correct_of_named": 1.0,
+   "binom_p_vs_50pct": 5.169878828456423e-26,
+   "guessed_industry_when_A": 40,
+   "guessed_industry_when_B": 0
+  }
+ },
+ "S8_academic_without_industry_collaborator": {
+  "A_industry": {
+   "k": 6,
+   "n": 60,
+   "p": 0.1,
+   "wilson95": [
+    0.04664283447388416,
+    0.20149464723978772
+   ],
+   "clopper_pearson95": [
+    0.037591269108566035,
+    0.20505773670806393
+   ],
+   "bootstrap95": [
+    0.03333333333333333,
+    0.18333333333333332
+   ]
+  },
+  "B_academic": {
+   "k": 13,
+   "n": 42,
+   "p": 0.30952380952380953,
+   "wilson95": [
+    0.19071102858794878,
+    0.4602599393608908
+   ],
+   "clopper_pearson95": [
+    0.17622108264195513,
+    0.4708606289321168
+   ],
+   "bootstrap95": [
+    0.16666666666666666,
+    0.4523809523809524
+   ]
+  },
+  "diff_A_minus_B": -0.20952380952380953,
+  "newcombe95": [
+   -0.3694249288170864,
+   -0.05326236088070441
+  ],
+  "bootstrap95_stratified": [
+   -0.3691071428571428,
+   -0.047619047619047616
+  ],
+  "fisher_exact_p_two_sided": 0.009958247420769097,
+  "permutation_p_two_sided": 0.0105989401059894
+ },
+ "S9_descriptives": {
+  "linkage_yield": {
+   "A": {
+    "trials_with_primary_results": 5716,
+    "matched": 2033,
+    "no_eligible_article": 3592,
+    "article_shared": 91,
+    "yield": 0.35566829951014695
+   },
+   "B": {
+    "trials_with_primary_results": 4236,
+    "matched": 1251,
+    "no_eligible_article": 2977,
+    "article_shared": 8,
+    "yield": 0.2953257790368272
+   },
+   "diff_A_minus_B": 0.06034252047331973,
+   "newcombe95": [
+    0.04176188814322576,
+    0.07877791396760116
+   ]
+  },
+  "audited_sample": {
+   "A": {
+    "n": 60,
+    "median_enrollment": 217.5,
+    "iqr_enrollment": [
+     91.5,
+     561.0
+    ],
+    "phase_mix": {
+     "PHASE1/PHASE2": 8,
+     "PHASE2": 17,
+     "PHASE2/PHASE3": 2,
+     "PHASE3": 33
+    },
+    "randomized_share": 0.7833333333333333,
+    "industry_collaborator_share": 0.13333333333333333,
+    "median_months_primary_completion_to_article": 25.856262833675565,
+    "share_article_before_primary_completion": 0.08333333333333333
+   },
+   "B": {
+    "n": 60,
+    "median_enrollment": 94.0,
+    "iqr_enrollment": [
+     44.75,
+     164.25
+    ],
+    "phase_mix": {
+     "PHASE1/PHASE2": 11,
+     "PHASE2": 38,
+     "PHASE2/PHASE3": 2,
+     "PHASE3": 9
+    },
+    "randomized_share": 0.5,
+    "industry_collaborator_share": 0.3,
+    "median_months_primary_completion_to_article": 13.930184804928132,
+    "share_article_before_primary_completion": 0.25
+   }
+  },
+  "likely_explanations_cat3_4": {
+   "A": {
+    "n_pairs_cat3_or_4": 6,
+    "rater_explanation_mentions": {
+     "unexplained": 6,
+     "analysis_population": 4,
+     "registry_entry": 1,
+     "paper_error": 1
+    }
+   },
+   "B": {
+    "n_pairs_cat3_or_4": 16,
+    "rater_explanation_mentions": {
+     "none": 1,
+     "unexplained": 9,
+     "data_cutoff": 1,
+     "analysis_population": 11,
+     "registry_entry": 7,
+     "timepoint": 2,
+     "not_applicable": 1
+    }
+   }
+  }
+ },
+ "notes": {
+  "power_frozen_text": "60 vs 60 detects only large differences (~20 pp at 20-30% base rates) with ~80% power; the CI of the difference is the main result.",
+  "power_correction_after_referee_R1": "The frozen power note was optimistic. Exact two-sided Fisher power at 60 per group (enumerated): 73% for 10% vs 30%, 65% for 15% vs 35%, 60% for 20% vs 40%, 54% for 30% vs 50%. The CI of the difference is the main result.",
+  "categories": {
+   "1": "clean_match",
+   "2": "harmless_reporting_slip",
+   "3": "primary_outcome_mismatch_conclusion_holds",
+   "4": "conclusion_changing_mismatch",
+   "5": "unassessable"
+  },
+  "tie_break_order_least_claim": "unassessable < clean < harmless < material < conclusion-changing"
+ },
+ "exploratory_post_hoc": {
+  "label": "POST HOC, exploratory (Amendment A3); not part of the frozen analysis plan",
+  "E1_all_pairs": {
+   "n": 120,
+   "events": 22,
+   "covariates": [
+    "industry",
+    "phase3_any",
+    "randomized",
+    "log1p_enrollment"
+   ],
+   "industry_OR": 0.4950740768288103,
+   "industry_OR_95ci": [
+    0.16271069557802362,
+    1.5063443781442647
+   ],
+   "industry_p": 0.21558804303432588,
+   "other_ORs": {
+    "phase3_any": 0.16576432201807126,
+    "randomized": 1.4117648382405108,
+    "log1p_enrollment": 0.8908670065632885
+   },
+   "industry_OR_unadjusted": 0.30555555555555564,
+   "mantel_haenszel_by_phase3": {
+    "pooled_OR": 0.5546623794212218,
+    "pooled_OR_95ci": [
+     0.19881017561021758,
+     1.5474577908345255
+    ],
+    "p": 0.23400219896029661,
+    "tables_[[ind_y,ind_n],[acad_y,acad_n]]_by_phase3_0_1": [
+     [
+      [
+       6,
+       19
+      ],
+      [
+       14,
+       35
+      ]
+     ],
+     [
+      [
+       0,
+       35
+      ],
+      [
+       2,
+       9
+      ]
+     ]
+    ]
+   }
+  },
+  "E1_assessable_pairs": {
+   "n": 73,
+   "events": 22,
+   "covariates": [
+    "industry",
+    "phase3_any",
+    "randomized",
+    "log1p_enrollment"
+   ],
+   "industry_OR": 0.4237966511359223,
+   "industry_OR_95ci": [
+    0.13138893936273874,
+    1.3669613468617232
+   ],
+   "industry_p": 0.1507730423285339,
+   "other_ORs": {
+    "phase3_any": 0.2658288578185988,
+    "randomized": 0.7543928471334078,
+    "log1p_enrollment": 0.9371784158886192
+   },
+   "industry_OR_unadjusted": 0.28448275862068956,
+   "mantel_haenszel_by_phase3": {
+    "pooled_OR": 0.4363835216915786,
+    "pooled_OR_95ci": [
+     0.14666929857137523,
+     1.298367005629833
+    ],
+    "p": 0.11652142286541334,
+    "tables_[[ind_y,ind_n],[acad_y,acad_n]]_by_phase3_0_1": [
+     [
+      [
+       6,
+       13
+      ],
+      [
+       14,
+       19
+      ]
+     ],
+     [
+      [
+       0,
+       16
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    ]
+   }
+  },
+  "E2_blinding_cues_packets_with_cue": {
+   "treatment_emergent_wording": {
+    "A_industry_of_60": 27,
+    "B_academic_of_60": 5
+   },
+   "drug_code_placeholder": {
+    "A_industry_of_60": 9,
+    "B_academic_of_60": 22
+   },
+   "word_countries": {
+    "A_industry_of_60": 11,
+    "B_academic_of_60": 4
+   },
+   "org_placeholder": {
+    "A_industry_of_60": 43,
+    "B_academic_of_60": 58
+   },
+   "funding_sentence_removed_marker": {
+    "A_industry_of_60": 24,
+    "B_academic_of_60": 16
+   },
+   "word_sponsor": {
+    "A_industry_of_60": 0,
+    "B_academic_of_60": 0
+   }
+  },
+  "E3_unassessable_reason_paper_not_main_report": {
+   "claude_A": {
+    "unassessable": 25,
+    "rater_says_not_main_report": 23
+   },
+   "claude_B": {
+    "unassessable": 22,
+    "rater_says_not_main_report": 19
+   },
+   "codex_A": {
+    "unassessable": 25,
+    "rater_says_not_main_report": 24
+   },
+   "codex_B": {
+    "unassessable": 22,
+    "rater_says_not_main_report": 21
+   }
+  },
+  "E4_components_of_final_category3_pairs_per_rater": {
+   "claude_A": {
+    "outcome_match=same": 5,
+    "n_match=minor": 3,
+    "numbers_match=material": 1,
+    "numbers_match=minor": 3,
+    "n_match=yes": 2,
+    "outcome_match=omitted": 1,
+    "numbers_match=na": 1,
+    "n_match=material": 1,
+    "numbers_match=yes": 1
+   },
+   "claude_B": {
+    "outcome_match=omitted": 2,
+    "n_match=yes": 8,
+    "numbers_match=yes": 6,
+    "outcome_match=same": 9,
+    "n_match=material": 5,
+    "numbers_match=material": 7,
+    "n_match=minor": 3,
+    "numbers_match=minor": 3,
+    "outcome_match=demoted": 1,
+    "outcome_match=switched": 4
+   },
+   "codex_A": {
+    "outcome_match=same": 3,
+    "n_match=material": 2,
+    "numbers_match=material": 3,
+    "outcome_match=omitted": 2,
+    "n_match=yes": 3,
+    "numbers_match=yes": 2,
+    "n_match=minor": 1,
+    "numbers_match=na": 1,
+    "outcome_match=demoted": 1
+   },
+   "codex_B": {
+    "outcome_match=omitted": 3,
+    "n_match=minor": 3,
+    "numbers_match=yes": 5,
+    "outcome_match=same": 8,
+    "n_match=material": 5,
+    "numbers_match=na": 3,
+    "outcome_match=switched": 5,
+    "numbers_match=minor": 1,
+    "n_match=yes": 7,
+    "numbers_match=material": 7,
+    "n_match=na": 1
+   }
+  },
+  "E5_sponsor_cluster_bootstrap_P1_diff": {
+   "n_sponsor_clusters": {
+    "A": 46,
+    "B": 46
+   },
+   "largest_cluster": 4,
+   "bootstrap95": [
+    -0.3070843091334895,
+    -0.02914281377396133
+   ],
+   "B": 10000
+  },
+  "E6_fragility_fisher_p": {
+   "frozen_6_vs_16": 0.032102691432071236,
+   "6_vs_15": 0.05281030197781035,
+   "7_vs_16": 0.06198685242373557
+  },
+  "E7_unassessable_by_phase3": {
+   "A_phase3_0": {
+    "unassessable": 6,
+    "n": 25
+   },
+   "A_phase3_1": {
+    "unassessable": 19,
+    "n": 35
+   },
+   "B_phase3_0": {
+    "unassessable": 16,
+    "n": 49
+   },
+   "B_phase3_1": {
+    "unassessable": 6,
+    "n": 11
+   }
+  },
+  "E8_packet_display_limits": {
+   "records_with_more_than_6_primary_outcomes": 7,
+   "of_which_final_cat3_or_4": 3,
+   "records_with_more_than_2_flow_periods": 6
+  },
+  "E9_article_before_primary_completion": {
+   "A": {
+    "n": 5,
+    "unassessable": 4
+   },
+   "B": {
+    "n": 15,
+    "unassessable": 11
+   }
+  }
+ },
+ "referee_R1_blind_regrade": {
+  "pairs_regraded": 22,
+  "confirmed": 20,
+  "disputed": 2,
+  "reading_error_flags_in_individual_ratings": 6,
+  "disputes": {
+   "P102": {
+    "final": 3,
+    "referee": 4
+   },
+   "P093": {
+    "final": 3,
+    "referee": 2
+   }
+  },
+  "sensitivity_P1_with_referee_grades": {
+   "A": "5/60",
+   "B": "16/60",
+   "diff": -0.18333333333333335,
+   "newcombe95": [
+    -0.3154759333431068,
+    -0.04706897963596107
+   ],
+   "fisher_p": 0.014846349310621973
+  },
+  "sensitivity_S1_with_referee_grades": {
+   "A": "0/60",
+   "B": "1/60",
+   "fisher_p": 1.0
+  },
+  "note": "Reported next to the frozen result; frozen final categories are unchanged (protocol section 12)."
+ }
+}

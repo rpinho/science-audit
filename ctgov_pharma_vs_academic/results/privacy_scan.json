@@ -1,0 +1,75 @@
+{
+ "files_scanned": [
+  "AMENDMENTS.md",
+  "CTGOV_VS_PAPER_REPORT.md",
+  "FREEZE_MANIFEST.json",
+  "PROTOCOL_FROZEN.md",
+  "figures/ctgov_pharma_vs_academic.png",
+  "referee/REFEREE_R1_CODEX.md",
+  "referee/RESPONSE_R1.md",
+  "results/figure_data.json",
+  "results/side_metric.json",
+  "results/summary.json"
+ ],
+ "n_files": 10,
+ "identifier_set_sizes": {
+  "nct_exact": 9952,
+  "pmid_exact": 3284,
+  "pmcid_exact": 3284,
+  "doi_exact": 3284,
+  "sponsor_names": 8322,
+  "journal_titles": 684,
+  "journal_titles_cs": 19,
+  "author_full_names": 1888,
+  "author_surnames_cs": 1163,
+  "title_shingles": 49534,
+  "drug_names": 519
+ },
+ "regex_checks": [
+  "doi_regex",
+  "nct_regex",
+  "pmcid_regex",
+  "pmid_context_regex"
+ ],
+ "png_check": "embedded text chunks (tEXt/zTXt/iTXt); plotted values come from results/figure_data.json, also scanned",
+ "hits_by_file": {},
+ "total_hits": 0,
+ "positive_control": {
+  "types_tested": [
+   "author_full_names",
+   "author_surnames_cs",
+   "doi_exact",
+   "doi_regex",
+   "drug_names",
+   "journal_titles",
+   "journal_titles_cs",
+   "nct_exact",
+   "nct_regex",
+   "pmcid_exact",
+   "pmcid_regex",
+   "pmid_context_regex",
+   "pmid_exact",
+   "sponsor_names",
+   "title_shingles"
+  ],
+  "detected": {
+   "nct_regex": true,
+   "pmcid_regex": true,
+   "doi_regex": true,
+   "pmid_context_regex": true,
+   "pmid_exact": true,
+   "sponsor_names": true,
+   "journal_titles": true,
+   "author_full_names": true,
+   "author_surnames_cs": true,
+   "drug_names": true,
+   "title_shingles": true,
+   "journal_titles_cs": true,
+   "nct_exact": true,
+   "pmcid_exact": true,
+   "doi_exact": true
+  },
+  "all_detected": true
+ },
+ "pass": true
+}
