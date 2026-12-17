@@ -1,0 +1,1962 @@
+{
+  "title": "Expanded third-party Conclusion-Impact Pyramid audit",
+  "snapshot_local_date": "2026-12-16",
+  "timezone": "America/New_York",
+  "sampling_seed": 20261217,
+  "sampling_method": "Separate CPython random.Random(20261217).sample(range(frame_size), 30) calls for each arm. CSV uses physical record order after the header. JSON groups all findings by paper_id in first appearance order, then samples group positions. Positions and draw order are one-based in this output.",
+  "sampling_python": "CPython 3.15.2",
+  "sampling_python_note": "The original draw used system CPython 3.15.2. The NumPy and SciPy analysis environment used CPython 3.14.9. Both versions reproduce the same 30 draw positions per arm.",
+  "analysis_runtime": {
+    "Python": "CPython 3.14.9",
+    "NumPy": "2.5.5",
+    "SciPy": "1.18.1",
+    "R": "R version 4.6.2 (2026-10-29)"
+  },
+  "tier_definitions": {
+    "1": "Cosmetic, display or isolated reporting",
+    "2": "Secondary result or supporting evidence",
+    "3": "Primary claim undercut or primary statistical decision changed",
+    "U": "Unassessable conclusion impact"
+  },
+  "interval_method": {
+    "name": "Wilson score",
+    "level": 0.95,
+    "finite_population_correction": false,
+    "z": 1.959963984540054,
+    "two_sided": true
+  },
+  "scope": {
+    "access": "Public publisher, PMC, Crossref, and institutional source records",
+    "outreach": false,
+    "uploads": false,
+    "pushes": false,
+    "limitations": [
+      "One adjudicator with knowledge of the flags. No blind duplicate rating.",
+      "The Blacklight list does not supply per-paper seed, offset, and row recipes. Bounded searches can miss real matches.",
+      "Papers were scored using at least one target discrepancy. Counts do not establish item-level recall or confirm all ancillary statements.",
+      "The contribution from papers without a confirmed ledger finding (702, including ~235 phase-1-flagged but unconfirmed) is unidentified. The projection covers the confirmed ledger stratum only.",
+      "Wilson intervals describe binomial sampling precision. Judgment, access, and verification error are not represented."
+    ],
+    "independent_second_adjudication": {
+      "recommendation": "Independently second-adjudicate every Tier 3 call.",
+      "targeted_referee_review": {
+        "papers_reviewed": 18,
+        "tier_changes": 6,
+        "rationale_only_changes": 1
+      }
+    }
+  },
+  "blacklight": {
+    "frame_size": 500,
+    "n": 30,
+    "report_url": "https://blacklight.science/posts/papers-report-rng-data/",
+    "frame_url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+    "frame_sha256": "5cf601c19ce5d5e26c4452152bd11cad5befbfeab125f19ab4d2fe4535de6de6",
+    "rates": {
+      "clean": {
+        "numerator": 22,
+        "denominator": 30,
+        "estimate": 0.7333333333333333,
+        "wilson_95": [
+          0.555520383048111,
+          0.8581733668040368
+        ]
+      },
+      "fingerprint": {
+        "numerator": 2,
+        "denominator": 30,
+        "estimate": 0.06666666666666667,
+        "wilson_95": [
+          0.018477023791270378,
+          0.2132345836261692
+        ]
+      },
+      "clean_or_fingerprint": {
+        "numerator": 24,
+        "denominator": 30,
+        "estimate": 0.8,
+        "wilson_95": [
+          0.6269430358685175,
+          0.9049489282271013
+        ]
+      },
+      "unresolved": {
+        "numerator": 6,
+        "denominator": 30,
+        "estimate": 0.2,
+        "wilson_95": [
+          0.0950510717728987,
+          0.3730569641314825
+        ]
+      },
+      "clean_if_every_unresolved_becomes_clean": {
+        "numerator": 28,
+        "denominator": 30,
+        "estimate": 0.9333333333333333,
+        "wilson_95": [
+          0.7867654163738308,
+          0.9815229762087295
+        ]
+      }
+    },
+    "tiers": {
+      "1": {
+        "numerator": 3,
+        "denominator": 30,
+        "estimate": 0.1,
+        "wilson_95": [
+          0.03459988874733419,
+          0.25621082579184085
+        ]
+      },
+      "2": {
+        "numerator": 15,
+        "denominator": 30,
+        "estimate": 0.5,
+        "wilson_95": [
+          0.33154125640533766,
+          0.6684587435946623
+        ]
+      },
+      "3": {
+        "numerator": 6,
+        "denominator": 30,
+        "estimate": 0.2,
+        "wilson_95": [
+          0.0950510717728987,
+          0.3730569641314825
+        ]
+      },
+      "U": {
+        "numerator": 6,
+        "denominator": 30,
+        "estimate": 0.2,
+        "wilson_95": [
+          0.0950510717728987,
+          0.3730569641314825
+        ]
+      }
+    },
+    "sample": [
+      {
+        "sample_draw": 1,
+        "frame_position": 43,
+        "doi": "10.1016/j.cirep.2025.200259",
+        "title": "A serum cytotoxicity assay for measuring the resistance of turbot to the ciliate Philasterides dicentrarchi",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12745981/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "mmc1.docx, ELISA table for six groups and main Table 1",
+        "evidence": "NumPy RandomState normal seed 42 yields consecutive ten-value blocks. Four groups fit 10/10 each at displayed precision (B, C, D, G, offsets 0, 10, 20, 50 in Word table 5). For group 1, source mean ± sample SD = 0.1198 ± 0.04508 versus 0.120 ± 0.045 printed. The tested ELISA comparator is affected. Separate cytotoxicity and mortality measurements anchor the headline comparison.",
+        "data_sources": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12745981.1/mmc1.docx",
+            "sha256": "d58240458d81e0b037265070357bd387be7d406741cb342d84913c1d5a1daf75"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12745981.1/PMC12745981.1.xml",
+            "format": "JATS XML",
+            "sha256": "876e53fd89fa411b5995b5dd37b43ade74f62f21a6edbeb81b6d1cfa3cf707cc"
+          }
+        ],
+        "pmcid": "PMC12745981"
+      },
+      {
+        "sample_draw": 2,
+        "frame_position": 289,
+        "doi": "10.1038/s41467-025-56253-7",
+        "title": "Microbe-assisted fabrication of circularly polarized luminescent bacterial cellulosic hybrids",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11779823/",
+        "tier": "2",
+        "status": "fingerprint",
+        "verified_locus": "Source workbook, Supplementary Fig. 26, and main Fig. 9",
+        "evidence": "Columns N and BF (26c light and 26l dark) are identical across all 1,024 source rows. A fixed MATLAB-compatible randn seed 0 segment at offset 58,455 after 21-point Savitzky–Golay filtering correlates 0.9371 with each high-pass trace over 874 interior points. Another pair maps to offsets 55,383 and 59,479. Seeded variation and the duplicated controls are corroborated. The full spectral lineshape was not replayed at precision. Other optical evidence independently supports the dual-sensing result.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-56253-7/MediaObjects/41467_2025_56253_MOESM6_ESM.xlsx",
+            "sha256": "6aa707150fdf6aa52d5dbeb73bdedd146c071fc2b8227d3056f89305c8ad6c51"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11779823.1/PMC11779823.1.xml",
+            "format": "JATS XML",
+            "sha256": "a61269cd4500d4dfe5168ad182f183735e54c36e2e7f9af2c95597be11dae7ff"
+          }
+        ],
+        "pmcid": "PMC11779823"
+      },
+      {
+        "sample_draw": 3,
+        "frame_position": 169,
+        "doi": "10.1097/MD.0000000000046932",
+        "title": "Clinical characteristics, risk factors, and prognostic modeling for poor outcomes in children with influenza-associated encephalopathy: A retrospective cohort study",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12826272/",
+        "tier": "U",
+        "status": "unresolved",
+        "verified_locus": "Patient workbook Sheet1 and Table 1",
+        "evidence": "The source contains 88 poor and 110 favorable outcomes and the flagged sodium and weight columns. The printed sodium comparison is 133.4 versus 135.6 mmol/L. The searched legacy normal streams did not replicate either targeted sequence at precision. The final prediction model does not use these two fields.",
+        "data_sources": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12826272.1/medi-105-e46932-s001.xlsx",
+            "sha256": "2615a00cf8068af248d2e1bc441534a235becde443d1011526d6a28bde9701d2"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12826272.1/PMC12826272.1.xml",
+            "format": "JATS XML",
+            "sha256": "938222a3add2646e70bb61bf410db86d2ffe5b53dbe5bcc41aee20bd26a780ef"
+          }
+        ],
+        "pmcid": "PMC12826272"
+      },
+      {
+        "sample_draw": 4,
+        "frame_position": 202,
+        "doi": "10.1038/s41557-023-01285-z",
+        "title": "Single-cell multimodal imaging uncovers energy conversion pathways in biohybrids",
+        "article_url": "https://doi.org/10.1038/s41557-023-01285-z",
+        "tier": "U",
+        "status": "unresolved",
+        "verified_locus": "Source Data Fig. 5, sheets 5a left/right and 5d left",
+        "evidence": "The source workbook contains the paired five-cycle measurements. Separate and concatenated short series were checked for an affine match to candidate MATLAB normal streams. No exact associable seed was established. Five observations per condition make weak correlations poor evidence of replay.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41557-023-01285-z/MediaObjects/41557_2023_1285_MOESM7_ESM.xlsx",
+            "sha256": "90757621ad6fb9282a7e6f81bcb8d2ec3fb669e21b8b44db963641719478e472"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://www.nature.com/articles/s41557-023-01285-z",
+            "format": "publisher HTML",
+            "sha256": "4c15f3be89d8035703f4302e9c6fe55febde299e6ec80f2b9d3342dfa39c5d32"
+          }
+        ]
+      },
+      {
+        "sample_draw": 5,
+        "frame_position": 473,
+        "doi": "10.1038/s41598-025-11038-2",
+        "title": "EEG microstate analysis in children with prolonged disorders of consciousness",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12274409/",
+        "tier": "1",
+        "status": "clean",
+        "verified_locus": "Source Data, Sheet2 B49:B63 and D49:D63, and Table 1",
+        "evidence": "NumPy RandomState seed 42, rounded 5 + z, matches 15/15 in the first post-injury-duration column. The other column shows a shorter aligned match with edits. These are baseline timing summaries. The EEG microstate and classification analyses use distinct features.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-025-11038-2/MediaObjects/41598_2025_11038_MOESM3_ESM.xlsx",
+            "sha256": "c5842e67b5139241560840ab5dca2dff6ef22a4aafd6171f8eb1b5b9d436f238"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12274409.1/PMC12274409.1.xml",
+            "format": "JATS XML",
+            "sha256": "3e4f0a39f3ff925d2b501bdfd87b852cd2f63569983f96a54acf19dfea23db81"
+          }
+        ],
+        "pmcid": "PMC12274409"
+      },
+      {
+        "sample_draw": 6,
+        "frame_position": 28,
+        "doi": "10.1038/s42003-023-04784-4",
+        "title": "HaploCoV: unsupervised classification and rapid detection of novel emerging variants of SARS-CoV-2",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10122080/",
+        "tier": "U",
+        "status": "unresolved",
+        "verified_locus": "Supplementary Data 15, Sheet1 column J, and scoring-system results",
+        "evidence": "The 54 very small Wilcoxon FDR values are present and the paper calls the score separation significant. The searched absolute R-normal sequences did not recover a stable precision match for the cited run. This component of score validation would warrant review if the sequence were resolved.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-023-04784-4/MediaObjects/42003_2023_4784_MOESM17_ESM.xlsx",
+            "sha256": "b54e00df5c8e23febf6dfbe9a13b088e2201547ae074d7ff6f96f694abe2fcf1"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10122080.1/PMC10122080.1.xml",
+            "format": "JATS XML",
+            "sha256": "110a5b01e4d7eb6c8b672638ae9f6ad462a710e934f36e618eafadc6854ed412"
+          }
+        ],
+        "pmcid": "PMC10122080"
+      },
+      {
+        "sample_draw": 7,
+        "frame_position": 148,
+        "doi": "10.1007/s10278-025-01491-w",
+        "title": "Development and Validation of an Early Recurrence Prediction Model for High-Grade Glioma Integrating Temporalis Muscle and Tumor Features: Exploring the Prognostic Value of Temporalis Muscle",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12920936/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Supplementary Table S2, ICC column, and public PMC Methods",
+        "evidence": "NumPy RandomState seed 42 predicts 0.80 + 0.05 × U for all 42 entries at their display precision: 37 full-precision entries within floating tolerance and five rounded to six decimals. The reported high inter-reader agreement is affected. Independent prediction-cohort results are separate from the reliability estimate.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10278-025-01491-w/MediaObjects/10278_2025_1491_MOESM1_ESM.docx",
+            "sha256": "8e31056bec9a8004d8431016a04e0d7e3c9db6b14d91025f823cc213ec5d1d73"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [],
+        "pmcid": "PMC12920936"
+      },
+      {
+        "sample_draw": 8,
+        "frame_position": 193,
+        "doi": "10.1038/s41586-026-10464-0",
+        "title": "De novo design of quasisymmetric two-component protein cages",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13412984/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Fig2d_cone-angle_size, column E rows 169–318",
+        "evidence": "Seed 42 legacy NumPy normals match a 150-value block for the 10° design after scaling and integer rounding, with 149/150 within half a unit in the independently fitted replay. The quantitative size distribution is affected. The institute reports remeasurement and a persistent size trend, and microscopy provides separate structural evidence. The June publisher correction concerned a surname.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10464-0/MediaObjects/41586_2026_10464_MOESM6_ESM.xlsx",
+            "sha256": "f88befdffb707be947d8543a890017d904995e6ed76190ff03d413ad5c6b76cc"
+          }
+        ],
+        "other_sources": [
+          "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+          "https://www.nature.com/articles/s41586-026-10763-6"
+        ],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13412984.1/PMC13412984.1.xml",
+            "format": "JATS XML",
+            "sha256": "746a6f88d6ce14314251d05c820c16035d990e151541e175b2ee41392f7c0968"
+          }
+        ],
+        "pmcid": "PMC13412984"
+      },
+      {
+        "sample_draw": 9,
+        "frame_position": 91,
+        "doi": "10.3389/fneur.2025.1602006",
+        "title": "Development and validation of a predictive model for perioperative low-density lipoprotein as a risk factor for postoperative cerebral infarction in Moyamoya disease",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12172631/",
+        "tier": "3",
+        "status": "clean",
+        "verified_locus": "Publisher supplement Table_1.xlsx, Sheet1 Pre-LDL and Post-LDL columns, and Tables 1–2",
+        "evidence": "R runif seed 123 under 1 + 5 × U reproduces 195/202 Group2 Pre-LDL values (draws 143–344) and 196/202 Group2 Post-LDL values (draws 707–908) at 0.01 precision, plus 48/64 and 56/64 Group1 values, respectively. Mann–Whitney p on the stream-only values is 0.89 and 0.23, compared with the reported 0.049 and 0.027. Perioperative LDL is a model predictor and a central association in the abstract. Assessing the model without the matched records would require refitting.",
+        "data_sources": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12172631.1/Table_1.xlsx",
+            "sha256": "cadbe80943d896ab04e9048fc79828e45f975fc38608c78320f3d895b97922db"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12172631.1/PMC12172631.1.xml",
+            "format": "JATS XML",
+            "sha256": "2735acefc7e41d6c71717f9b233eb1d4b178fee7d94d1da60f0a9e4eb25e290f"
+          }
+        ],
+        "pmcid": "PMC12172631"
+      },
+      {
+        "sample_draw": 10,
+        "frame_position": 383,
+        "doi": "10.1038/s44221-026-00695-w",
+        "title": "Coupling filter mating with nanopore selective sequencing expands capturable conjugative plasmid recovery in biological wastewater treatment systems",
+        "article_url": "https://doi.org/10.1038/s44221-026-00695-w",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Source_Data_Supplementary_Fig_6.xlsx, Fig.S6b, A2:A26",
+        "evidence": "All 25 consecutive low-identity values equal round(30 + 10 × U, 2), using every second Python Random(42) draw starting with the second. The affected panel describes one aspect of recovered contigs. The main recovery comparison uses independent counts and samples.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs44221-026-00695-w/MediaObjects/44221_2026_695_MOESM4_ESM.zip",
+            "sha256": "ef4b232d87528198b457711f54dbe2a028262e72c597f220641289415f517060"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://www.nature.com/articles/s44221-026-00695-w",
+            "format": "publisher HTML",
+            "sha256": "3d96f63768d0c305e9433e002fe0c47cf9607b5f2de4d444a91f703a4d11178a"
+          }
+        ]
+      },
+      {
+        "sample_draw": 11,
+        "frame_position": 17,
+        "doi": "10.1186/s13040-024-00368-y",
+        "title": "Unveiling wearables: exploring the global landscape of biometric applications and vital signs and behavioral impact",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11165804/",
+        "tier": "3",
+        "status": "clean",
+        "verified_locus": "Supplementary text files, Methods and Friedman comparisons",
+        "evidence": "MATLAB-compatible rand seed 0 gives 30 rounded heart-rate self-appraisal values at offset 180 and 30 rounded temperature self-appraisal values at offset 240 under fitted ranges. Two feasible transforms are 62.9943438 + 30.00175752U and 36.48061739 + 0.81134378U, respectively. At least 14 of 48 files each fit a single affine transformation of the same stream at 30-aligned offsets. Tables 6 and 8 reproduce exactly from the files. The Methods describe participant measurements and disclose no simulation. The files feed the primary behavior-technique comparisons.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13040-024-00368-y/MediaObjects/13040_2024_368_MOESM1_ESM.zip",
+            "sha256": "8586e5b17715f233553d5181c63de2231bd6c1b7a3079a2e38bee1b0de72cfa0"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11165804.1/PMC11165804.1.xml",
+            "format": "JATS XML",
+            "sha256": "1b9d369e7e7dfcef069c0697d3f53d021dc275d6237c1c7cc144e503024f0d91"
+          }
+        ],
+        "pmcid": "PMC11165804"
+      },
+      {
+        "sample_draw": 12,
+        "frame_position": 463,
+        "doi": "10.1016/j.psj.2026.107994",
+        "title": "Dietary dimethylglycine sodium salt attenuates lipopolysaccharide-associated hepatic alterations and modulates redox responses in broiler chickens",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13718808/",
+        "tier": "U",
+        "status": "unresolved",
+        "verified_locus": "Supplementary Table S2, sequencing QC, and RNA-seq Methods",
+        "evidence": "The listed Q30 and mapping ranges are traceable to the displayed QC columns. A precision replay of the PCG64 uniform stream was not established in the bounded search. A match in a QC summary alone would not demonstrate generation of expression results.",
+        "data_sources": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13718808.1/mmc1.docx",
+            "sha256": "d21368ab54b3f7386052ca7e5137845f448d89f7c4b2571466c2655bb376b93f"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13718808.1/PMC13718808.1.xml",
+            "format": "JATS XML",
+            "sha256": "76997a37b3c0160183f40a67f74e7628805c84e33cf5c0624a4824221fbc8e85"
+          }
+        ],
+        "pmcid": "PMC13718808"
+      },
+      {
+        "sample_draw": 13,
+        "frame_position": 166,
+        "doi": "10.26508/lsa.202403020",
+        "title": "Mitochondrial dysfunction alters early endosome trafficking via microtubule reorganization",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12521748/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Public PMC mirror of source workbook, Supplemental Figure 2, A208:A224",
+        "evidence": "NumPy RandomState uniform seed 678 reproduces 17/17 cell-level coefficients under 0.21274818 + 0.21875549 × U (max fitted residual 4.04 × 10⁻¹⁰). Related blocks use the same starting stream. The panel supports colocalization inference, while time-lapse and trafficking experiments separately carry the main pathway claim.",
+        "data_sources": [
+          {
+            "url": "https://www.life-science-alliance.org/content/lsa/9/1/e202403020/F4/DC6/embed/inline-supplementary-material-6.xlsx"
+          },
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12521748.1/LSA-2024-03020_SdataF1.1_F2_F3_F4_F5_F6_FS2_FS3_FS4_FS5.xlsx",
+            "sha256": "f5b7bac283497e6d32e9211bf33618df62a0762c8830a38df0490095449f56ac",
+            "access": "public PMC OA mirror"
+          }
+        ],
+        "other_sources": [
+          "https://pmc-oa-opendata.s3.amazonaws.com/PMC12521748.1/LSA-2024-03020_SdataF1.1_F2_F3_F4_F5_F6_FS2_FS3_FS4_FS5.xlsx"
+        ],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12521748.1/PMC12521748.1.xml",
+            "format": "JATS XML",
+            "sha256": "996577846f760504a2d49ee8e7e53afc9da78bd6f326fe5a31e28a76681e4b77"
+          }
+        ],
+        "pmcid": "PMC12521748"
+      },
+      {
+        "sample_draw": 14,
+        "frame_position": 21,
+        "doi": "10.1186/s13578-026-01562-7",
+        "title": "Gordonibacter-associated regulatory T cell dysfunction and S100A11-mediated neural impairment in Hirschsprung’s disease: a microbiota-immune-neural axis",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13173780/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Supplementary Table S25 part B and main Results linked to Fig. 8E",
+        "evidence": "All 180/180 Part B values replay as one contiguous seed-42 NumPy normal stream (offsets 0–179), with generator parameters equal to the printed Part A means and SDs. The paper presents these results as western-blot validation of the omics-based S100A11 upregulation. Independent proteomic, transcriptomic, ELISA and IHC evidence also supports the headline. The genetic-instrument frequency allegation remains unresolved.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13578-026-01562-7/MediaObjects/13578_2026_1562_MOESM39_ESM.xlsx",
+            "sha256": "98f207671381dd6b322f1721e360e0621cbda6defbc750f45245f42d625ce1c4"
+          },
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1186%2Fs13578-026-01562-7/MediaObjects/13578_2026_1562_MOESM30_ESM.xlsx",
+            "sha256": "8a811efdbcc2471e546c5c5116236d045e8c4262efdd9c91298312810a70eaf7"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13173780.1/PMC13173780.1.xml",
+            "format": "JATS XML",
+            "sha256": "2fe6b55d1d35a0a1c1dc3a973442d70e0191d9c6153120f094532219af492c6a"
+          }
+        ],
+        "pmcid": "PMC13173780"
+      },
+      {
+        "sample_draw": 15,
+        "frame_position": 472,
+        "doi": "10.1038/s41598-025-24272-5",
+        "title": "Determining the optimal ropivacaine concentration for spinal anaesthesia during day surgery for anorectal procedures: a dose-finding study",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12627448/",
+        "tier": "1",
+        "status": "clean",
+        "verified_locus": "Patient workbook Sheet1, N4:N53, and Table 4A",
+        "evidence": "The seed-0 legacy NumPy normal match accounts for 21 entries in the pre-anesthesia T1 baseline column after whole-unit rounding of 99.5 + 10z. The published baseline ANOVA is p = 0.809. The dose-finding endpoint uses block success rather than this pretreatment descriptive reading.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-025-24272-5/MediaObjects/41598_2025_24272_MOESM2_ESM.xlsx",
+            "sha256": "4ae28e17b5bdffb688324f7bfc0ecdb611b12128914e14f48cc9fc08cf3b5452"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12627448.1/PMC12627448.1.xml",
+            "format": "JATS XML",
+            "sha256": "17b0a2c1f4bb8d8b5273e6f5583f49613c39afc3320d13fc96f271407b56e8d3"
+          }
+        ],
+        "pmcid": "PMC12627448"
+      },
+      {
+        "sample_draw": 16,
+        "frame_position": 412,
+        "doi": "10.1371/journal.pone.0339778",
+        "title": "Interpersonal climate and moral conduct in competitive sport: A dual-route model with serial mediation",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755771/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Publisher CSV columns age and years_train, Tables 2–3",
+        "evidence": "All 2,478 values replay at one decimal with NumPy default_rng seed 2024 and standard-normal offsets 13,588 and 14,827, using the printed means and SDs. In an OLS omission check on the deposit, standardized leadership coefficients retain all four signs and p < 10⁻¹⁹ with or without the two controls. The full mediation was not replayed.",
+        "data_sources": [
+          {
+            "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0339778.s001&type=supplementary",
+            "sha256": "9e22f3ed25c878aa5643d27fe26650389fecda36e088b9b100e83236f09dad34"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12755771.1/PMC12755771.1.xml",
+            "format": "JATS XML",
+            "sha256": "1a9a4e1e8498ceb2b3425823e809383c8b16f22a5472a671950e0ef2dbc1e3c7"
+          }
+        ],
+        "pmcid": "PMC12755771"
+      },
+      {
+        "sample_draw": 17,
+        "frame_position": 401,
+        "doi": "10.1371/journal.pone.0316291",
+        "title": "A novel multi-user collaborative cognitive radio spectrum sensing model: Based on a CNN-LSTM model",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11734992/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Fig. 5 XLS sheets and Fig. 6 CSVs in the publisher archive",
+        "evidence": "All 75,000 rows flattened within the 15 heatmaps replay consecutively from legacy NumPy uniform seed 0 without transformation. Panel means range from 0.4906 to 0.5014. The paper explicitly describes simulation. The deposited displays fail to show the claimed rising utilization in their averages, while the separate model-detection comparisons were outside this replay.",
+        "data_sources": [
+          {
+            "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0316291.s001&type=supplementary",
+            "sha256": "81d5cfd856a5225b26d4a5bb2a43b4482d38db6ccb76d7b155e02f94a8909c98"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11734992.1/PMC11734992.1.xml",
+            "format": "JATS XML",
+            "sha256": "c4812093b97f3ce340f153df0a001df3aadb37fc10b6dd960fe4839f83fbfb19"
+          }
+        ],
+        "pmcid": "PMC11734992",
+        "simulation_context": "Paper discloses simulated experiments. The heatmap-specific IID placeholder-like construction and trend interpretation are distinct questions."
+      },
+      {
+        "sample_draw": 18,
+        "frame_position": 36,
+        "doi": "10.1038/s42003-026-09685-w",
+        "title": "Achieving more human brain-like vision via human EEG representational alignment",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13036037/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Fig_S2B, column N rows 2–46",
+        "evidence": "A seed-42 NumPy normal stream gives 27/45 to one last decimal unit under the fitted affine transform, with nine other residuals near small fixed shifts. The affected output-layer unpaired comparator anchors a supplementary layer-variability analysis. Main alignment and other benchmarks use distinct data.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-026-09685-w/MediaObjects/42003_2026_9685_MOESM4_ESM.xlsx",
+            "sha256": "5d7bec2e5f90ce4b9e4f073546e441fb203920f16b72e8f2ef7d581a2d8c9159"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13036037.1/PMC13036037.1.xml",
+            "format": "JATS XML",
+            "sha256": "9b1fda88c50f7726074cab6a1a499bb64595addc972b107de81633a0b74e9eff"
+          }
+        ],
+        "pmcid": "PMC13036037"
+      },
+      {
+        "sample_draw": 19,
+        "frame_position": 189,
+        "doi": "10.1038/s41586-025-09037-4",
+        "title": "Molecular gradients shape synaptic specificity of a visuomotor transformation",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12350164/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Extended Data Fig. 10c, workbook member ending sf10.xlsx",
+        "evidence": "Seed-42 legacy NumPy normals reproduce 32/37 at three decimals in this implementation, over three groups with offsets 50, 62 and 74. The panel tests a measured overlap control after knockdown. Independent synaptic and behavioral results support the headline molecular-gradient result. The stronger 33/37 ledger count was not needed to verify the affected panel.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09037-4/MediaObjects/41586_2025_9037_MOESM1_ESM.xlsx",
+            "sha256": "40ba0d061f4bf6eeae0f49dd69e01984f0a0a18cac121355fdfae96d18e70b2a"
+          },
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09037-4/MediaObjects/41586_2025_9037_MOESM4_ESM.zip",
+            "sha256": "252406a8b7b3f8f3c7811651739c895102d9816f56976cc0949b76c1c31424ca"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12350164.1/PMC12350164.1.xml",
+            "format": "JATS XML",
+            "sha256": "d61a87a68f51db0b49f570c21bee120723198ef5953f94c97575d8b2b42662aa"
+          }
+        ],
+        "pmcid": "PMC12350164"
+      },
+      {
+        "sample_draw": 20,
+        "frame_position": 456,
+        "doi": "10.7717/peerj.21549",
+        "title": "Effect of multi-system polishing on shear bond strength of nanohybrid composites to enamel: an in vitro study",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13525744/",
+        "tier": "3",
+        "status": "clean",
+        "verified_locus": "PeerJ source workbook Li-EVE and Li-Polish, column B, and abstract results",
+        "evidence": "Two complete 60-point outcome groups replay to 0.01 MPa from seed-42 legacy NumPy normals at offsets 182 and 274 under transforms 25.64 + 8z and 29.89 + 7z. Their source means ± SD reproduce 26.00 ± 8.26 and 30.94 ± 5.70. The group means and pairwise comparisons constitute the primary endpoint. The third treatment group was not replayed at precision here.",
+        "data_sources": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525744.1/peerj-14-21549-s001.xlsx",
+            "sha256": "8c23e84ef8543dd91c740ad168e5ad78e1c83d8511ee75b1b1d731a820c8caab"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13525744.1/PMC13525744.1.xml",
+            "format": "JATS XML",
+            "sha256": "06dddb8756aed8e6814a82804e3a40cb97c01441b3f5fd9ef3f8b8618fe80389"
+          }
+        ],
+        "pmcid": "PMC13525744"
+      },
+      {
+        "sample_draw": 21,
+        "frame_position": 253,
+        "doi": "10.1038/s41467-024-45443-4",
+        "title": "Phosphoglycerate kinase 1 acts as a cargo adaptor to promote EGFR transport to the lysosome",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838266/",
+        "tier": "U",
+        "status": "unresolved",
+        "verified_locus": "Source Data.xlsx and article figures",
+        "evidence": "The released workbook provides the flagged colocalization panels. The Java nextGaussian checks did not yield a unique precision replay for their short columns within the searched seed and offset range. The experimental conclusions were not reclassified from the ledger narrative.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-45443-4/MediaObjects/41467_2024_45443_MOESM4_ESM.zip",
+            "sha256": "dbaf10983bd72904bc26dde4ddff53a748843b5fe91a24da40106d3d51c10119"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10838266.1/PMC10838266.1.xml",
+            "format": "JATS XML",
+            "sha256": "a1138d1285e4756d20828ff85aaee2bc66a701db018f2b26d78fd5bd9b7c59be"
+          }
+        ],
+        "pmcid": "PMC10838266"
+      },
+      {
+        "sample_draw": 22,
+        "frame_position": 200,
+        "doi": "10.1038/s41929-024-01199-0",
+        "title": "Long-range enhancements of micropollutant adsorption on metal-promoted photocatalysts",
+        "article_url": "https://doi.org/10.1038/s41929-024-01199-0",
+        "tier": "3",
+        "status": "clean",
+        "verified_locus": "Figure source workbooks for Figs. 1m–o, 2e, 3a–c and 4d–f",
+        "evidence": "In sheet Fig.4d-f, MATLAB-compatible randn seed 0 reproduces 32/32 in each of columns A and B (≤1.5 × 10⁻⁹ absolute residual) at offsets 72,115 and 216,616. Their fitted location and scale are 1.109 and 0.1952 for A and 0.0161 and approximately 0.00173333 for B. Fig. 1m–o and Fig. 2e also replay, and the Fig. 3a–c zero-intensity rows duplicate the Fig. 4 values. These panels therefore provide no independent support for the headline adsorption and interface effects.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41929-024-01199-0/MediaObjects/41929_2024_1199_MOESM6_ESM.xlsx",
+            "sha256": "55c4d643e9e7800f7991058d6530403e9a736e2cdac116d95c5b60efef9104a4"
+          },
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41929-024-01199-0/MediaObjects/41929_2024_1199_MOESM3_ESM.xlsx",
+            "sha256": "a1e3d0a88e52c64f81167608c166c23ddd3ea2b0fc334668e33fb2d90378606c"
+          },
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41929-024-01199-0/MediaObjects/41929_2024_1199_MOESM4_ESM.xlsx",
+            "sha256": "70ce522b502560697306c49af12ef6936e76f072dcf043d1829171f6af2959e0"
+          },
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41929-024-01199-0/MediaObjects/41929_2024_1199_MOESM5_ESM.xlsx",
+            "sha256": "d084b78377b12c9b38e856da1231496bd4a6d5292233c23368c6c8bab314020b"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://www.nature.com/articles/s41929-024-01199-0",
+            "format": "publisher HTML",
+            "sha256": "d0c486fa35e76173eb317741d53c1d61ae652f10bd4c1f806356526a3a00b37a"
+          }
+        ]
+      },
+      {
+        "sample_draw": 23,
+        "frame_position": 259,
+        "doi": "10.1038/s41467-025-58591-y",
+        "title": "A cell-type-specific circuit of somatostatin neurons in the habenula encodes antidepressant action in male mice",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11985912/",
+        "tier": "U",
+        "status": "unresolved",
+        "verified_locus": "Figure-source workbook, behavioral and synaptic sheets",
+        "evidence": "The relevant animal-level columns are accessible. Bounded R-normal checks in the reported sheets did not yield a verified replay in this audit. Several flagged results could affect the central behavioral interpretation if substantiated.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-58591-y/MediaObjects/41467_2025_58591_MOESM6_ESM.xlsx",
+            "sha256": "bdd270325757fc8a4b03f043ee72acd14d42243839d5f47c8c10e9b5c383759b"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11985912.1/PMC11985912.1.xml",
+            "format": "JATS XML",
+            "sha256": "743c12027987daca1499fc981378171d89dfff1e157aa9d5da67dd78ab7ab620"
+          }
+        ],
+        "pmcid": "PMC11985912"
+      },
+      {
+        "sample_draw": 24,
+        "frame_position": 275,
+        "doi": "10.1038/s41467-024-55232-8",
+        "title": "FYN regulates aqueous humor outflow and IOP through the phosphorylation of VE-CADHERIN",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11696269/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Sheet pY685CDH5 -CDH5, columns A–C, and Fig. 4B",
+        "evidence": "R runif seed 42 at offsets 5,497, 5,593 and 5,689 replays 288 values using 35 + 11U, 5 + 10U and 1 + 3U, with residuals under 0.000005. The derived means and SDs match the reported pressure-response values. Fig. 4B is a supporting phospho-regulation panel. The paper reports that pY685 decreases with increasing IOP. The abstract’s claim of increased CDH5 phosphorylation rests on pY658 in Fig. 3, and the headline FYN/IOP claim rests on the knockout data in Fig. 8. A replay of either headline result remains unverified.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-55232-8/MediaObjects/41467_2024_55232_MOESM4_ESM.xlsx",
+            "sha256": "a51c041efbbcae0b3d93fd8b87ff6c6076fc73874e62851d651876dada6bf9c0"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11696269.1/PMC11696269.1.xml",
+            "format": "JATS XML",
+            "sha256": "3752268d37e59fc43815d8fca71b282b47d883f6ec614c387968ced67bede3a3"
+          }
+        ],
+        "pmcid": "PMC11696269"
+      },
+      {
+        "sample_draw": 25,
+        "frame_position": 140,
+        "doi": "10.1172/JCI192090",
+        "title": "Carboxypeptidase D deficiency causes hearing loss amenable to treatment",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12646673/",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "FigS6A, including columns A, B and D, and abstract",
+        "evidence": "RandomState(42) uniform reproduces 8/9 in three checked blocks, including 40 + 10U at offset 0 for column B and 52 + 8U at offset 88 for D. The specific arginine measurements are affected. The genetic association, other pathway readouts and model-organism evidence provide separate support for the broader conclusion.",
+        "data_sources": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12646673.1/jci-135-192090-s067.xlsx",
+            "sha256": "3ef9e6f32b3ab9592804aa38fa2877b3171d59d94c6cd92845e81b05886e7f6e"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12646673.1/PMC12646673.1.xml",
+            "format": "JATS XML",
+            "sha256": "4080c1044d8473ba4cce6e40adffe1fbc90fd2aa5303c7e10bce2f86a56e0d48"
+          }
+        ],
+        "pmcid": "PMC12646673"
+      },
+      {
+        "sample_draw": 26,
+        "frame_position": 258,
+        "doi": "10.1038/s41467-024-53488-8",
+        "title": "Zn/Pt dual-site single-atom driven difunctional superimposition-augmented sonosensitizer for sonodynamic therapy boosted ferroptosis of cancer",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522694/",
+        "tier": "2",
+        "status": "fingerprint",
+        "verified_locus": "Fig. 4 and Supplementary Figs. 1–2, source workbook",
+        "evidence": "MATLAB-compatible seed-0 normal replays the high-frequency component. Second differences of Supplementary Fig. 1 column B correlate 0.999994 over 972 interior points with offset 13,326. Main Fig. 4 column B high-pass values correlate 0.9971 at offset 110,783. This independently verifies seeded variation. Claim tier is conservative because the slow lineshape and independent therapeutic endpoints were not reproduced from the generator.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-53488-8/MediaObjects/41467_2024_53488_MOESM6_ESM.xlsx",
+            "sha256": "94bd95b6dc76f5ba357101bd6f77b55812a0dca558a8b7752fa2d3fdd46efcc8"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11522694.1/PMC11522694.1.xml",
+            "format": "JATS XML",
+            "sha256": "a1df05fd9f23c57a1d46fcff58d99ab812d7742141754841b2e98c6958d35f8f"
+          }
+        ],
+        "pmcid": "PMC11522694"
+      },
+      {
+        "sample_draw": 27,
+        "frame_position": 408,
+        "doi": "10.1371/journal.pone.0323457",
+        "title": "Estimation of cervicocephalic kinesthetic perception and its correlation with fall risk in adults with diabetes and without diabetes experiencing cervical pain: A comparative study",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12161550/",
+        "tier": "3",
+        "status": "clean",
+        "verified_locus": "Publisher workbook Sheet1 columns A–F and main Table 2",
+        "evidence": "All 360 readings replay from seed-42 legacy NumPy normals in twelve groups of 30, with fitted generator parameters equal to all 12 printed Table 2 means and SDs. The replayed values have different sample means and SDs. For the first outcome the offsets are 146 and 468 and transforms are 5.49 + 1.06z and 8.14 + 0.42z. These are primary movement and functional outcomes.",
+        "data_sources": [
+          {
+            "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0323457.s001&type=supplementary",
+            "sha256": "67526de7b15b43c782d5d679ebb9b03b863df6027222df6db9332c17755056e9"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12161550.1/PMC12161550.1.xml",
+            "format": "JATS XML",
+            "sha256": "948278b1e45970184f9f9121eb80ba7e283052b910d97a1b5476e64ddb578816"
+          }
+        ],
+        "pmcid": "PMC12161550"
+      },
+      {
+        "sample_draw": 28,
+        "frame_position": 121,
+        "doi": "10.3390/genes17070809",
+        "title": "Population Genetic Data for 23 STR Loci of the Maya Chortí Ethnic Group in Honduras",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13410121/",
+        "tier": "1",
+        "status": "clean",
+        "verified_locus": "Supplementary File S2, Locus_FST_Chorti_vs columns B–E",
+        "evidence": "All 92 entries replay using seed-42 NumPy normal blocks of 23, centering on the four overall pairwise values, clipping at zero and rounding to 0.0001. The source sheet identifies this as template material and directs readers to use actual analysis output for final reporting. The claim about undisclosed empirical values fails for this locus table. Overall pairwise estimates require separate provenance, and the main allele database is unaffected by this check.",
+        "data_sources": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13410121.1/genes-17-00809-s001.zip",
+            "sha256": "79be187f5a5f53b1ed190b06d844a1d8d1707f4d7ba5629627367a6628796a75"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13410121.1/PMC13410121.1.xml",
+            "format": "JATS XML",
+            "sha256": "57e461bdc7911ddcef016a8c266ed316acf6b02801fff56b113bb26d27763a5f"
+          }
+        ],
+        "pmcid": "PMC13410121",
+        "simulation_context": "Workbook explicitly labels the affected per-locus values templates. This contradicts an undisclosed-provenance interpretation for these cells."
+      },
+      {
+        "sample_draw": 29,
+        "frame_position": 367,
+        "doi": "10.1038/s41467-026-78717-0",
+        "title": "Tensor-space joint optimisation of topology-role configuration in multi-agent systems",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13785676/",
+        "tier": "3",
+        "status": "clean",
+        "verified_locus": "Supplementary Data 5, Raw_Timing_Log_18000rows, and Fig. 8",
+        "evidence": "The 60,000 populated timing cells match consecutive seed-42 NumPy normal blocks of 1,000 after applying an affine transform on log time. For n = 3 brute-force times the log-residual maximum is below 10⁻¹⁴. Only the deposit mentions a lognormal timing-noise model. The same sheets label the values “Measured”, and the article and SI present wall-clock runtimes over 1,000 trials. The Fig. 8c speed-up labels are ratios of the generator means. The replay weakens the measured magnitude of the speed-up. The theoretical complexity result stands on separate evidence.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-78717-0/MediaObjects/41467_2026_78717_MOESM3_ESM.zip",
+            "sha256": "392acc657ebe28a5a38b856eaac33b0a7441f13968b85d0d32b5fa03539c3b56"
+          }
+        ],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13785676.1/PMC13785676.1.xml",
+            "format": "JATS XML",
+            "sha256": "73d89f442dfb9aee96a506fca9a36b040df66aca4349535326a33221190fa689"
+          }
+        ],
+        "pmcid": "PMC13785676",
+        "simulation_context": "Only the deposit mentions a lognormal timing-noise model. The same sheets label the values “Measured”, and the article and SI present wall-clock runtimes over 1,000 trials. The Fig. 8c speed-up labels are ratios of the generator means."
+      },
+      {
+        "sample_draw": 30,
+        "frame_position": 374,
+        "doi": "10.1038/s41563-021-01161-6",
+        "title": "Inter-facet junction effects on particulate photoelectrodes",
+        "article_url": "https://doi.org/10.1038/s41563-021-01161-6",
+        "tier": "2",
+        "status": "clean",
+        "verified_locus": "Supplementary Fig. S19 (free SI PDF, page 38)",
+        "evidence": "The free SI verifies S19, a supplementary stability control. All 320 photocurrent markers match scaled MATLAB rand seed 31 (r ≈ −0.99998957, maximum residual 0.00267 pt). The reported 45 grey diamonds are in the uppermost Fig. 2c subpanel, which plots measured W{010} vertically against L{010}. Fig. 3b is a strip plot with horizontal W and vertical display jitter within treatment rows. Replay of Fig. 2c and Fig. 3b is pending a licensed publisher copy.",
+        "data_sources": [
+          {
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-021-01161-6/MediaObjects/41563_2021_1161_MOESM1_ESM.pdf",
+            "sha256": "c5ca4c1f528e14420e3d0440805b109af6d71a62ff28886d1f9b2598e130d91b"
+          }
+        ],
+        "other_sources": [
+          "https://www.nature.com/articles/s41563-021-01161-6"
+        ],
+        "local_source_hashes": [
+          {
+            "url": "https://doi.org/10.1038/s41563-021-01161-6",
+            "format": "publisher HTML",
+            "sha256": "a6b1dacab6d40bb22c9ddfb040e790965112ff0cdfbcaaa2bfac79eb0adf8334"
+          }
+        ]
+      }
+    ],
+    "replay_count_discrepancies": {
+      "B20": "Two groups yielded 120 matches and the control nearly replayed. Sof-Lex did not replay, so the reported 180 matches remain unconfirmed.",
+      "B09": "The Group1 replay gave 104 matches across Pre-LDL and Post-LDL. Blacklight’s “71 further” count was not reproduced.",
+      "B22": "Fig. 1m–o contains 288 numeric cells versus 336 reported by Blacklight.",
+      "B11": "A single affine transformation per file did not reproduce the reported 39/48."
+    }
+  },
+  "psychology": {
+    "cohort_size": 1000,
+    "flagged_frame_size": 298,
+    "papers_without_confirmed_ledger_finding": 702,
+    "phase1_flagged_but_unconfirmed_approx": 235,
+    "ledger_findings": 301,
+    "n": 30,
+    "report_url": "https://deniabilitylabs.com/psych-audit",
+    "frame_url": "https://deniabilitylabs.com/reports/psych-audit/ledger.json",
+    "frame_sha256": "8c07b22e8003925ba4ea6965d2a2c1cdb6620a7d01f012e2e6cd1bdfcce1dce2",
+    "ledger_generated_at": "2026-12-16T21:01:50.527710+00:00",
+    "rates": {
+      "exact_confirmation": {
+        "numerator": 30,
+        "denominator": 30,
+        "estimate": 1.0,
+        "wilson_95": [
+          0.8864866068260312,
+          1.0
+        ]
+      },
+      "false_positive": {
+        "numerator": 0,
+        "denominator": 30,
+        "estimate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      },
+      "unresolved_confirmation": {
+        "numerator": 0,
+        "denominator": 30,
+        "estimate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      }
+    },
+    "tiers": {
+      "1": {
+        "numerator": 10,
+        "denominator": 30,
+        "estimate": 0.3333333333333333,
+        "wilson_95": [
+          0.19230498083676134,
+          0.5121994835545616
+        ]
+      },
+      "2": {
+        "numerator": 14,
+        "denominator": 30,
+        "estimate": 0.4666666666666667,
+        "wilson_95": [
+          0.30232388907699753,
+          0.638577003801267
+        ]
+      },
+      "3": {
+        "numerator": 6,
+        "denominator": 30,
+        "estimate": 0.2,
+        "wilson_95": [
+          0.0950510717728987,
+          0.3730569641314825
+        ]
+      },
+      "U": {
+        "numerator": 0,
+        "denominator": 30,
+        "estimate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.11351339317396876
+        ]
+      }
+    },
+    "tier3_projection": {
+      "estimand": "Cohort share attributable to Tier 3 papers in the confirmed ledger stratum.",
+      "observed_tier3": {
+        "sample_numerator": 6,
+        "sample_denominator": 30,
+        "flagged_stratum_wilson": {
+          "numerator": 6,
+          "denominator": 30,
+          "estimate": 0.2,
+          "wilson_95": [
+            0.0950510717728987,
+            0.3730569641314825
+          ]
+        },
+        "cohort_prevalence": 0.0596,
+        "cohort_prevalence_wilson_95": [
+          0.028325219388323813,
+          0.11117097531118178
+        ],
+        "projected_paper_count": 59.6,
+        "projected_paper_count_wilson_95": [
+          28.325219388323813,
+          111.17097531118178
+        ]
+      },
+      "adjudicator_range": {
+        "sample_numerator_range": [
+          6,
+          8
+        ],
+        "sample_denominator": 30,
+        "cohort_prevalence_range": [
+          0.0596,
+          0.07946666666666666
+        ],
+        "projected_paper_count_range": [
+          59.6,
+          79.46666666666667
+        ],
+        "upper_endpoint": {
+          "sample_numerator": 8,
+          "sample_denominator": 30,
+          "flagged_stratum_wilson": {
+            "numerator": 8,
+            "denominator": 30,
+            "estimate": 0.26666666666666666,
+            "wilson_95": [
+              0.14182663319596317,
+              0.4444796169518888
+            ]
+          },
+          "cohort_prevalence": 0.07946666666666666,
+          "cohort_prevalence_wilson_95": [
+            0.04226433669239702,
+            0.13245492585166285
+          ],
+          "projected_paper_count": 79.46666666666667,
+          "projected_paper_count_wilson_95": [
+            42.26433669239702,
+            132.45492585166286
+          ]
+        }
+      },
+      "finite_population_comparison": {
+        "method": "Wilson score with approximate FPC-adjusted effective sample size",
+        "frame_size": 298,
+        "effective_sample_size": 33.24626865671642,
+        "cohort_prevalence_wilson_95_by_tier3_numerator": {
+          "6": [
+            0.029395402033992324,
+            0.10832427775923466
+          ],
+          "8": [
+            0.04365003287400343,
+            0.129687495854062
+          ]
+        }
+      },
+      "all_cohort_prevalence_identified": false,
+      "formula": "(298 / 1000) * audited confirmed-ledger stratum Tier 3 fraction"
+    },
+    "sample": [
+      {
+        "sample_draw": 1,
+        "frame_position": 43,
+        "doi": "10.15406/jpcpy.2023.14.00720",
+        "title": "Emotion-focused coping, social support and active coping among University students: gender differences",
+        "article_url": "https://medcraveonline.com/JPCPY/JPCPY-14-00720.pdf",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Results and Abstract",
+        "evidence": "With printed t = −1.90, two-sided p ≈ 0.0584 at 292 df using the reported total N = 294. The listed sex counts sum to 194, giving p ≈ 0.0589 at 192 df. An unstated one-sided test (p ≈ 0.029) would support significance at 0.05. The paper claims p < 0.01 for the overall coping comparison, which the printed t cannot support. The positive and negative coping contrasts named in the abstract are separate, with printed |t| = 2.15 and 2.46.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://medcraveonline.com/JPCPY/JPCPY-14-00720.pdf",
+            "format": "pdf",
+            "sha256": "ac319299e9c561f4f6b52485fe9ec6fc8961a3e5ef21e2d41afda21405dff8d9"
+          }
+        ],
+        "openalex_id": "W4322008971",
+        "ledger_finding_ranks": [
+          44
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 2,
+        "frame_position": 289,
+        "doi": "10.1016/j.ijedro.2023.100264",
+        "title": "Using fluency and comprehension instruction with struggling readers to improve student reading outcomes in English elementary schools",
+        "article_url": "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/492829532/Fluency.pdf#page=7",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "NGRT Results and Table 1c",
+        "evidence": "The text calls the overall gain significant but prints F(1,161) = 6.09 with p > 0.05. Its upper-tail p is 0.014641. Correcting the inequality preserves the significant gain and reported effect size.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pureadmin.qub.ac.uk/ws/portalfiles/portal/492829532/Fluency.pdf#page=7",
+            "format": "pdf",
+            "sha256": "41cfeb5b8038c99e01d49327eaf4f696597c57269d60543d95eff67359749d62"
+          }
+        ],
+        "openalex_id": "W4383901367",
+        "ledger_finding_ranks": [
+          292
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 3,
+        "frame_position": 169,
+        "doi": "10.15561/20755279.2024.0503",
+        "title": "The role of coach-athlete relationship on motivation and sports engagement",
+        "article_url": "https://sportedu.org.ua/index.php/PES/article/download/2099/786",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Table 2 and Abstract",
+        "evidence": "The complementarity-mediated amotivation estimate −0.092 is starred p < 0.001, while its printed bias-corrected 95% CI [−0.145, 0.321] includes zero. The extrinsic estimate 0.257 falls outside its printed CI [0.002, 0.130]. The other Table 2 intervals agree with β ± 1.96·SE at printed precision. The amotivation lower bound matches −0.092 − 1.96·0.027 at that precision, and 0.321 is close to the adjacent row’s implied upper bound of 0.322, consistent with a row-copy transcription error. The estimates and SEs give z = −3.41 and 7.79, preserving both significance decisions.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://sportedu.org.ua/index.php/PES/article/download/2099/786",
+            "format": "pdf",
+            "sha256": "be46cf97a7afd0a4b7c80001c849bb184de8b9d5261db6f9d57ca021445c454f"
+          }
+        ],
+        "openalex_id": "W4403906240",
+        "ledger_finding_ranks": [
+          172
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 4,
+        "frame_position": 202,
+        "doi": "10.3390/su15097393",
+        "title": "Out-of-the-Box Learning: Digital Escape Rooms as a Metaphor for Breaking Down Barriers in STEM Education",
+        "article_url": "https://doi.org/10.3390/su15097393",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Section 6 and Table 5",
+        "evidence": "The 97.1% prior-participation response is reversed between prose and table. The percentages fit item-specific denominators of 34 and 77, e.g. 33/34 for 97.1% and 18/77 for 23.4%. Item nonresponse could explain mixed denominators. Report them explicitly. The reported mean engagement rating stands as a separate result.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://mdpi-res.com/d_attachment/sustainability/sustainability-15-07393/article_deploy/sustainability-15-07393.pdf?version=1682747373",
+            "format": "pdf",
+            "sha256": "339a1a2b97a3f0cf35add25a0e50fb6f3d2353718445a9a8bdba494a68265808"
+          }
+        ],
+        "openalex_id": "W4367627566",
+        "ledger_finding_ranks": [
+          205
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 5,
+        "frame_position": 28,
+        "doi": "10.3390/bs14040311",
+        "title": "The Impact of College Students’ Academic Stress on Student Satisfaction from a Typological Perspective: A Latent Profile Analysis Based on Academic Self-Efficacy and Positive Coping Strategies for Stress",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11047517/",
+        "tier": "3",
+        "status": "exact_confirmation",
+        "verified_locus": "Tables 1–3 and Abstract",
+        "evidence": "The grand mean (3.19) and profile means (3.57–4.87) use the same 1–5 item-mean scale, so the grand mean cannot fall below every profile mean. All 54 pairwise χ² values agree with the printed means and SEs under a single consistent relabelling that the group sizes support but the table footnote and §3.4 contradict. The omnibus tests stand. Profile identity remains undetermined, including for the abstract’s satisfaction ranking, making this a borderline Tier 3.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11047517.1/PMC11047517.1.xml",
+            "format": "JATS XML",
+            "sha256": "8049f66cff137c62ed10214ce90879ce1a2ae2b88a4784b6bd5d56a62bb02619"
+          }
+        ],
+        "pmcid": "PMC11047517",
+        "openalex_id": "W4394716863",
+        "ledger_finding_ranks": [
+          29
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 6,
+        "frame_position": 148,
+        "doi": "10.3389/fpsyt.2023.1139946",
+        "title": "Prevalence and variables associated with depression, anxiety, and stress among Chilean higher education students, post-pandemic",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10097937/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Results and Tables 2–3",
+        "evidence": "Alcohol–depression and nonprescription drug–stress contrasts have p = 0.055 and 0.183 in Table 2 despite positive significance statements. Table 3 has adjusted alcohol p = 0.821. These are specific correlates within a broader analysis whose main prevalence estimates are unaffected by this check.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10097937.1/PMC10097937.1.xml",
+            "format": "JATS XML",
+            "sha256": "0aff78c8867d8e2f3622aa940f887b1de892e504942f8765338b6edd976babb2"
+          }
+        ],
+        "pmcid": "PMC10097937",
+        "openalex_id": "W4361276699",
+        "ledger_finding_ranks": [
+          151
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 7,
+        "frame_position": 193,
+        "doi": "10.1038/s41531-024-00642-0",
+        "title": "Sleep disorders in Parkinson’s disease, an early and multiple problem",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904863/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Tables 1 and 4",
+        "evidence": "In the excessive daytime sleepiness column, the male-labelled cells total 58/161, whereas the cohort has 103/162 men and 59/162 women. Other male-labelled splits are of the expected order. Table 1 also lists 4 Asian controls with 2%, inconsistent with n = 58. Sleep prevalence and co-occurrence are distinct from these subgroup cells.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10904863.1/PMC10904863.1.xml",
+            "format": "JATS XML",
+            "sha256": "e193819a2f106d2f7b09f45517efcc1d6b8e12d68d2b69e45e8c58427c348c92"
+          }
+        ],
+        "pmcid": "PMC10904863",
+        "openalex_id": "W4392298472",
+        "ledger_finding_ranks": [
+          196
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 8,
+        "frame_position": 91,
+        "doi": "10.3390/ijerph20021211",
+        "title": "An Examination of Depression, Anxiety, and Self-Esteem in Collegiate Student-Athletes",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9858692/",
+        "tier": "3",
+        "status": "exact_confirmation",
+        "verified_locus": "Table 2 and §3.4",
+        "evidence": "Counts give 85/382 versus 52/233 and an unadjusted odds ratio of 0.996, with Pearson χ² p ≈ 0.985. Section 3.4 gives OR 1.795 (95% CI 1.184–2.722) for female risk. A genuinely adjusted or differently coded analysis could diverge. The paper describes a sex-based prevalence analysis and supplies no reconciliation for the headline sex disparity in depression.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9858692.1/PMC9858692.1.xml",
+            "format": "JATS XML",
+            "sha256": "ebef6f604feb0b37edf256292ac8d1bcef89d60e7adf12296a44e8611d1282ea"
+          }
+        ],
+        "pmcid": "PMC9858692",
+        "openalex_id": "W4313898078",
+        "ledger_finding_ranks": [
+          94
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 9,
+        "frame_position": 17,
+        "doi": "10.1057/s41599-024-04073-3",
+        "title": "Gamifying language education: the impact of digital game-based learning on Chinese EFL learners",
+        "article_url": "https://doi.org/10.1057/s41599-024-04073-3",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Materials and Instruments and Table 1",
+        "evidence": "Methods twice specify Alamer’s five-point L2 motivational-regulation scale. Table 1 reports autonomy, competence and relatedness means of 5.25–5.90. The paper gives no documented instrument for these scores, which are null secondary outcomes. Pre-test autonomy appears as a predictor in one abstract claim, with no demonstrated change to an estimate or significance decision.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://www.nature.com/articles/s41599-024-04073-3.pdf",
+            "format": "pdf",
+            "sha256": "2866f6c2fee1679990e661b6863f5ea61ee82360319dca862b8fbbd1e0331004"
+          }
+        ],
+        "openalex_id": "W4404229619",
+        "ledger_finding_ranks": [
+          18
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 10,
+        "frame_position": 166,
+        "doi": "10.3390/bs14010046",
+        "title": "Effectiveness of Cognitive Behavioral Therapy (CBT) on Psychological Distress among Mothers of Children with Autism Spectrum Disorder: The Role of Problem-Solving Appraisal",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10813282/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Results and Table 3",
+        "evidence": "The between-arm personal-control percentage comparison is printed as t = 1.781, p = 0.080 although the prose includes it among significant improvements. The independent post-score comparison is p = 0.009 and the overall percentage change is p < 0.001.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10813282.1/PMC10813282.1.xml",
+            "format": "JATS XML",
+            "sha256": "e77c68d0c633afd3f605878a2b0d92504e4fcdbbb2530b82e42122d474dbce3e"
+          }
+        ],
+        "pmcid": "PMC10813282",
+        "openalex_id": "W4390806055",
+        "ledger_finding_ranks": [
+          169
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 11,
+        "frame_position": 21,
+        "doi": "10.3390/healthcare11121724",
+        "title": "Is Rejection, Parental Abandonment or Neglect a Trigger for Higher Perceived Shame and Guilt in Adolescents?",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10298591/",
+        "tier": "3",
+        "status": "exact_confirmation",
+        "verified_locus": "Sections 5.6.1 and 5.6.3 and Tables 1–2",
+        "evidence": "The prose reports positive guilt–abuse correlations where Table 1 displays opposite signs. H3 and H4 invert the high/low abuse group labels for the same group sizes. Reverse-scoring guilt could reconcile the abuse–guilt result, but it would reverse the rejection–guilt result also confirmed in the abstract. No single coding makes both confirmed guilt hypotheses consistent.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10298591.1/PMC10298591.1.xml",
+            "format": "JATS XML",
+            "sha256": "926abcb95ff3406a35e95b8e8d85a8c4425bb9a733af0ca696ae588a8ead0cd8"
+          }
+        ],
+        "pmcid": "PMC10298591",
+        "openalex_id": "W4380629023",
+        "ledger_finding_ranks": [
+          22
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 12,
+        "frame_position": 36,
+        "doi": "10.1038/s41598-025-87664-7",
+        "title": "Predicting academic procrastination of students based on academic self-efficacy and emotional regulation difficulties",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11758087/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Tables 2 and 5 and Results",
+        "evidence": "From printed n = 239/51, means 121.54/121.30 and SDs 6.58/7.24, the stated pooled t-test gives p = 0.8165 versus 0.03. Pooled summary-statistic ANOVAs likewise give p ≈ 0.251 for education versus 0.02, and p ≈ 0.00025 for field on procrastination versus 0.08. The abstract's principal predictor correlations and regression use different tests.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11758087.1/PMC11758087.1.xml",
+            "format": "JATS XML",
+            "sha256": "34b4a8bfd056dea82e11838fc497cb78824fa23fd58619ec1de15c2bd8361af4"
+          }
+        ],
+        "pmcid": "PMC11758087",
+        "openalex_id": "W4406757139",
+        "ledger_finding_ranks": [
+          37
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 13,
+        "frame_position": 189,
+        "doi": "10.3389/fpsyg.2023.1095566",
+        "title": "School climate and adolescents’ prosocial behavior: the mediating role of perceived social support and resilience",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10356984/",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "§3.3, Figure 2 and Table 3",
+        "evidence": "The 0.17 [0.11, 0.23] and 0.05 [0.01, 0.10] entries are assigned to different paths in prose and table. The table also prints 0.010 instead of 0.10 for the first interval lower bound. The text and path products disambiguate the row swap and preserve all three positive significance decisions.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10356984.1/PMC10356984.1.xml",
+            "format": "JATS XML",
+            "sha256": "acfbcbef91b9e42007579abf23dab21c8db8eec01bcb09dd5dba1d1d1f938b0a"
+          }
+        ],
+        "pmcid": "PMC10356984",
+        "openalex_id": "W4383375346",
+        "ledger_finding_ranks": [
+          192
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 14,
+        "frame_position": 253,
+        "doi": "10.3389/fpsyg.2022.1031912",
+        "title": "The relationship between achievement motivation and college students’ general self-efficacy: A moderated mediation model",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9845271/",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "Tables 1 and 2",
+        "evidence": "Exercise time is printed as 3.34. The test against 2 with t = 8.755, SD 1.223 and n = 990 implies 2.3403, consistent with the CI for the difference and the subgroup means. The descriptive cell can be corrected independently of the main moderation result.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9845271.1/PMC9845271.1.xml",
+            "format": "JATS XML",
+            "sha256": "dadfd07667354bee0e612d76c617ef3ea49a0a7eeefd9ea203fc1cf2b863a62e"
+          }
+        ],
+        "pmcid": "PMC9845271",
+        "openalex_id": "W4310751998",
+        "ledger_finding_ranks": [
+          256
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 15,
+        "frame_position": 200,
+        "doi": "10.1038/s41598-023-31863-7",
+        "title": "Social support enhances the mediating effect of psychological resilience on the relationship between life satisfaction and depressive symptom severity",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10036971/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Abstract and General Characteristics",
+        "evidence": "Results print 307/395 as 80.43%, while the quotient is 77.72%, and the listed sex counts sum to 370. The abstract uses 370. This is a sample-flow discrepancy relevant to interpretation and precision. The public record supports a likely main analytic n = 370 without a demonstrated model-result reversal.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10036971.1/PMC10036971.1.xml",
+            "format": "JATS XML",
+            "sha256": "bb6ce09e66e72672394373a0b400c4777ae0f8253bc24ecc03cf2efbe9220ab8"
+          }
+        ],
+        "pmcid": "PMC10036971",
+        "openalex_id": "W4360855024",
+        "ledger_finding_ranks": [
+          203
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 16,
+        "frame_position": 259,
+        "doi": "10.3390/diseases11020066",
+        "title": "Body Image, Social Physique Anxiety Levels and Self-Esteem among Adults Participating in Physical Activity Programs",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204469/",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "Tables 4 and 5",
+        "evidence": "Table 4 lists 35 of 245 drinkers. Table 5 lists 16 + 10 + 14 + 12 = 52 of the same 245 for the same item. The alcohol item is outside the headline body-esteem, BMI, physique-anxiety and self-esteem relationships.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10204469.1/PMC10204469.1.xml",
+            "format": "JATS XML",
+            "sha256": "7210eaf9f8575e9b12ac76e18156493b7c227188ebe48693d8295b6c5cac5ef5"
+          }
+        ],
+        "pmcid": "PMC10204469",
+        "openalex_id": "W4367325794",
+        "ledger_finding_ranks": [
+          262
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 17,
+        "frame_position": 275,
+        "doi": "10.3389/feduc.2024.1331312",
+        "title": "Game-Based Learning experiences in primary mathematics education",
+        "article_url": "https://doi.org/10.3389/feduc.2024.1331312",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "Section 4.3",
+        "evidence": "The printed t(103) = 1.62 has two-sided p = 0.10829, compatible with the prose's null conclusion. Its p < 0.05 marker is inconsistent. Even a one-sided p is about 0.0541.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1331312/pdf",
+            "format": "pdf",
+            "sha256": "7b91e0f78347360a10c0b580a999e80de8e3620e74c820daef54932d3e196c25"
+          }
+        ],
+        "openalex_id": "W4392593612",
+        "ledger_finding_ranks": [
+          278
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 18,
+        "frame_position": 140,
+        "doi": "10.1038/s41562-023-01697-4",
+        "title": "Spatial communication systems across languages reflect universal action constraints",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730392/",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "Table 3",
+        "evidence": "Exponentiating coefficients gives e^(−0.060) ≈ 0.942 and e^4.94 ≈ 139.77, while the column prints 0.349 and 0. The former is compatible with the p-value for |t| = 0.937 and the latter with a very small p rounded to zero. The correct odds ratios can be recovered from the coefficients and agree with the direction and intervals behind the paper's claims.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10730392.1/PMC10730392.1.xml",
+            "format": "JATS XML",
+            "sha256": "e03a5c4d1f47ac05f1618e5baa0cc121b204266ba502c9a703daaed07377a118"
+          }
+        ],
+        "pmcid": "PMC10730392",
+        "openalex_id": "W4388019963",
+        "ledger_finding_ranks": [
+          143
+        ],
+        "ledger_categories": [
+          "STATISTICAL_REPORTING_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 19,
+        "frame_position": 258,
+        "doi": "10.3390/ijerph20021453",
+        "title": "Digital Mental Health Interventions for Young People in Rural South Africa: Prospects and Challenges for Implementation",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9859354/",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "Tables 3 and 5 and Abstract",
+        "evidence": "The abstract’s roughly 50% awareness equals the printed total (46/93 = 49.5%), which the Results prose repeats. The sex subgroup cells (9 and 12) and their percentages duplicate the Table 3 row on prior mental-health education. The error affects only the subgroup breakdown.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9859354.1/PMC9859354.1.xml",
+            "format": "JATS XML",
+            "sha256": "a17f27af3be2300f16cecd51c81709bfa45fec4fb3f0fcfe1999054615955f4e"
+          }
+        ],
+        "pmcid": "PMC9859354",
+        "openalex_id": "W4315798096",
+        "ledger_finding_ranks": [
+          261
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 20,
+        "frame_position": 121,
+        "doi": "10.1017/s1368980024001381",
+        "title": "Diet culture on TikTok: a descriptive content analysis",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11504184/",
+        "tier": "3",
+        "status": "exact_confirmation",
+        "verified_locus": "Table 1, abstract and discussion",
+        "evidence": "The headline majority claim (57% in the Discussion) conflicts with 47/250 = 18.8% in Table 1. The hashtag cells also sum to 47. Dividing 47 by the 83 body-image references gives 56.6%, one plausible denominator mix-up. For the stated denominator of all coded diet videos, body checking is a minority.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11504184.1/PMC11504184.1.xml",
+            "format": "JATS XML",
+            "sha256": "ed5d6da0834867ad4b266353d0bd56123b50a7a2e1229a31f43c2fbb5b5b5715"
+          }
+        ],
+        "pmcid": "PMC11504184",
+        "openalex_id": "W4402748985",
+        "ledger_finding_ranks": [
+          124
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 21,
+        "frame_position": 58,
+        "doi": "10.3390/healthcare12020269",
+        "title": "Quality of Life and Incidence of Clinical Signs and Symptoms among Caregivers of Persons with Mental Disorders: A Cross-Sectional Study",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10815690/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Section 4.2, Table 4 and Discussion",
+        "evidence": "Gender has p = 0.251 for physical quality of life and p < 0.001 for mental quality of life. The Discussion overextends the gender result to both domains. The abstract's mental-health disparity remains supported. The physical contrast is part of a stated research question and is a borderline Tier 3 if every such subclaim is treated as primary.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10815690.1/PMC10815690.1.xml",
+            "format": "JATS XML",
+            "sha256": "ddd84108ccb2acefb38e381db69fdf10e39ea7b32f7c6d5f8b9adeec6e470834"
+          }
+        ],
+        "pmcid": "PMC10815690",
+        "openalex_id": "W4391111023",
+        "ledger_finding_ranks": [
+          59
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 22,
+        "frame_position": 201,
+        "doi": "10.3389/fpsyg.2023.1169824",
+        "title": "A model of teacher enthusiasm, teacher self-efficacy, grit, and teacher well-being among English as a foreign language teachers",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10213530/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Results, Table 7, Figure 1 and Abstract",
+        "evidence": "The Results prose reverses the full/partial mediation interpretation. Table 7 gives direct self-efficacy → well-being β = 0.343, t = 4.36, and enthusiasm → well-being β = 0.087, t = 0.59. The abstract, figure, and broader discussion align with the table, preserving the highlighted mediation interpretation.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10213530.1/PMC10213530.1.xml",
+            "format": "JATS XML",
+            "sha256": "df023510605a6e5d1a22d311e68983b2fcfbc04a40227ba09f0b69dbc732155f"
+          }
+        ],
+        "pmcid": "PMC10213530",
+        "openalex_id": "W4378745621",
+        "ledger_finding_ranks": [
+          204
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 23,
+        "frame_position": 231,
+        "doi": "10.1016/j.lindif.2022.102255",
+        "title": "Gender differences in young adults' mathematical performance: Examining the contribution of working memory, math anxiety and gender-related stereotypes",
+        "article_url": "https://www.sciencedirect.com/science/article/pii/S104160802200142X",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "Table 3, row 8 and Table 1",
+        "evidence": "The public version of record shows r = −0.10 marked p < 0.01 in the male half of the matrix. At n = 90, two-sided p = 0.34836, with a larger p at smaller n for the printed value. The public manuscript also allows version comparison. The cell is a bivariate working-memory correlate rather than a test of the headline mediation result.",
+        "data_sources": [],
+        "other_sources": [
+          "https://lirias.kuleuven.be/server/api/core/bitstreams/f58ac165-d63d-40dc-b92b-32c645a81be6/content"
+        ],
+        "local_source_hashes": [
+          {
+            "url": "https://lirias.kuleuven.be/server/api/core/bitstreams/f58ac165-d63d-40dc-b92b-32c645a81be6/content",
+            "format": "pdf",
+            "sha256": "6b99126dc10cb14a93ee5dcd375270a3fb1cb3d9d973b09f60f9702efe1fc680"
+          }
+        ],
+        "openalex_id": "W4319215125",
+        "ledger_finding_ranks": [
+          234
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 24,
+        "frame_position": 3,
+        "doi": "10.26565/2312-5675-2023-21-05",
+        "title": "CROSS-cultural adaptation and validation of the Ukrainian version of the difficulties in emotional regulation scale (DERS): testing in adolescents with anorexia nervosa and their parents/guardians",
+        "article_url": "https://doi.org/10.26565/2312-5675-2023-21-05",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "Bilingual abstracts, Table 1 and Table 3",
+        "evidence": "The adult ICC is 0.987 with p > 0.05 in the abstracts and p < 0.05 in the article body. Items 15 and 19 show 0.0504 and 0.0503 in Table 3. The pooled t-tests implied by their printed group sizes, means and SDs give p ≈ 1.85 × 10⁻²⁵ and 1.31 × 10⁻⁵¹. This verifies reporting contradictions. The coefficient magnitude and reliability conclusion are consistent with the body.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://periodicals.karazin.ua/pnmp/en/article/download/22657/20861",
+            "format": "pdf",
+            "sha256": "914384904caa4fead81c002d31b5a89b7eda7748b20ecdc3757a963e4a5c6eb8"
+          }
+        ],
+        "openalex_id": "W4389871005",
+        "ledger_finding_ranks": [
+          3
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 25,
+        "frame_position": 129,
+        "doi": "10.3389/fpsyg.2023.1219130",
+        "title": "Investigating the relationship between language teachers’ occupational self-efficacy, satisfaction and meaning at work, and their subjective wellbeing",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407097/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Tables 3–5 and Abstract",
+        "evidence": "Model 1 residual sum of squares / mean square ≈ 101 and Model 2 ≈ 100, both implying regression n = 103. The printed Model 2 df 2 + 119 also exceeds the displayed total of 120. With inferred residual df and reported F statistics the main predictor tests still pass their stated thresholds. Raw missingness is unverified.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10407097.1/PMC10407097.1.xml",
+            "format": "JATS XML",
+            "sha256": "39c6f3833adb96f42baec887e5331c871cef0d881baf791147db1a6bd46ddc04"
+          }
+        ],
+        "pmcid": "PMC10407097",
+        "openalex_id": "W4385253225",
+        "ledger_finding_ranks": [
+          132
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 26,
+        "frame_position": 125,
+        "doi": "10.7759/cureus.74113",
+        "title": "Impact of Emotional Intelligence on Professional Performance and Stress Resilience Among Healthcare Practitioners",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11662091/",
+        "tier": "3",
+        "status": "exact_confirmation",
+        "verified_locus": "Table 2, Results, Abstract and Discussion",
+        "evidence": "The same r = +0.624 is described as higher stress in the Results and as better stress management or reduced stress in the headline interpretation. The PSS-10 measures perceived stress, with higher scores indicating greater stress and no rescoring reported. Resolving the coding and direction is necessary for the primary stress claim. The job-performance association is separate.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11662091.1/PMC11662091.1.xml",
+            "format": "JATS XML",
+            "sha256": "53dd9bc39b6fa4c26a386b76e93d292b2b31616fe1c9a948a0d04bcc82938351"
+          }
+        ],
+        "pmcid": "PMC11662091",
+        "openalex_id": "W4404607116",
+        "ledger_finding_ranks": [
+          128
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 27,
+        "frame_position": 98,
+        "doi": "10.3389/fpubh.2023.1012337",
+        "title": "Associations between parent-child relationship, self-esteem, and resilience with life satisfaction and mental wellbeing of adolescents",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9902713/",
+        "tier": "3",
+        "status": "exact_confirmation",
+        "verified_locus": "Abstract, Results on Tables 4–5 and the SEM, and Discussion",
+        "evidence": "The abstract, one Results sentence under Table 5 and Discussion ¶1 give a positive direction for family loneliness or isolation. The Table 4 and SEM Results text and Discussion ¶2 give a negative direction. All four Table 5 indirect estimates via self-esteem or resilience are negative (−0.011, −0.037, −0.098, −0.054), as are both Table 4 coefficients. The abstract misstates the direction found by the paper’s own estimates.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9902713.1/PMC9902713.1.xml",
+            "format": "JATS XML",
+            "sha256": "97dbbcb5e1ee1e6deebc66393a2f3e188d2524a1b3542ab13ae80b5c7ec50482"
+          }
+        ],
+        "pmcid": "PMC9902713",
+        "openalex_id": "W4317820273",
+        "ledger_finding_ranks": [
+          101
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 28,
+        "frame_position": 95,
+        "doi": "10.3389/fpsyt.2025.1602808",
+        "title": "The relationship between perceived academic stress and college students’ employment anxiety: the mediating role of psychological resilience",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12170629/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Section 3.3 and Tables 1 and 5",
+        "evidence": "Table 1 gives 82.78 for first-year and 89.43 for fourth-year students despite the reverse comparison in prose. Grade counts sum to 1,124, versus table-labelled n = 1,110. The demographic analyses are secondary to the primary resilience mediation analysis.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12170629.1/PMC12170629.1.xml",
+            "format": "JATS XML",
+            "sha256": "2b5f62d9ed8b307012f046e22485a0700c03c9828e8ae80b02aa4ef1bd887f3b"
+          }
+        ],
+        "pmcid": "PMC12170629",
+        "openalex_id": "W4411006249",
+        "ledger_finding_ranks": [
+          98
+        ],
+        "ledger_categories": [
+          "INTERNAL_DATA_OR_SAMPLE_CONTRADICTION"
+        ]
+      },
+      {
+        "sample_draw": 29,
+        "frame_position": 178,
+        "doi": "10.3389/fpsyg.2024.1388860",
+        "title": "Impact of media dependence: how emotional interactions between users and chat robots affect human socialization?",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11362029/",
+        "tier": "2",
+        "status": "exact_confirmation",
+        "verified_locus": "Model 1 prose and Table 11",
+        "evidence": "At residual df = 423 from n = 428 and four predictors, gender t = 1.283 gives p = 0.20019 and age t = 4.130 gives p = 0.0000437. The prose swaps these decisions. The primary chatbot interaction and media-dependence coefficients are in later models.",
+        "data_sources": [],
+        "other_sources": [],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11362029.1/PMC11362029.1.xml",
+            "format": "JATS XML",
+            "sha256": "d3fdba28005dc6073317ace008fbeb64828ab2e820e0231219f30837ce0a0c1a"
+          }
+        ],
+        "pmcid": "PMC11362029",
+        "openalex_id": "W4401650423",
+        "ledger_finding_ranks": [
+          181
+        ],
+        "ledger_categories": [
+          "STATISTICAL_DECISION_ERROR"
+        ]
+      },
+      {
+        "sample_draw": 30,
+        "frame_position": 293,
+        "doi": "10.3389/fpsyg.2023.1108333",
+        "title": "Transformative experience and informed consent to psychedelic-assisted psychotherapy",
+        "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10254809/",
+        "tier": "1",
+        "status": "exact_confirmation",
+        "verified_locus": "Reference B31 and both Crossref records",
+        "evidence": "The displayed authors, title and journal identify the intended psilocybin–tobacco paper. The printed DOI 10.1177/0269881117714049 resolves to a Forstmann–Sagioglou study on nature relatedness. Crossref identifies the intended work as 10.2174/1874473708666150107121331. The surrounding argument cites the intended authors and study.",
+        "data_sources": [],
+        "other_sources": [
+          "https://api.crossref.org/works/10.1177/0269881117714049",
+          "https://api.crossref.org/works/10.2174/1874473708666150107121331"
+        ],
+        "local_source_hashes": [
+          {
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10254809.1/PMC10254809.1.xml",
+            "format": "JATS XML",
+            "sha256": "ecf801fbe64c9107673493ae9968832a6dabe7212e84cdf5f245b171d124df57"
+          }
+        ],
+        "pmcid": "PMC10254809",
+        "openalex_id": "W4378472815",
+        "ledger_finding_ranks": [
+          296
+        ],
+        "ledger_categories": [
+          "DOI_WRONG_PAPER_CITED"
+        ],
+        "cited_work_checks": [
+          {
+            "url": "https://api.crossref.org/works/10.1177/0269881117714049",
+            "sha256": "b7b495fbf998c5a8fb52a46c40b5b1e4b23216e95eaf36488eceaf0952c9748f"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.2174/1874473708666150107121331",
+            "sha256": "2aa439f698d1f7f58b3f73a5a0834e9b4f878395d93893c7993fedc6f466bfcf"
+          }
+        ]
+      }
+    ]
+  }
+}

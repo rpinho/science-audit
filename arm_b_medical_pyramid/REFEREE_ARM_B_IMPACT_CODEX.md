@@ -1,0 +1,62 @@
+# Independent referee report on Arm B conclusion impact
+
+**Verdict — ACCEPT_WITH_EDITS**
+
+The counts, weighted estimates, interval calculations, agreement statistics, and adjudicator tie rule reproduce. The strict result records six Tier 3 papers, with one 3a finding in a non-research item. The 3a finding is supported by the packet. Two of the five 3b-only calls need a documented ruling under the frozen rubric before the six-case count is presented as settled. The report also needs to qualify the design assumptions behind its weights and intervals and distinguish strict 3a findings from disputed ones.
+
+## Reproducibility
+
+I independently rebuilt the paper tiers from the two raters and both adjudicators, joined those tiers to the audited units, and recalculated the estimates in Python. I recovered the frame totals and sampling strata from the local parent study inputs referenced by the code. I inverted binomial tails for the Clopper–Pearson calculations and regenerated the seeded bootstrap draws. I also reran the published privacy scanner in memory.
+
+- All 13 recorded SHA-256 checks in the freeze manifest matched, including the duplicate rubric check, the 100-file dossier aggregate, both adjudication batches and the adjudicator brief. The dossier aggregate matched when the individual hexadecimal digests were concatenated in filename order, with no separator. All three upstream hashes in the public summary also matched. These checks establish byte consistency with the manifest. The timing and independence claims rely on the recorded workflow.
+- The 274 audited units contained 100 E2-confirmed papers with 188 in-scope items. The dossiers accounted for 50 unresolved items in 33 papers. The parent adjudication recorded quarantined incidental findings in 26 of the 100 papers. All 25 order-only items came from one final Tier 1 paper.
+- Each rater had 100 complete paper records. Both raters reproduced the mechanical tier and uncertainty rule on all 100. The cross-tabulation in Tier 1, 2, 3 order was `[[50, 7, 1], [1, 24, 11], [0, 0, 6]]`, with zero Tier U assignments. Raw agreement was 80/100. Unweighted κ was 0.6562 (95% bootstrap interval 0.5342–0.7765), linear-weighted κ was 0.7070 (0.6008–0.8067), and Tier 3 versus the rest gave κ = 0.4505 and 88% raw agreement. Rater B rated higher in 19 of 20 disagreements, as the manifest erratum says.
+- All 20 disagreements had both adjudications. The X/Y assignments matched the stored seed and rating content. The adjudicators agreed 11 times (ten Tier 2 and one Tier 1) and split nine times (seven Tier 2/3 and two Tier 1/2). All nine splits took the lower tier, set the upward uncertainty flag and kept the higher tier for S4. The final uncertainty counts were 12 Tier 1 and eight Tier 2. The adjudicator from Rater A's model family sided with A in 14/20 cases. The adjudicator from Rater B's family sided with B in 13/20.
+- The published all-item expansion weights were 1, 1 and 1,305/200 = 6.525. The research-domain weights were 1, 1 and 812/127 = 6.3937008. Frame and audited totals by stratum were 41/41, 33/33 and 1,305/200 for all items, and 38/38, 33/33 and 812/127 for research articles. The counts below use core, header-only and unflagged order.
+
+| Outcome | All raw | All weighted count | All prevalence and pooled CP 95% interval | Research raw | Research weighted count | Research prevalence and pooled CP 95% interval |
+|---|---|---:|---|---|---:|---|
+| Tier 1 | 20 / 2 / 31 | 224.275 | 16.26% (11.80–21.73%) | 18 / 2 / 29 | 205.417 | 23.26% (16.85–30.88%) |
+| Tier 2 | 11 / 3 / 27 | 190.175 | 13.79% (9.62–19.02%) | 11 / 3 / 26 | 180.236 | 20.41% (14.30–27.83%) |
+| Tier 3 | 2 / 0 / 4 | 28.100 | 2.04% (0.66–4.92%) | 2 / 0 / 3 | 21.181 | 2.40% (0.68–6.43%) |
+| Tier U | 0 / 0 / 0 | 0 | 0% (0–1.73%) | 0 / 0 / 0 | 0 | 0% (0–2.63%) |
+| Tier 2 + 3 | 13 / 3 / 31 | 218.275 | 15.83% (11.36–21.29%) | 13 / 3 / 29 | 201.417 | 22.81% (16.39–30.43%) |
+| Any confirmed | 33 / 5 / 62 | 442.550 | 32.09% (26.10–38.63%) | 31 / 5 / 58 | 406.835 | 46.07% (37.92–54.41%) |
+
+The four tier totals add exactly on unrounded values in both domains. The conditional shares in Tier 1, 2, 3, U order were 50.68%, 42.97%, 6.35%, 0% for all items and 50.49%, 44.30%, 5.21%, 0% for research articles. Both weighted-share bootstrap intervals and the reported Wilson and Clopper–Pearson conventions reproduced. Each pooled Clopper–Pearson interval holds the flagged count fixed and adds the unflagged binomial interval scaled by its frame size. The two published bootstrap methods also reproduced. For example, the all-item Tier 3 intervals were 0.48–4.03% for the joint bootstrap and 0.73–3.78% for the census bootstrap.
+
+### Sensitivity estimates
+
+The points and both published sets of bootstrap endpoints matched for all reported sensitivity outcomes in both domains. Values below are percentages.
+
+| Scenario | All Tier 3 | All Tier 2 + 3 | Research Tier 3 | Research Tier 2 + 3 |
+|---|---:|---:|---:|---:|
+| Primary with D1 | 2.04 | 15.83 | 2.40 | 22.81 |
+| S1 Promote upward flags | 5.42 | 19.50 | 7.58 | 27.49 |
+| S2 Strict 3a among final Tier 3 | 0.47 | — | 0.00 | — |
+| S3 Assign Tier U to Tier 1 or Tier 3 | 2.04 | 15.83 | 2.40 | 22.81 |
+| S4 Take the higher adjudicator tier | 5.35 | 16.77 | 7.47 | 23.53 |
+| S5a Rater A only | 2.04 | 14.26 | 2.40 | 20.41 |
+| S5b Rater B only | 6.91 | 16.37 | 9.75 | 22.81 |
+
+S1 raised eight papers from Tier 2 to Tier 3 and 12 from Tier 1 to Tier 2. S4 raised seven and two, respectively. Both S3 assignments were inert because Tier U was empty. The additional primary-or-headline contact estimate reproduced at 13.83% overall and 19.62% in research articles.
+
+## Dossier spot-checks
+
+I read all six final Tier 3 dossiers and their available local packet evidence. For the Tier 2/3 adjudicator splits, I sampled five of the seven without replacement by sorting the private keys and drawing with Python seed `931741`. I used all seven split records to check the mechanical rule and upper-tier labels. The substantive spot-check covered the sampled five.
+
+- **3a.** The two raters recorded one 3a + 3b paper, a non-research abstract. The reported counts contradict the central ranking asserted in its interpretation. That qualifies under the rubric's explicit prose-versus-numbers clause. The paper also contains a separate above-threshold headline magnitude conflict.
+- **3b-only.** The raters recorded five, all research articles. I corroborated three of these calls. They involved an abstract count with unchanged significance under both candidate counts, a headline interval bound with an above-threshold difference and both intervals including the null, and an absolute-effect interval with an above-threshold discrepancy under the paper's conversion rule and both readings on the same side of the null.
+- **Two 3b-only calls need adjudication under the frozen rubric.** In one, the printed ratio and independently tabulated components converge at the displayed precision on a single correction to a headline component. This is a strong candidate for the rubric's cosmetic rule. In the other, a headline point estimate falls outside its interval. Their gap establishes an inconsistency, and the stated threshold is met if one printed field is held fixed. The rubric application needs to say why that repair assumption is justified. The other item in that dossier has a small percentage-point gap with a zero bound, so its relative threshold requires a defined reference. Under the published weights, moving the arithmetic case alone below Tier 3 would reduce Tier 3 to 1.56% overall and 1.67% in research articles.
+- **Five Tier 2/3 splits.** Each of the five had documented evidence for a lower-tier reading and a higher-tier reading. The differences concerned an explicitly sensitivity-only subgroup, a regional breakdown of main outcomes, a dose-window component of a headline analysis, an overall derived absolute measure outside the abstract, and a replication-cohort estimate. Several upper ratings turn on where the primary result ends. The replication-cohort significance argument also depends on unresolved model inputs. All five were finalized at Tier 2 with upward uncertainty, as D1 requires.
+
+## Edits required for acceptance
+
+1. **Make the substantive claims match the rubric and the adjudication.** Resolve the two 3b-only edge cases and refresh the estimates if either tier changes. Use “primary or headline result affected” for Tier 3 in reader-facing labels. Label the one 3a paper and the zero research cases as *strict final classifications*. Four of the seven Tier 2/3 splits had a higher rating that included 3a, all in the research domain. Carrying those four upper labels alongside the strict 3a case gives 2.37% overall and 2.90% in research articles under the published weights. These are classification-sensitivity points. For strict S2, the pooled binomial calculation gives 0.012–2.61% overall and 0–2.63% in research articles. Use that uncertainty when discussing zero observed research cases. Identify the primary row as using logged deviation D1, which was adopted after initial ratings and before adjudication. Describe the 2–7% and 2–10% spans as ranges across specified classification scenarios. The available comparisons do not quantify the relative contribution of sampling and classification to total uncertainty.
+2. **Describe the actual weights and uncertainty model.** The unflagged sample was allocated by journal family, with frame/audit sizes of 915/140, 384/59 and 6/1. The reported overall rates use a pooled expansion approximation. The research-domain calculation calibrates to the known unflagged domain size using its realized sample count. Applying the original family-specific inverse inclusion probabilities gave Tier 3 estimates of 2.04% overall and 2.45% in research articles, and any-confirmed estimates of 32.07% and 46.90%. Label the pooled Clopper–Pearson calculation as exact under a binomial working model and qualify coverage for the actual family-stratified sample. The frozen joint bootstrap randomizes the phase-1 census and uses binomial resampling for unflagged outcomes without a finite-population correction there. The secondary census bootstrap applies that correction under its pooled sampling approximation. Use a consistent explanation of the interval choice in the opening figure and the interval guidance.
+3. **Correct aggregate descriptions.** The core and unflagged Tier 3 fractions were 2/41 (4.88%) and 4/200 (2.00%). These sparse counts support an inconclusive comparison. Reconcile the Tier 1 subtype counts. Both raters marked all items cosmetic in 24 final Tier 1 papers and marked all items baseline-only in 23, with one paper in both groups. Requiring both raters to mark every item baseline-only and neither to mark every item cosmetic gives 19. State the counting rule if retaining the reported figure of 18. Align the limitations' corpus description with the opening scope, which includes a small number of valid items from the additional journal family.
+4. **Qualify the blinding and privacy descriptions.** Screening confirmed zero paper-level identifier leaks in the four public targets. In the private rating inputs, registry-like strings occurred in 37 dossiers and 41 packets, and none of those inputs matched its own DOI, PubMed or PubMed Central identifier. Describe bibliographic metadata masking and acknowledge registry references in the text. The public scanner samples title windows, uses a surname length threshold and dictionary exemptions, and tests selected numeric patterns and leading claim text. Describe those as coverage limits and replace the claim that it checks every fraction and interval string.
+
+## Privacy verification
+
+The published scanner reproduced its aggregate zero-hit result on the article, summary, frozen rubric and manifest. My independent check used 13,570 DOI strings, 8,171 PubMed Central identifiers, 5,886 PubMed identifiers, 1,722 normalized titles, all 9,802 distinct 40-character windows from the confirmed-paper titles, and XML-derived full-name and surname variants from all 274 audited papers. I also checked trial registration patterns and private key formats, and reviewed candidate name matches in context. The name-like matches were statistical terms or ordinary prose. I found zero paper-level identifiers in the four targets. I used local files throughout.

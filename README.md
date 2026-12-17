@@ -1,11 +1,12 @@
 # The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312213.svg)](https://doi.org/10.5281/zenodo.25312213)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 
 **Repository:** <https://github.com/rpinho/conclusion-impact-pyramid-2026>  
-**Zenodo DOI:** <https://doi.org/10.5281/zenodo.25312213>  
+**Zenodo Concept DOI (all versions):** <https://doi.org/10.5281/zenodo.25312212>  
+**Zenodo v1.0.0 DOI:** <https://doi.org/10.5281/zenodo.25312213>  
 **Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))
 
 This is unrefereed open-science work directed by me and executed with AI agents (Claude and Codex), followed by two cross-model blind AI referee audits reported verbatim in [`referee_reports/`](referee_reports/). It is not peer-reviewed. A Tier 3 rating means a verified discrepancy touches the primary evidence for a headline claim; it does not mean the claim is false or that misconduct occurred.
@@ -16,7 +17,17 @@ This is unrefereed open-science work directed by me and executed with AI agents 
 
 I classified confirmed discrepancies across two probability-sampled corpus audits and four public third-party sleuth datasets under an operational four-tier consequence rubric ([`RUBRIC.md`](RUBRIC.md)) and had an independent cross-model blind AI referee audit every cohort.
 
-## Reconciled Findings Across Six Datasets
+## v2 Update (Dec 16, 2026)
+
+Release `v2.0.0` adds two newly completed, cross-model blind-refereed studies expanding both the unfiltered medical corpus and the third-party sleuth benchmarks:
+
+- **Arm B Medical Pyramid (`arm_b_medical_pyramid/`, `N = 1,379` *BMJ*/*Lancet* OA articles, `n = 100` confirmed, dual blind raters Claude + Codex, blind-refereed by Codex):** `32.09%` any confirmed discrepancy → `16.26%` Tier 1, `13.79%` Tier 2, **`1.56%` Tier 3** (`95% CI [0.44%, 4.23%]`; `1.68%` among research articles), and **`0.47%` strict Tier 3a** (`0%` of `883` research articles; `2.37%` overall / `2.90%` research articles including 4 disputed 3a splits). Full report: [`ARM_B_CONCLUSION_IMPACT.md`](arm_b_medical_pyramid/ARM_B_CONCLUSION_IMPACT.md); referee report: [`REFEREE_ARM_B_IMPACT_CODEX.md`](arm_b_medical_pyramid/REFEREE_ARM_B_IMPACT_CODEX.md); response: [`RESPONSE_TO_REFEREE_CLAUDE.md`](arm_b_medical_pyramid/RESPONSE_TO_REFEREE_CLAUDE.md).
+- **Expanded Third-Party Audits (`expanded_thirdparty_audits/`, random `seed = 20261217`, Codex CLI, blind-refereed by Claude):**
+  - **Blacklight Science RNG (`n = 30/500`):** `22/30` (`73.3%`) clean replay (`24/30 = 80.0%` including seeded spectral cases), **`6/30` (`20.0%`, `95% CI 9.51%–37.31%`)** Tier 3.
+  - **Simmons Research/009 Psychology (`n = 30/298` flagged in `1,000`):** `30/30` (`100%`) confirmed (`0` false positives), **`6/30` (`20.0%`, `95% CI 9.51%–37.31%`)** Tier 3 → **`5.96%`** of the 1,000-paper cohort (`95% CI 2.83%–11.12%`, adjudicator range `5.96%–7.95%`).
+  - Full report: [`EXPANDED_THIRDPARTY_IMPACT.md`](expanded_thirdparty_audits/EXPANDED_THIRDPARTY_IMPACT.md); referee report: [`REFEREE_THIRDPARTY_EXPANDED_CLAUDE.md`](expanded_thirdparty_audits/REFEREE_THIRDPARTY_EXPANDED_CLAUDE.md); response: [`RESPONSE_TO_REFEREE_CODEX.md`](expanded_thirdparty_audits/RESPONSE_TO_REFEREE_CODEX.md).
+
+## Reconciled Findings Across Six Datasets (v1 Baseline)
 
 Across the three unfiltered corpus probability audits, 27% to 57% of papers trigger an automated or initial flag, 10% to 21% hold a verified discrepancy, and **0.5% to 2.5%** have a discrepancy touching primary evidence for a headline claim (Tier 3). Targeted or pre-filtered sleuth sets concentrate primary-claim hits (40% to 100% among selected cases), though their screening denominators are missing or tiny (`<0.05%` in RNG screens).
 
@@ -56,7 +67,7 @@ This synthesis builds on two released parent audits (neither private paper cohor
 - **Clinical Trials Arithmetic Audit (2024-2026 PMC OA):** [rpinho/rct-arithmetic-consistency-audit-2026](https://github.com/rpinho/rct-arithmetic-consistency-audit-2026) ([`doi:10.5281/zenodo.25244664`](https://doi.org/10.5281/zenodo.25244664))
 - ***Nature* Portfolio Source Data Census (`v2` Holdout):** [rpinho/nature-sourcedata-consistency-audit-2026](https://github.com/rpinho/nature-sourcedata-consistency-audit-2026) ([`doi:10.5281/zenodo.25309614`](https://doi.org/10.5281/zenodo.25309614))
 
-**Zero private cohort identifiers are shipped.** No DOIs, PMCIDs, PMIDs, titles, author names, workbook filenames, or internal review packet IDs from either the *Nature* Portfolio or Clinical Trials cohorts appear anywhere in this repository. External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, and `results/auditsc_rng_summary.json` refer strictly to publicly published third-party audit ledgers and named public case studies.
+**Zero private cohort identifiers are shipped.** No DOIs, PMCIDs, PMIDs, NCT IDs, titles, author names, workbook filenames, or internal review packet IDs from the *Nature* Portfolio, Clinical Trials, or Arm B *BMJ*/*Lancet* cohorts appear anywhere in this repository (verified in [`arm_b_medical_pyramid/results/privacy_scan.json`](arm_b_medical_pyramid/results/privacy_scan.json)). External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, `results/auditsc_rng_summary.json`, and `expanded_thirdparty_audits/` refer strictly to publicly published third-party audit ledgers and named public case studies.
 
 ## Repository Contents
 
@@ -67,6 +78,8 @@ This synthesis builds on two released parent audits (neither private paper cohor
 - [`reports/NUANCED_AUDIT_AUDITSC_RNG.md`](reports/NUANCED_AUDIT_AUDITSC_RNG.md): Independent verification of Audit Science page 1, Blacklight/Elton RNG cases, and Observatory screens (maps to [`results/auditsc_rng_summary.json`](results/auditsc_rng_summary.json)).
 - [`referee_reports/REFEREE_PYRAMID_CODEX.md`](referee_reports/REFEREE_PYRAMID_CODEX.md): Independent Codex blind referee report on *Nature* Portfolio, Simmons, and `@melissa`.
 - [`referee_reports/REFEREE_PYRAMID_CLAUDE.md`](referee_reports/REFEREE_PYRAMID_CLAUDE.md): Independent Claude blind referee report on Clinical Trials, Audit Science, Blacklight/Baker, and Observatory.
+- [`arm_b_medical_pyramid/`](arm_b_medical_pyramid/): **v2** Arm B *BMJ*/*Lancet* OA conclusion-impact study (`ARM_B_CONCLUSION_IMPACT.md`, frozen rubric, freeze manifest, Codex referee report, Claude response, aggregate `results/summary.json`, and `results/privacy_scan.json`).
+- [`expanded_thirdparty_audits/`](expanded_thirdparty_audits/): **v2** expanded `n = 30` random-sample audits of Blacklight Science RNG (`n = 30/500`) and Simmons Research/009 Psychology (`n = 30/298`) (`EXPANDED_THIRDPARTY_IMPACT.md`, Claude referee report, Codex response, and `results/summary.json`).
 - [`figures/fig_pyramid_6studies.png`](figures/fig_pyramid_6studies.png): Reconciled 6-dataset summary figure (`Panel A`: tier composition; `Panel B`: corpus prevalence funnel).
 - [`code/`](code/): Public aggregate reproduction scripts (`recompute_rct_tiers.py`, `build_fig6.py`) and the two-phase Horvitz-Thompson impact estimator (`compute_impact.py`).
 

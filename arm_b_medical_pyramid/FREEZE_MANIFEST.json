@@ -1,0 +1,49 @@
+{
+ "freeze_utc": "2026-12-17T02:04:18+00:00",
+ "ratings_started_before_freeze": 0,
+ "rubric_version": "conclusion_impact_rubric_v1.0",
+ "sha256": {
+  "RUBRIC_FROZEN.md": "fcb672beaf13c574e94c6392fa07758d6bbb5d3ce8600e1e41063165a69f3d70",
+  "private/RATER_BRIEF.md": "38114ad9967b8562c5cfc712ff9243366ffead70e698bf8801bf6d6acfd6724f",
+  "code/01_extract_dossiers.py": "000f0219873047217bd9349aefa424582cdbd55782744902b71564452d95dc32",
+  "private/dossiers/* (concatenated per-file digests, sorted)": "3bb1df80856a4b703f8a9e6c292509d4dea64234aa58bd530b74ae9a6efcb188",
+  "private/ratings/batches/batch_01.txt": "779d76747469f0ac866ddca09e99e57280a5636cfe8f053821165c1b0ba0d01e",
+  "private/ratings/batches/batch_02.txt": "b8f9150dfcd0207b66e3cd0c1534fae73e32f10040b5a14b2ec2ad154e26a5c4",
+  "private/ratings/batches/batch_03.txt": "7b8a7e11a93ae82c466135f9ccf0f15480c50f98a9e53148da25f76dcb4dfa80",
+  "private/ratings/batches/batch_04.txt": "5835c187708751b11434928777419ac8bdedff594c78f21653074c18a48bce32",
+  "private/ratings/batches/batch_05.txt": "8f095b3133f18d5e6afb6ba3c53f8a72ded92fd0ea4d830d8ba0d7c8e9aa1cad"
+ },
+ "n_papers": 100,
+ "bootstrap": {
+  "B": 20000,
+  "seed": 20261217
+ },
+ "blind_id_seed": 20261218,
+ "addendum_adjudication_brief": {
+  "recorded_utc": "2026-12-17T02:08:24+00:00",
+  "note": "written while raters were working and before any rating was read or any adjudication began; rubric unchanged",
+  "private/ADJUDICATOR_BRIEF.md": "560cbab2001611945e09583e89183662043e4270395b58b91bbd93fc43e5306a",
+  "rubric_sha256_recheck": "fcb672beaf13c574e94c6392fa07758d6bbb5d3ce8600e1e41063165a69f3d70"
+ },
+ "deviation_D1_dual_adjudication": {
+  "recorded_utc": "2026-12-17T02:12:47+00:00",
+  "before_any_adjudication": true,
+  "change": "Rubric specified one adjudicator. Because 18/20 disagreements have Rater B (Codex) higher than Rater A (Claude), every disagreement is adjudicated twice, blind and independently: Adjudicator C (Claude subagent) and Adjudicator D (Codex CLI), both seeing Rating X/Y in the same seeded random order. Final rule fixed now: if C and D agree on the tier, that tier is final. If they differ, final = the lower tier with uncertain_up=true, and the higher tier is carried as a sensitivity bound (S4).",
+  "adj_batches_sha256": {
+   "adj_batch_1.json": "9cdb7aa607260b427f67b5a7a23d39fce003175f7998d588f55361a8c6081c45",
+   "adj_batch_2.json": "d67a8c77910d8ccbc85180139f5009febe765febd169452abacfb01bedb2a865"
+  }
+ },
+ "erratum_D1": {
+  "recorded_utc": "2026-12-17T02:21:10+00:00",
+  "note": "D1 rationale says 18/20 disagreements had Rater B higher; the correct count is 19/20 (7 at 1-vs-2, 1 at 1-vs-3, 11 at 2-vs-3). The rule itself is unchanged."
+ },
+ "deviation_D4_post_referee_ruling": {
+  "recorded_utc": "2026-12-17T02:46:53+00:00",
+  "after_unblinding": true,
+  "change": "Rubric-application ruling on the two 3b-only Tier 3 papers flagged by the independent referee; rubric text unchanged. One paper moves from Tier 3 to Tier 1 (cosmetic under the rubric's definition); the other stays Tier 3 (3b). Pre-ruling tiers are kept and reported as sensitivity S6.",
+  "private/ratings/rulings_D4.json": "32a5971f15c12a039cdb7198c830847ef38655444793b1d009f04eaa461fca15",
+  "REFEREE_ARM_B_IMPACT_CODEX.md": "692530cb43627d04317aa90d121b7c553b04921f220b33d8633070bda85d8a6a",
+  "rubric_sha256_recheck": "fcb672beaf13c574e94c6392fa07758d6bbb5d3ce8600e1e41063165a69f3d70"
+ }
+}

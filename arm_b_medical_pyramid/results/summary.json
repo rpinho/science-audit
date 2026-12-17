@@ -1,0 +1,2072 @@
+{
+ "study_id": "arm_b_conclusion_impact_claude",
+ "parent_study": "census_v2_arm_b_claude (read-only input; no file modified)",
+ "question": "Among Arm B articles with >=1 CONFIRMED_DISCREPANCY (E2_full), how far up each paper's chain of inference does the confirmed discrepancy reach?",
+ "scope_label": "Residual v1-disjoint PMC open-access corpus, BMJ and Lancet-family journals (plus <10 JAMA-family articles; no NEJM valid bodies), 2018-2025; N_scan = 1,379 valid-body JATS XML items, of which 883 are JATS research-article",
+ "local_only": "No outreach, posting, push or upload.",
+ "rubric": {
+  "version": "conclusion_impact_rubric_v1.0",
+  "file": "RUBRIC_FROZEN.md",
+  "sha256": "fcb672beaf13c574e94c6392fa07758d6bbb5d3ce8600e1e41063165a69f3d70",
+  "frozen_utc": "2026-12-17T02:04:18+00:00",
+  "ratings_started_before_freeze": 0,
+  "tiers": [
+   "TIER_1_COSMETIC_OR_BASELINE",
+   "TIER_2_SECONDARY_RESULT_AFFECTED",
+   "TIER_3_PRIMARY_CONCLUSION_OR_DIRECTION_AFFECTED",
+   "TIER_U_UNASSESSABLE"
+  ]
+ },
+ "rated_population": {
+  "confirmed_papers": 100,
+  "by_stratum": {
+   "M_CORE": 33,
+   "M_UNFLAG": 62,
+   "M_HDR_ONLY": 5
+  },
+  "note_core_count": "33 M_CORE papers are E2-confirmed (the KPI definition). 32 of them are also E1-confirmed (a core scanner hit confirmed); the 33rd was confirmed through a header-check item. All 100 E2-confirmed papers are rated.",
+  "confirmed_items_rated": 188,
+  "of_which_order_only_reversed_bounds": 25,
+  "unresolved_items_not_rated": 50,
+  "papers_with_unresolved_items": 33,
+  "papers_with_quarantined_E3_incidental_findings_not_rated": 26
+ },
+ "raters": {
+  "rater_A": "Claude (Opus 5.5) subagents, 5 batches of 20, blind",
+  "rater_B": "Codex CLI (OpenAI, gpt-6.3-astra, high reasoning), 5 batches of 20, blind",
+  "blinding": "Dossiers keyed by random blind IDs; bibliographic metadata (journal, DOI, PMC ID, PubMed ID), Arm B stratum, scanner-check names and the other rater's output were withheld. Registry references in the article text were not masked (see blinding_check).",
+  "blinding_check": {
+   "rating_inputs_containing_own_doi_pmc_or_pubmed_id": 0,
+   "dossiers_with_registry_like_strings": 37,
+   "packets_with_registry_like_strings": 41,
+   "n_papers": 100,
+   "registry_pattern": "NCT, ISRCTN, CRD, ChiCTR, EU clinical trials register and ACTRN formats (the privacy scanner's pattern); a broader pattern adding the word PROSPERO and DRKS, UMIN and EU-register-format numbers gives 38 dossiers and 42 packets",
+   "reading": "Bibliographic metadata (journal, DOI, PMC ID, PubMed ID) was masked in the rating inputs. Registry references inside the article text (abstract and body) were not removed. The rater and adjudicator briefs required local files only, with no web access, so a registry string could not be resolved to a paper within the task; a rater model could still recognise one."
+  },
+  "adjudicator_C": "Claude (Opus 5.5) subagents",
+  "adjudicator_D": "Codex CLI",
+  "adjudication_blinding": "Ratings shown as Rating X / Rating Y in seeded random order"
+ },
+ "agreement": {
+  "n_papers": 100,
+  "raw_agreement": 0.8,
+  "agree": 80,
+  "cohen_kappa_unweighted_4cat": 0.6562,
+  "cohen_kappa_boot95": [
+   0.5342,
+   0.7765
+  ],
+  "linear_weighted_kappa_tiers_1_3": 0.707,
+  "n_papers_weighted": 100,
+  "linear_weighted_kappa_boot95": [
+   0.6008,
+   0.8067
+  ],
+  "kappa_tier3_vs_rest": 0.4505,
+  "raw_agreement_tier3_vs_rest": 0.88,
+  "kappa_bootstrap": {
+   "B": 2000,
+   "seed": 20261217,
+   "unit": "paper"
+  },
+  "crosstab_A_rows_B_cols": {
+   "1|1": 50,
+   "1|2": 7,
+   "1|3": 1,
+   "2|1": 1,
+   "2|2": 24,
+   "2|3": 11,
+   "3|3": 6
+  },
+  "marginals_A": {
+   "1": 58,
+   "2": 36,
+   "3": 6
+  },
+  "marginals_B": {
+   "2": 31,
+   "1": 51,
+   "3": 18
+  },
+  "mechanical_rule_consistency": {
+   "A": {
+    "consistent": 100,
+    "inconsistent": 0,
+    "unparseable": 0
+   },
+   "B": {
+    "consistent": 100,
+    "inconsistent": 0,
+    "unparseable": 0
+   }
+  }
+ },
+ "adjudication": {
+  "n_disagreements": 20,
+  "adjudicators_agree": 11,
+  "adjudicators_split": 9,
+  "C_sided": {
+   "B": 6,
+   "A": 14
+  },
+  "D_sided": {
+   "B": 13,
+   "A": 7
+  },
+  "final_equals_A": 15,
+  "final_equals_B": 5,
+  "transitions_AB_to_final": {
+   "1|2->2": 5,
+   "2|3->2": 11,
+   "1|3->1": 1,
+   "1|2->1": 2,
+   "2|1->2": 1
+  },
+  "C_vs_D_crosstab": {
+   "2|2": 10,
+   "2|3": 6,
+   "1|1": 1,
+   "3|2": 1,
+   "1|2": 2
+  },
+  "final_tier_counts": {
+   "2": 41,
+   "1": 54,
+   "3": 5
+  },
+  "route_counts": {
+   "adjudicators_agree": 11,
+   "raters_agree": 79,
+   "adjudicators_split_lower_taken": 9,
+   "raters_agree+ruling_D4": 1
+  },
+  "final_tier_counts_pre_ruling_D4": {
+   "2": 41,
+   "1": 53,
+   "3": 6
+  },
+  "ruling_D4": {
+   "moved": 1,
+   "upheld": 1
+  },
+  "split_high_has_3a": 4
+ },
+ "final_tier_counts_among_100_confirmed": {
+  "tier_2": 41,
+  "tier_1": 54,
+  "tier_3": 5
+ },
+ "final_tier_by_stratum_counts": {
+  "tier_1|M_CORE": 20,
+  "tier_1|M_HDR_ONLY": 2,
+  "tier_1|M_UNFLAG": 32,
+  "tier_2|M_CORE": 11,
+  "tier_2|M_HDR_ONLY": 3,
+  "tier_2|M_UNFLAG": 27,
+  "tier_3|M_CORE": 2,
+  "tier_3|M_UNFLAG": 3
+ },
+ "final_tier_by_route_counts": {
+  "adjudicators_agree|tier_1": 1,
+  "adjudicators_agree|tier_2": 10,
+  "adjudicators_split_lower_taken|tier_1": 2,
+  "adjudicators_split_lower_taken|tier_2": 7,
+  "raters_agree|tier_1": 50,
+  "raters_agree|tier_2": 24,
+  "raters_agree|tier_3": 5,
+  "raters_agree+ruling_D4|tier_1": 1
+ },
+ "tier3_basis": {
+  "3b_only": 4,
+  "3a+3b": 1
+ },
+ "tier3_basis_pre_ruling_D4": {
+  "3b_only": 5,
+  "3a+3b": 1
+ },
+ "final_tier_counts_pre_ruling_D4": {
+  "tier_2": 41,
+  "tier_1": 53,
+  "tier_3": 6
+ },
+ "tier3_strict_3a_note": "Strict final classifications: one 3a paper (a non-research item) and zero 3a papers among research articles. Four of the seven Tier 2/3 adjudicator splits, all research articles, had a higher-tier rating that included 3a (sensitivity S2b).",
+ "reader_facing_tier_labels": {
+  "tier_3": "primary or headline result affected",
+  "tier_2": "secondary result affected",
+  "tier_1": "cosmetic or baseline only",
+  "tier_U": "unassessable"
+ },
+ "tier3_core_vs_unflagged": {
+  "final": {
+   "core_flagged": "2/41",
+   "core_pct": 4.88,
+   "core_cp95": [
+    0.006,
+    0.1653
+   ],
+   "unflagged_sample": "3/200",
+   "unflagged_pct": 1.5,
+   "unflagged_cp95": [
+    0.0031,
+    0.0432
+   ],
+   "fisher_exact_two_sided_p": 0.202
+  },
+  "pre_ruling_D4": {
+   "core_flagged": "2/41",
+   "core_pct": 4.88,
+   "core_cp95": [
+    0.006,
+    0.1653
+   ],
+   "unflagged_sample": "4/200",
+   "unflagged_pct": 2.0,
+   "unflagged_cp95": [
+    0.0055,
+    0.0504
+   ],
+   "fisher_exact_two_sided_p": 0.271
+  },
+  "reading": "Sparse counts; the comparison is inconclusive (it neither shows nor rules out a difference)."
+ },
+ "tier1_subtypes": {
+  "final_tier_1_papers": 54,
+  "of_which_moved_by_ruling_D4": 1,
+  "both_raters_all_items_cosmetic": 24,
+  "both_raters_all_items_baseline_only": 23,
+  "in_both_groups": 1,
+  "both_all_baseline_and_neither_rater_all_cosmetic": 19,
+  "both_all_baseline_and_no_item_cosmetic_by_either_rater": 18,
+  "rules": "Counts use the two raters' item flags on the 53 papers that were Tier 1 before ruling D4. The paper moved to Tier 1 by D4 is cosmetic by that ruling (both raters had flagged it non-cosmetic) and is counted separately. The pre-referee report's figure of 18 used the last rule (no item marked cosmetic by either rater)."
+ },
+ "scope_counts": {
+  "valid_body_items_by_family": {
+   "BMJ": 961,
+   "Lancet": 411,
+   "JAMA": 7
+  },
+  "research_articles_by_family": {
+   "BMJ": 670,
+   "Lancet": 206,
+   "JAMA": 7
+  }
+ },
+ "uncertain_up_counts": {
+  "tier_2": 8,
+  "tier_1": 12
+ },
+ "population_estimates": {
+  "all": {
+   "N": 1379,
+   "strata_N": {
+    "M_CORE": 41,
+    "M_HDR_ONLY": 33,
+    "M_UNFLAG": 1305
+   },
+   "tiers": {
+    "tier_1": {
+     "n_hat": 230.8,
+     "N": 1379,
+     "point": 0.167368,
+     "point_pct": 16.737,
+     "ht_se": 0.022685,
+     "wilson_95ci_frozen_convention": [
+      0.148595,
+      0.187989
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.148165,
+      0.188288
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.120537,
+      0.217237
+     ],
+     "bootstrap_mean": 0.167431,
+     "census_bootstrap_95ci_secondary": [
+      0.123718,
+      0.215382
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 20,
+       "n_audited": 41,
+       "clopper_pearson_95ci": [
+        0.3288,
+        0.6487
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 2,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0074,
+        0.2023
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 32,
+       "n_audited": 200,
+       "clopper_pearson_95ci": [
+        0.1121,
+        0.2183
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.122026,
+      0.222538
+     ]
+    },
+    "tier_2": {
+     "n_hat": 190.175,
+     "N": 1379,
+     "point": 0.137908,
+     "point_pct": 13.791,
+     "ht_se": 0.021104,
+     "wilson_95ci_frozen_convention": [
+      0.120713,
+      0.157115
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.120013,
+      0.157107
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.094866,
+      0.184844
+     ],
+     "bootstrap_mean": 0.13789,
+     "census_bootstrap_95ci_secondary": [
+      0.098623,
+      0.181558
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 11,
+       "n_audited": 41,
+       "clopper_pearson_95ci": [
+        0.1422,
+        0.4294
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 3,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0192,
+        0.2433
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 27,
+       "n_audited": 200,
+       "clopper_pearson_95ci": [
+        0.0909,
+        0.1903
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.096162,
+      0.190249
+     ]
+    },
+    "tier_3": {
+     "n_hat": 21.575,
+     "N": 1379,
+     "point": 0.015645,
+     "point_pct": 1.565,
+     "ht_se": 0.007505,
+     "wilson_95ci_frozen_convention": [
+      0.010313,
+      0.023669
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.010024,
+      0.024055
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.00145,
+      0.033999
+     ],
+     "bootstrap_mean": 0.015672,
+     "census_bootstrap_95ci_secondary": [
+      0.002551,
+      0.033105
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 2,
+       "n_audited": 41,
+       "clopper_pearson_95ci": [
+        0.006,
+        0.1653
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 0,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0,
+        0.1058
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 3,
+       "n_audited": 200,
+       "clopper_pearson_95ci": [
+        0.0031,
+        0.0432
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.004388,
+      0.04234
+     ]
+    },
+    "tier_U": {
+     "n_hat": 0.0,
+     "N": 1379,
+     "point": 0.0,
+     "point_pct": 0.0,
+     "ht_se": 0.0,
+     "wilson_95ci_frozen_convention": [
+      0.0,
+      0.002778
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.0,
+      0.002671
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.0,
+      0.0
+     ],
+     "bootstrap_mean": 0.0,
+     "census_bootstrap_95ci_secondary": [
+      0.0,
+      0.0
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 0,
+       "n_audited": 41,
+       "clopper_pearson_95ci": [
+        0.0,
+        0.086
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 0,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0,
+        0.1058
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 0,
+       "n_audited": 200,
+       "clopper_pearson_95ci": [
+        0.0,
+        0.0183
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.0,
+      0.017295
+     ]
+    },
+    "any_confirmed": {
+     "n_hat": 442.55,
+     "N": 1379,
+     "point": 0.320921,
+     "point_pct": 32.092,
+     "ht_se": 0.028648,
+     "wilson_95ci_frozen_convention": [
+      0.296809,
+      0.346028
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.296642,
+      0.346617
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.26124,
+      0.381922
+     ],
+     "bootstrap_mean": 0.321113,
+     "census_bootstrap_95ci_secondary": [
+      0.264176,
+      0.377665
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 33,
+       "n_audited": 41,
+       "clopper_pearson_95ci": [
+        0.6513,
+        0.9118
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 5,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0511,
+        0.319
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 62,
+       "n_audited": 200,
+       "clopper_pearson_95ci": [
+        0.2467,
+        0.3791
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.260978,
+      0.386291
+     ]
+    },
+    "tier_2_or_3": {
+     "n_hat": 211.75,
+     "N": 1379,
+     "point": 0.153553,
+     "point_pct": 15.355,
+     "ht_se": 0.022057,
+     "wilson_95ci_frozen_convention": [
+      0.13549,
+      0.173542
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.135088,
+      0.173869
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.108524,
+      0.20272
+     ],
+     "bootstrap_mean": 0.153538,
+     "census_bootstrap_95ci_secondary": [
+      0.114269,
+      0.197203
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 13,
+       "n_audited": 41,
+       "clopper_pearson_95ci": [
+        0.1808,
+        0.4809
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 3,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0192,
+        0.2433
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 30,
+       "n_audited": 200,
+       "clopper_pearson_95ci": [
+        0.1035,
+        0.2072
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.109595,
+      0.207645
+     ]
+    }
+   },
+   "conditional_share_among_confirmed_HT_weighted": {
+    "tier_1": {
+     "share_of_confirmed": 0.5215,
+     "census_bootstrap_95ci": [
+      0.4161,
+      0.6237
+     ]
+    },
+    "tier_2": {
+     "share_of_confirmed": 0.4297,
+     "census_bootstrap_95ci": [
+      0.3262,
+      0.5348
+     ]
+    },
+    "tier_3": {
+     "share_of_confirmed": 0.0488,
+     "census_bootstrap_95ci": [
+      0.0082,
+      0.0991
+     ]
+    },
+    "tier_U": {
+     "share_of_confirmed": 0.0,
+     "census_bootstrap_95ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "sensitivity": {
+    "S1_uncertain_up_promoted": {
+     "tier_3": {
+      "n_hat": 68.25,
+      "point_pct": 4.949,
+      "joint_two_phase_bootstrap_95ci": [
+       0.022582,
+       0.079809
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.023303,
+       0.075682
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 3,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 10,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.025109,
+       0.087372
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 262.425,
+      "point_pct": 19.03,
+      "joint_two_phase_bootstrap_95ci": [
+       0.139985,
+       0.24248
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.146651,
+       0.238316
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 18,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 3,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 37,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.141781,
+       0.247898
+      ]
+     }
+    },
+    "S2_tier3_strict_3a_only": {
+     "tier_3_with_3a": {
+      "n_hat": 6.525,
+      "point_pct": 0.473,
+      "joint_two_phase_bootstrap_95ci": [
+       0.0,
+       0.014315
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.000367,
+       0.013462
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 0,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 1,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.00012,
+       0.026064
+      ]
+     }
+    },
+    "S3_tierU_to_tier1": {
+     "tier_3": {
+      "n_hat": 21.575,
+      "point_pct": 1.565,
+      "joint_two_phase_bootstrap_95ci": [
+       0.00145,
+       0.033999
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.002551,
+       0.033105
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 3,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.004388,
+       0.04234
+      ]
+     },
+     "tier_1": {
+      "n_hat": 230.8,
+      "point_pct": 16.737,
+      "joint_two_phase_bootstrap_95ci": [
+       0.120537,
+       0.217237
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.123718,
+       0.215382
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 20,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 2,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 32,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.122026,
+       0.222538
+      ]
+     }
+    },
+    "S3_tierU_to_tier3": {
+     "tier_3": {
+      "n_hat": 21.575,
+      "point_pct": 1.565,
+      "joint_two_phase_bootstrap_95ci": [
+       0.00145,
+       0.033999
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.002551,
+       0.033105
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 3,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.004388,
+       0.04234
+      ]
+     }
+    },
+    "S4_adjudicator_split_to_higher": {
+     "tier_3": {
+      "n_hat": 67.25,
+      "point_pct": 4.877,
+      "joint_two_phase_bootstrap_95ci": [
+       0.021624,
+       0.078811
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.022577,
+       0.074957
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 10,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.024384,
+       0.086647
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 224.8,
+      "point_pct": 16.302,
+      "joint_two_phase_bootstrap_95ci": [
+       0.116176,
+       0.212321
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.119367,
+       0.206666
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 13,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 3,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 32,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.117675,
+       0.218187
+      ]
+     }
+    },
+    "S5_raterA_only": {
+     "tier_3": {
+      "n_hat": 28.1,
+      "point_pct": 2.038,
+      "joint_two_phase_bootstrap_95ci": [
+       0.004757,
+       0.040291
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.007282,
+       0.037837
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 4,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.006632,
+       0.049159
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 196.7,
+      "point_pct": 14.264,
+      "joint_two_phase_bootstrap_95ci": [
+       0.098915,
+       0.190095
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.103355,
+       0.186289
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 12,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 2,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 28,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.100137,
+       0.195583
+      ]
+     }
+    },
+    "S5_raterB_only": {
+     "tier_3": {
+      "n_hat": 95.35,
+      "point_pct": 6.914,
+      "joint_two_phase_bootstrap_95ci": [
+       0.037179,
+       0.104366
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.03859,
+       0.104064
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 4,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 14,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.039614,
+       0.111408
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 225.8,
+      "point_pct": 16.374,
+      "joint_two_phase_bootstrap_95ci": [
+       0.116902,
+       0.213082
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.120092,
+       0.207391
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 14,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 3,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 32,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.1184,
+       0.218912
+      ]
+     }
+    },
+    "touches_primary_or_headline_any_tier": {
+     "touches": {
+      "n_hat": 190.7,
+      "point_pct": 13.829,
+      "joint_two_phase_bootstrap_95ci": [
+       0.094115,
+       0.185197
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.099004,
+       0.181938
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 8,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 28,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.095786,
+       0.191232
+      ]
+     }
+    },
+    "S2b_3a_strict_plus_disputed_split_3a": {
+     "tier_3_3a_or_disputed_3a": {
+      "n_hat": 32.625,
+      "point_pct": 2.366,
+      "joint_two_phase_bootstrap_95ci": [
+       0.004739,
+       0.047208
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.006199,
+       0.045483
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 0,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 5,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.007728,
+       0.054296
+      ]
+     }
+    },
+    "S6_pre_ruling_D4_rater_consensus": {
+     "tier_3": {
+      "n_hat": 28.1,
+      "point_pct": 2.038,
+      "joint_two_phase_bootstrap_95ci": [
+       0.004757,
+       0.040291
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.007282,
+       0.037837
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 4,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.006632,
+       0.049159
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 218.275,
+      "point_pct": 15.828,
+      "joint_two_phase_bootstrap_95ci": [
+       0.112037,
+       0.207202
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.114635,
+       0.201935
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 13,
+        "n_audited": 41
+       },
+       "M_HDR_ONLY": {
+        "k": 3,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 31,
+        "n_audited": 200
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.113627,
+       0.212924
+      ]
+     }
+    }
+   },
+   "family_stratified_weights_sensitivity": {
+    "weights_unflagged": {
+     "BMJ": "915/140",
+     "JAMA": "6/1",
+     "Lancet": "384/59"
+    },
+    "point_pct": {
+     "tier_1": 16.746,
+     "tier_2": 13.755,
+     "tier_3": 1.565,
+     "tier_U": 0.0,
+     "any_confirmed": 32.066,
+     "tier_2_or_3": 15.32,
+     "tier_3_pre_ruling_D4": 2.039
+    }
+   }
+  },
+  "research_article": {
+   "N": 883,
+   "strata_N": {
+    "M_CORE": 38,
+    "M_HDR_ONLY": 33,
+    "M_UNFLAG": 812
+   },
+   "tiers": {
+    "tier_1": {
+     "n_hat": 211.811,
+     "N": 883,
+     "point": 0.239877,
+     "point_pct": 23.988,
+     "ht_se": 0.032024,
+     "wilson_95ci_frozen_convention": [
+      0.212877,
+      0.269129
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.212257,
+      0.26967
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.174063,
+      0.309923
+     ],
+     "bootstrap_mean": 0.239744,
+     "census_bootstrap_95ci_secondary": [
+      0.179784,
+      0.306646
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 18,
+       "n_audited": 38,
+       "clopper_pearson_95ci": [
+        0.3098,
+        0.6418
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 2,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0074,
+        0.2023
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 30,
+       "n_audited": 127,
+       "clopper_pearson_95ci": [
+        0.1654,
+        0.3197
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.174754,
+      0.316675
+     ]
+    },
+    "tier_2": {
+     "n_hat": 180.236,
+     "N": 883,
+     "point": 0.204118,
+     "point_pct": 20.412,
+     "ht_se": 0.030376,
+     "wilson_95ci_frozen_convention": [
+      0.178842,
+      0.231958
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.177736,
+      0.231957
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.141973,
+      0.271784
+     ],
+     "bootstrap_mean": 0.203983,
+     "census_bootstrap_95ci_secondary": [
+      0.144026,
+      0.26421
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 11,
+       "n_audited": 38,
+       "clopper_pearson_95ci": [
+        0.1542,
+        0.459
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 3,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0192,
+        0.2433
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 26,
+       "n_audited": 127,
+       "clopper_pearson_95ci": [
+        0.1383,
+        0.2854
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.14304,
+      0.278308
+     ]
+    },
+    "tier_3": {
+     "n_hat": 14.787,
+     "N": 883,
+     "point": 0.016747,
+     "point_pct": 1.675,
+     "ht_se": 0.009372,
+     "wilson_95ci_frozen_convention": [
+      0.010139,
+      0.027541
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.009538,
+      0.027864
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.001133,
+      0.039468
+     ],
+     "bootstrap_mean": 0.016821,
+     "census_bootstrap_95ci_secondary": [
+      0.003393,
+      0.036778
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 2,
+       "n_audited": 38,
+       "clopper_pearson_95ci": [
+        0.0064,
+        0.1775
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 0,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0,
+        0.1058
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 2,
+       "n_audited": 127,
+       "clopper_pearson_95ci": [
+        0.0019,
+        0.0557
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.004024,
+      0.053513
+     ]
+    },
+    "tier_U": {
+     "n_hat": 0.0,
+     "N": 883,
+     "point": 0.0,
+     "point_pct": 0.0,
+     "ht_se": 0.0,
+     "wilson_95ci_frozen_convention": [
+      0.0,
+      0.004332
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.0,
+      0.004169
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.0,
+      0.0
+     ],
+     "bootstrap_mean": 0.0,
+     "census_bootstrap_95ci_secondary": [
+      0.0,
+      0.0
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 0,
+       "n_audited": 38,
+       "clopper_pearson_95ci": [
+        0.0,
+        0.0925
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 0,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0,
+        0.1058
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 0,
+       "n_audited": 127,
+       "clopper_pearson_95ci": [
+        0.0,
+        0.0286
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.0,
+      0.026327
+     ]
+    },
+    "any_confirmed": {
+     "n_hat": 406.835,
+     "N": 883,
+     "point": 0.460741,
+     "point_pct": 46.074,
+     "ht_se": 0.037617,
+     "wilson_95ci_frozen_convention": [
+      0.428105,
+      0.493718
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.427662,
+      0.494457
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.380004,
+      0.539486
+     ],
+     "bootstrap_mean": 0.460622,
+     "census_bootstrap_95ci_secondary": [
+      0.387295,
+      0.534187
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 31,
+       "n_audited": 38,
+       "clopper_pearson_95ci": [
+        0.6567,
+        0.9226
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 5,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0511,
+        0.319
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 58,
+       "n_audited": 127,
+       "clopper_pearson_95ci": [
+        0.3681,
+        0.5474
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.379237,
+      0.544145
+     ]
+    },
+    "tier_2_or_3": {
+     "n_hat": 195.024,
+     "N": 883,
+     "point": 0.220865,
+     "point_pct": 22.086,
+     "ht_se": 0.031217,
+     "wilson_95ci_frozen_convention": [
+      0.194745,
+      0.249403
+     ],
+     "clopper_pearson_95ci_frozen_convention": [
+      0.19388,
+      0.249673
+     ],
+     "joint_two_phase_bootstrap_95ci": [
+      0.15698,
+      0.290002
+     ],
+     "bootstrap_mean": 0.220748,
+     "census_bootstrap_95ci_secondary": [
+      0.160773,
+      0.280957
+     ],
+     "stratum_counts_exact": {
+      "M_CORE": {
+       "k": 13,
+       "n_audited": 38,
+       "clopper_pearson_95ci": [
+        0.1963,
+        0.5135
+       ]
+      },
+      "M_HDR_ONLY": {
+       "k": 3,
+       "n_audited": 33,
+       "clopper_pearson_95ci": [
+        0.0192,
+        0.2433
+       ]
+      },
+      "M_UNFLAG": {
+       "k": 28,
+       "n_audited": 127,
+       "clopper_pearson_95ci": [
+        0.1518,
+        0.3026
+       ]
+      }
+     },
+     "pooled_clopper_pearson_95ci_binomial_working_model": [
+      0.157695,
+      0.296426
+     ]
+    }
+   },
+   "conditional_share_among_confirmed_HT_weighted": {
+    "tier_1": {
+     "share_of_confirmed": 0.5206,
+     "census_bootstrap_95ci": [
+      0.4115,
+      0.6278
+     ]
+    },
+    "tier_2": {
+     "share_of_confirmed": 0.443,
+     "census_bootstrap_95ci": [
+      0.3367,
+      0.551
+     ]
+    },
+    "tier_3": {
+     "share_of_confirmed": 0.0363,
+     "census_bootstrap_95ci": [
+      0.007,
+      0.0822
+     ]
+    },
+    "tier_U": {
+     "share_of_confirmed": 0.0,
+     "census_bootstrap_95ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "sensitivity": {
+    "S1_uncertain_up_promoted": {
+     "tier_3": {
+      "n_hat": 60.543,
+      "point_pct": 6.857,
+      "joint_two_phase_bootstrap_95ci": [
+       0.030943,
+       0.112278
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.035181,
+       0.108627
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 3,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 9,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.033666,
+       0.123187
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 236.386,
+      "point_pct": 26.771,
+      "joint_two_phase_bootstrap_95ci": [
+       0.197563,
+       0.340787
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.200939,
+       0.334477
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 16,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 3,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 34,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.199056,
+       0.346615
+      ]
+     }
+    },
+    "S2_tier3_strict_3a_only": {
+     "tier_3_with_3a": {
+      "n_hat": 0.0,
+      "point_pct": 0.0,
+      "joint_two_phase_bootstrap_95ci": [
+       0.0,
+       0.0
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.0,
+       0.0
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 0,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 0,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.0,
+       0.026327
+      ]
+     }
+    },
+    "S3_tierU_to_tier1": {
+     "tier_3": {
+      "n_hat": 14.787,
+      "point_pct": 1.675,
+      "joint_two_phase_bootstrap_95ci": [
+       0.001133,
+       0.039468
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.003393,
+       0.036778
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 2,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.004024,
+       0.053513
+      ]
+     },
+     "tier_1": {
+      "n_hat": 211.811,
+      "point_pct": 23.988,
+      "joint_two_phase_bootstrap_95ci": [
+       0.174063,
+       0.309923
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.179784,
+       0.306646
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 18,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 2,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 30,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.174754,
+       0.316675
+      ]
+     }
+    },
+    "S3_tierU_to_tier3": {
+     "tier_3": {
+      "n_hat": 14.787,
+      "point_pct": 1.675,
+      "joint_two_phase_bootstrap_95ci": [
+       0.001133,
+       0.039468
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.003393,
+       0.036778
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 2,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.004024,
+       0.053513
+      ]
+     }
+    },
+    "S4_adjudicator_split_to_higher": {
+     "tier_3": {
+      "n_hat": 59.543,
+      "point_pct": 6.743,
+      "joint_two_phase_bootstrap_95ci": [
+       0.029989,
+       0.111146
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.034048,
+       0.107494
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 9,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.032533,
+       0.122055
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 201.417,
+      "point_pct": 22.811,
+      "joint_two_phase_bootstrap_95ci": [
+       0.163196,
+       0.297795
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.168014,
+       0.288198
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 13,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 3,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 29,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.163943,
+       0.304301
+      ]
+     }
+    },
+    "S5_raterA_only": {
+     "tier_3": {
+      "n_hat": 21.181,
+      "point_pct": 2.399,
+      "joint_two_phase_bootstrap_95ci": [
+       0.002265,
+       0.052006
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.003957,
+       0.050695
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 3,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.006769,
+       0.064321
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 180.236,
+      "point_pct": 20.412,
+      "joint_two_phase_bootstrap_95ci": [
+       0.141982,
+       0.271748
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.144026,
+       0.26421
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 12,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 2,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 26,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.14304,
+       0.278308
+      ]
+     }
+    },
+    "S5_raterB_only": {
+     "tier_3": {
+      "n_hat": 86.118,
+      "point_pct": 9.753,
+      "joint_two_phase_bootstrap_95ci": [
+       0.052067,
+       0.148395
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.057468,
+       0.144267
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 3,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 13,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.054563,
+       0.158515
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 201.417,
+      "point_pct": 22.811,
+      "joint_two_phase_bootstrap_95ci": [
+       0.163196,
+       0.297795
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.168014,
+       0.288198
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 13,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 3,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 29,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.163943,
+       0.304301
+      ]
+     }
+    },
+    "touches_primary_or_headline_any_tier": {
+     "touches": {
+      "n_hat": 173.236,
+      "point_pct": 19.619,
+      "joint_two_phase_bootstrap_95ci": [
+       0.133109,
+       0.262529
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.142608,
+       0.256283
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 7,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 26,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.135112,
+       0.27038
+      ]
+     }
+    },
+    "S2b_3a_strict_plus_disputed_split_3a": {
+     "tier_3_3a_or_disputed_3a": {
+      "n_hat": 25.575,
+      "point_pct": 2.896,
+      "joint_two_phase_bootstrap_95ci": [
+       0.007161,
+       0.058569
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.008933,
+       0.055671
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 0,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 4,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.007952,
+       0.072353
+      ]
+     }
+    },
+    "S6_pre_ruling_D4_rater_consensus": {
+     "tier_3": {
+      "n_hat": 21.181,
+      "point_pct": 2.399,
+      "joint_two_phase_bootstrap_95ci": [
+       0.002265,
+       0.052006
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.003957,
+       0.050695
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 2,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 0,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 3,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.006769,
+       0.064321
+      ]
+     },
+     "tier_2_or_3": {
+      "n_hat": 201.417,
+      "point_pct": 22.811,
+      "joint_two_phase_bootstrap_95ci": [
+       0.163196,
+       0.297795
+      ],
+      "census_bootstrap_95ci_secondary": [
+       0.168014,
+       0.288198
+      ],
+      "stratum_counts_exact": {
+       "M_CORE": {
+        "k": 13,
+        "n_audited": 38
+       },
+       "M_HDR_ONLY": {
+        "k": 3,
+        "n_audited": 33
+       },
+       "M_UNFLAG": {
+        "k": 29,
+        "n_audited": 127
+       }
+      },
+      "pooled_clopper_pearson_95ci_binomial_working_model": [
+       0.163943,
+       0.304301
+      ]
+     }
+    }
+   },
+   "family_stratified_weights_sensitivity": {
+    "weights_unflagged": {
+     "BMJ": "915/140",
+     "JAMA": "6/1",
+     "Lancet": "384/59"
+    },
+    "point_pct": {
+     "tier_1": 24.445,
+     "tier_2": 20.745,
+     "tier_3": 1.707,
+     "tier_U": 0.0,
+     "any_confirmed": 46.897,
+     "tier_2_or_3": 22.451,
+     "tier_3_pre_ruling_D4": 2.447
+    }
+   }
+  }
+ },
+ "interval_notes": {
+  "joint_two_phase_bootstrap_95ci": "Frozen compute_single_kpi_v2.joint_two_phase_bootstrap, B = 20,000, seed 20261217, run separately per tier. It randomizes the phase-1 census (a multinomial term a census does not strictly need) and resamples unflagged outcomes binomially without a finite-population correction. Quoted for Tier 1, Tier 2, Tier 2+3 and any-confirmed (same convention as the Arm B headline).",
+  "census_bootstrap_95ci_secondary": "Finite-population census bootstrap: census strata fixed; unflagged stratum treated as one pooled SRSWOR n=200 of 1,305 with a Rao-Wu rescaling that applies the finite-population correction; joint across tiers, B = 20,000, seed 20261217. Secondary check.",
+  "which_interval_where": "Opening figure and section 2.3 use the same rule: joint bootstrap for Tier 1, Tier 2, Tier 2+3 and any-confirmed; pooled Clopper-Pearson (binomial working model) for Tier 3, Tier U and strict 3a.",
+  "pooled_clopper_pearson_95ci_binomial_working_model": "Census strata fixed; Clopper-Pearson on the pooled unflagged sample (k of n) scaled to its N_h. Exact under a binomial working model for that pooled sample; the actual design is family-stratified SRSWOR (915/140, 384/59, 6/1), so coverage for the real design is approximate. No FPC. Quoted for Tier 3, Tier U and the strict 3a count, where percentile bootstraps are unstable or collapse at zero.",
+  "wilson_and_clopper_pearson_frozen_convention": "Frozen compute_single_kpi_v2 convention: N_hat treated as an observed count over N; ignores phase-2 sampling variance and is too narrow. Reported for continuity only.",
+  "research_article_domain": "Same two-phase HT with domain stratum sizes known exactly from the phase-1 census (M_CORE 38, M_HDR_ONLY 33, M_UNFLAG 812) and the in-domain audited units (unflagged: 127 of 200).",
+  "unflagged_inclusion_probability": "The unflagged sample was allocated by journal family (frame/audit 915/140, 384/59, 6/1). The reported rates use the pooled expansion 200/1,305 (all items) and, for research articles, calibrate to the known unflagged domain size with its realized sample count (812/127). Applying the design's family-specific inverse inclusion probabilities instead is reported in population_estimates.<domain>.family_stratified_weights_sensitivity."
+ },
+ "deviations": [
+  {
+   "id": "D1",
+   "what": "Dual blind adjudication (Claude + Codex) of every rater disagreement instead of the single adjudicator in the rubric; adjudicator split -> lower tier with uncertain_up, higher tier carried as sensitivity S4.",
+   "when": "2026-12-17T02:12:47+00:00",
+   "before_any_adjudication": true,
+   "why": "19 of the 20 disagreements had Codex higher than Claude (the D1 manifest entry says 18; a miscount at logging time, see FREEZE_MANIFEST erratum); a single same-family adjudicator could not separate evidence from model-family preference."
+  },
+  {
+   "id": "D2",
+   "what": "Pooled Clopper-Pearson interval (census strata fixed; exact under a binomial working model for the pooled unflagged sample) added alongside (not replacing) the pre-specified intervals. Earlier drafts called it 'exact stratified'; renamed after the referee report.",
+   "why": "Tier 3 rests on 5 papers (6 before D4) and Tier U on 0; percentile bootstraps degenerate at zero."
+  },
+  {
+   "id": "D4",
+   "what": "Post-referee rubric-application ruling on the two 3b-only Tier 3 papers the referee flagged, made by the lead analyst after unblinding; rubric text unchanged. The arithmetic case (a printed component of a headline ratio contradicted by the stated ratio, the table totals and the prose aggregates, which all agree) is cosmetic under the rubric's definition and moves to Tier 1. The point-outside-interval case stays Tier 3 (3b): under the rubric's definition of a plausible resolution (one printed value is right), either repair moves a headline value by >= 2.5 pp.",
+   "when": "2026-12-17T02:46:53+00:00",
+   "after_unblinding": true,
+   "effect": "Tier 3 count 6 -> 5; the pre-ruling result is carried as sensitivity S6.",
+   "private_record": "private/ratings/rulings_D4.json"
+  },
+  {
+   "id": "D5",
+   "what": "Referee-requested sensitivities added after unblinding: S2b (strict 3a plus the four disputed split 3a ratings), S6 (pre-ruling), family-stratified inverse-inclusion weights, pooled binomial CP intervals on sensitivity rows.",
+   "why": "Independent referee report (ACCEPT_WITH_EDITS). These are classification- or design-sensitivity points, not pre-specified analyses."
+  },
+  {
+   "id": "D3",
+   "what": "Privacy scan treats surnames that are statistical eponyms or ordinary English words (/usr/share/dict/words) as reported non-leaks.",
+   "why": "e.g. 'Sample', 'Wilson' collide with author surnames."
+  }
+ ],
+ "sha256_inputs": {
+  "census_v2_arm_b_claude/results/summary.json": "d5590a41a427d49ba18514c5a8ee87f3fab91020818fe98ea186985a7086b98a",
+  "census_v2_arm_b_claude/private/adjudications_final.json": "7b5e971718a18fcc86f1d0295dcfe386205114b1ff1aa4de1029e7d1fa36425f",
+  "census_v2_single_kpi_2026/code/compute_single_kpi_v2.py": "428ed34e832a746341d3e657a8ae80e6037cd324f95d94c31e821211c5d8ca35"
+ },
+ "primary_row_note": "The primary row uses the frozen rubric plus logged deviation D1 (dual adjudication, adopted after the initial ratings and before any adjudication) and ruling D4.",
+ "privacy": "See results/privacy_scan.json (automated scan of this file, ARM_B_CONCLUSION_IMPACT.md, RUBRIC_FROZEN.md, FREEZE_MANIFEST.json and RESPONSE_TO_REFEREE_CLAUDE.md). Coverage limits are listed in the report, section 7."
+}

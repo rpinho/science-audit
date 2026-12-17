@@ -1,0 +1,67 @@
+{
+ "targets": {
+  "ARM_B_CONCLUSION_IMPACT.md": {
+   "leaks": 0,
+   "hits": {},
+   "eponym_surname_overlap_not_counted": [
+    "Fisher",
+    "Pearson",
+    "Thompson",
+    "Wilson"
+   ],
+   "english_word_surname_overlap_not_counted": [
+    "English",
+    "Reading"
+   ]
+  },
+  "summary.json": {
+   "leaks": 0,
+   "hits": {},
+   "eponym_surname_overlap_not_counted": [
+    "Pearson",
+    "Wilson"
+   ],
+   "english_word_surname_overlap_not_counted": [
+    "English",
+    "Sample"
+   ]
+  },
+  "RUBRIC_FROZEN.md": {
+   "leaks": 0,
+   "hits": {},
+   "eponym_surname_overlap_not_counted": [
+    "Pearson",
+    "Thompson",
+    "Wilson"
+   ],
+   "english_word_surname_overlap_not_counted": [
+    "Sample"
+   ]
+  },
+  "FREEZE_MANIFEST.json": {
+   "leaks": 0,
+   "hits": {},
+   "eponym_surname_overlap_not_counted": [],
+   "english_word_surname_overlap_not_counted": []
+  },
+  "RESPONSE_TO_REFEREE_CLAUDE.md": {
+   "leaks": 0,
+   "hits": {},
+   "eponym_surname_overlap_not_counted": [
+    "Fisher"
+   ],
+   "english_word_surname_overlap_not_counted": []
+  }
+ },
+ "identifier_sources": {
+  "dois": 13570,
+  "pmcids": 8171,
+  "pmids": 5886,
+  "titles": 1697,
+  "surnames_ge6": 15057,
+  "numeric_fragments": 283,
+  "claim_snippets": 183
+ },
+ "total_leaks": 0,
+ "pass": true
+}
