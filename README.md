@@ -19,6 +19,10 @@ This is unrefereed open-science work directed by me and executed with AI agents 
 
 I classified confirmed discrepancies across two probability-sampled corpus audits and four public third-party sleuth datasets under an operational four-tier consequence rubric ([`RUBRIC.md`](RUBRIC.md)) and had an independent cross-model blind AI referee audit every cohort.
 
+## v6.0.0 Update
+
+Release `v6.0.0` adds [Ghost trials and moved goalposts](ghost_trials_and_goalposts/). In a census of 27,961 completed Phase 2–3 trials, the publication check estimated that 5,373 trials representing 845,311 registered enrollments lacked public results in the sources searched. In the separate archive audit, an estimated 18.6% of prospectively registered trials with complete histories had a substantive primary-outcome change after the trial began. The release includes the frozen protocol, aggregate results, figure and two rounds of AI referee review.
+
 ## v5.0.0 Update
 
 Release `v5.0.0` adds a [spreadsheet source-data audit of eLife, PLOS, Science, PNAS, and Cell Press](science_pnas_cell_elife_plos_pyramid/). Among the assembled scannable papers, the estimated share with a confirmed discrepancy was **54.0%** for eLife + PLOS (N = 1,000) and **39.1%** for Science + PNAS + Cell Press (N = 400). The trigger-qualified estimates were **40.7%** and **33.3%**. A recheck of the ten nominated papers demonstrated a change in a primary comparison for 5 of 9 eLife/PLOS nominees and 0 of 1 Science/PNAS/Cell Press nominees. The [release README](science_pnas_cell_elife_plos_pyramid/README.md) details Amendment 01, reviewer agreement, the aggregate results, and the independent Codex referee's Round 2 **ACCEPT** decision.

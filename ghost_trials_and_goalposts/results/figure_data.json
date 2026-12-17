@@ -1,0 +1,97 @@
+{
+ "panel_a": {
+  "Industry": {
+   "Cancer/Oncology": 14.97451979615837,
+   "Alzheimer's/Dementia": 13.636363636363635,
+   "Cardiovascular": 18.933333333333334,
+   "Mental Health": 16.87612208258528,
+   "Other": 20.544327055581075
+  },
+  "Academic/NIH": {
+   "Cancer/Oncology": 23.332118118847976,
+   "Alzheimer's/Dementia": 24.264705882352942,
+   "Cardiovascular": 23.854796888504755,
+   "Mental Health": 21.35054617676266,
+   "Other": 33.41902313624679
+  }
+ },
+ "panel_b": {
+  "raw_thousands": {
+   "Cancer/Oncology": 149.792,
+   "Alzheimer's/Dementia": 7.186,
+   "Cardiovascular": 40.893,
+   "Mental Health": 37.481,
+   "Other": 804.278
+  },
+  "adjusted_thousands": {
+   "Cancer/Oncology": 121.79412787107464,
+   "Alzheimer's/Dementia": 5.842852775058363,
+   "Cardiovascular": 33.24962128172302,
+   "Mental Health": 30.475363882822503,
+   "Other": 653.9490598689661
+  },
+  "factor": 0.8130883349649823
+ },
+ "panel_c": {
+  "Industry": {
+   "during_only_pct": 0.398406374501992,
+   "after_pcd_pct": 88.84462151394422,
+   "unresolved_pct": 7.370517928286852,
+   "n": 502
+  },
+  "Academic/NIH": {
+   "during_only_pct": 2.6156941649899395,
+   "after_pcd_pct": 78.87323943661971,
+   "unresolved_pct": 10.261569416498993,
+   "n": 497
+  }
+ },
+ "panel_d": {
+  "Industry": {
+   "wording_only": {
+    "pct": 44.786706831211745,
+    "ci95": [
+     34.32132012298216,
+     55.226664867252296
+    ]
+   },
+   "timeframe_or_metric_shift": {
+    "pct": 40.093285395005346,
+    "ci95": [
+     29.770444763271158,
+     50.64689431692941
+    ]
+   },
+   "substantive_goalpost_move": {
+    "pct": 9.386842872412789,
+    "ci95": [
+     3.522504892367906,
+     16.14788276793668
+    ]
+   }
+  },
+  "Academic/NIH": {
+   "wording_only": {
+    "pct": 29.531405299265472,
+    "ci95": [
+     20.6901091650108,
+     38.672232900363056
+    ]
+   },
+   "timeframe_or_metric_shift": {
+    "pct": 30.874403044774667,
+    "ci95": [
+     22.019006720439695,
+     40.09353316881986
+    ]
+   },
+   "substantive_goalpost_move": {
+    "pct": 31.344694674068506,
+    "ci95": [
+     22.39554358965777,
+     40.767094792152676
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "files_scanned": [
+  "AMENDMENTS.md",
+  "FREEZE_MANIFEST.json",
+  "GHOST_TRIALS_AND_GOALPOSTS.md",
+  "PROTOCOL_FROZEN.md",
+  "README.md",
+  "STATUS.md",
+  "figures/ghost_trials_and_goalposts.png",
+  "referee/REFEREE_R1_CODEX.md",
+  "referee/REFEREE_R2_CODEX.md",
+  "referee/RESPONSE_R1.md",
+  "results/figure_data.json",
+  "results/partA_ghost_census.json",
+  "results/partB_goalposts.json"
+ ],
+ "n_files": 13,
+ "identifier_set_sizes": {
+  "nct_exact": 29948,
+  "pmid_exact": 45461,
+  "doi_exact": 44938,
+  "sponsor_names": 11027,
+  "journal_titles": 3548,
+  "author_full_names": 19365,
+  "author_surnames_cs": 132,
+  "title_shingles": 142573,
+  "drug_names": 1159,
+  "protocol_ids": 318,
+  "trial_titles": 55158,
+  "ingredient_names": 8783
+ },
+ "regex_checks": [
+  "doi_regex",
+  "nct_regex",
+  "pmcid_regex",
+  "pmid_context_regex"
+ ],
+ "png_check": "embedded text chunks (tEXt/zTXt/iTXt); plotted values come from results/*.json, also scanned",
+ "hits_by_file": {},
+ "total_hits": 0,
+ "positive_control": {
+  "types_tested": [
+   "author_full_names",
+   "author_surnames_cs",
+   "doi_exact",
+   "doi_regex",
+   "drug_names",
+   "ingredient_names",
+   "journal_titles",
+   "nct_exact",
+   "nct_regex",
+   "pmcid_regex",
+   "pmid_context_regex",
+   "pmid_exact",
+   "protocol_ids",
+   "sponsor_names",
+   "title_shingles",
+   "trial_titles"
+  ],
+  "detected": {
+   "nct_regex": true,
+   "pmcid_regex": true,
+   "doi_regex": true,
+   "pmid_context_regex": true,
+   "pmid_exact": true,
+   "sponsor_names": true,
+   "journal_titles": true,
+   "author_full_names": true,
+   "author_surnames_cs": true,
+   "drug_names": true,
+   "title_shingles": true,
+   "nct_exact": true,
+   "doi_exact": true,
+   "protocol_ids": true,
+   "trial_titles": true,
+   "ingredient_names": true
+  },
+  "all_detected": true
+ },
+ "pass": true
+}

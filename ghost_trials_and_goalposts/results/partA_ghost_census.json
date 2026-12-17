@@ -1,0 +1,1185 @@
+{
+ "data_timestamp": "2026-12-17T10:00:07",
+ "cutoff": "2026-12-17",
+ "n_trials": 27961,
+ "n_with_results": 14918,
+ "n_linked_ctgov": 14221,
+ "n_linked_pubmed": 14686,
+ "n_any_publication": 15508,
+ "n_results_or_publication": 21245,
+ "enrollment_type_counts": {
+  "ACTUAL": 27651,
+  "ESTIMATED": 298,
+  "None": 12
+ },
+ "total_enrolled": 9957754,
+ "reporting_by_sponsor": {
+  "Industry": {
+   "trials": 12742,
+   "registry_results": 0.6845864071574321,
+   "any_publication": 0.5871134829697064
+  },
+  "Academic/NIH": {
+   "trials": 15177,
+   "registry_results": 0.40666798445015484,
+   "any_publication": 0.5277063978388351
+  }
+ },
+ "G1_conservative": {
+  "overall": {
+   "trials": 27961,
+   "ghost_trials": 6716,
+   "ghost_share": 0.24019169557598083,
+   "ghost_share_wilson95": [
+    0.2352203114164385,
+    0.24523445814145395
+   ],
+   "ghost_share_clopper_pearson95": [
+    0.23519371821600668,
+    0.24524371129187758
+   ],
+   "enrolled": 9957754,
+   "ghost_enrolled": 1039630,
+   "ghost_enrolled_share": 0.10440406541475115
+  },
+  "by_disease_area": {
+   "Cancer/Oncology": {
+    "trials": 8045,
+    "ghost_trials": 1667,
+    "ghost_share": 0.2072094468614046,
+    "ghost_share_wilson95": [
+     0.1984935560274987,
+     0.21620481713560627
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.19839793065231381,
+     0.21623355096877714
+    ],
+    "enrolled": 1307671,
+    "ghost_enrolled": 149792,
+    "ghost_enrolled_share": 0.11454868999924293
+   },
+   "Alzheimer's/Dementia": {
+    "trials": 312,
+    "ghost_trials": 57,
+    "ghost_share": 0.18269230769230768,
+    "ghost_share_wilson95": [
+     0.14376181794557996,
+     0.22934138155424794
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.14140570648575673,
+     0.23012251611175008
+    ],
+    "enrolled": 57032,
+    "ghost_enrolled": 7186,
+    "ghost_enrolled_share": 0.1259994389114883
+   },
+   "Cardiovascular": {
+    "trials": 1914,
+    "ghost_trials": 419,
+    "ghost_share": 0.21891327063740856,
+    "ghost_share_wilson95": [
+     0.20096109529149958,
+     0.23799148598096576
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.20056866681538574,
+     0.23812311137267933
+    ],
+    "enrolled": 927532,
+    "ghost_enrolled": 40893,
+    "ghost_enrolled_share": 0.044087966776348415
+   },
+   "Mental Health": {
+    "trials": 1570,
+    "ghost_trials": 310,
+    "ghost_share": 0.19745222929936307,
+    "ghost_share_wilson95": [
+     0.17851001713393075,
+     0.21787136888454986
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.1780230487123024,
+     0.21801958474828925
+    ],
+    "enrolled": 271674,
+    "ghost_enrolled": 37481,
+    "ghost_enrolled_share": 0.13796314700707465
+   },
+   "Other": {
+    "trials": 16120,
+    "ghost_trials": 4263,
+    "ghost_share": 0.264454094292804,
+    "ghost_share_wilson95": [
+     0.25770238362586206,
+     0.27131804122794134
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.2576576498844294,
+     0.27133562465882477
+    ],
+    "enrolled": 7393845,
+    "ghost_enrolled": 804278,
+    "ghost_enrolled_share": 0.10877669196473554
+   }
+  },
+  "by_sponsor": {
+   "Industry": {
+    "trials": 12742,
+    "ghost_trials": 2431,
+    "ghost_share": 0.190786375765186,
+    "ghost_share_wilson95": [
+     0.1840576020922073,
+     0.19770153672505084
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.18399598174042583,
+     0.1977182966524924
+    ],
+    "enrolled": 5186102,
+    "ghost_enrolled": 541222,
+    "ghost_enrolled_share": 0.10436007621909481
+   },
+   "Academic/NIH": {
+    "trials": 15177,
+    "ghost_trials": 4274,
+    "ghost_share": 0.28161033142254727,
+    "ghost_share_wilson95": [
+     0.2745104654078091,
+     0.2888207229204718
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.2744639683995301,
+     0.2888404895351548
+    ],
+    "enrolled": 4769301,
+    "ghost_enrolled": 498019,
+    "ghost_enrolled_share": 0.10442180101444636
+   },
+   "Other/unclassified": {
+    "trials": 42,
+    "ghost_trials": 11,
+    "ghost_share": 0.2619047619047619,
+    "ghost_share_wilson95": [
+     0.1530264028783298,
+     0.4106873070577196
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.13861013208847037,
+     0.4203966871176082
+    ],
+    "enrolled": 2351,
+    "ghost_enrolled": 389,
+    "ghost_enrolled_share": 0.16546150574223734
+   }
+  },
+  "by_fda_regulated_drug": {
+   "yes": {
+    "trials": 8760,
+    "ghost_trials": 580,
+    "ghost_share": 0.06621004566210045,
+    "ghost_share_wilson95": [
+     0.061190918876572305,
+     0.07160945916419
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.06109096519030724,
+     0.07161987144160613
+    ],
+    "enrolled": 2707014,
+    "ghost_enrolled": 84862,
+    "ghost_enrolled_share": 0.031348932809361164
+   },
+   "no": {
+    "trials": 7241,
+    "ghost_trials": 3194,
+    "ghost_share": 0.44109929567739264,
+    "ghost_share_wilson95": [
+     0.42969724840871737,
+     0.45256380521841755
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.4296196275242609,
+     0.4526264170117565
+    ],
+    "enrolled": 3345375,
+    "ghost_enrolled": 587640,
+    "ghost_enrolled_share": 0.17565743750700594
+   },
+   "not stated": {
+    "trials": 11960,
+    "ghost_trials": 2942,
+    "ghost_share": 0.2459866220735786,
+    "ghost_share_wilson95": [
+     0.23835058255740524,
+     0.25378578343227526
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.2382889569545844,
+     0.2538080953995226
+    ],
+    "enrolled": 3905365,
+    "ghost_enrolled": 367128,
+    "ghost_enrolled_share": 0.0940060660143162
+   }
+  },
+  "by_generic_drug": {
+   "generic-drug trials": {
+    "trials": 7153,
+    "ghost_trials": 1565,
+    "ghost_share": 0.21878931916678318,
+    "ghost_share_wilson95": [
+     0.20936085667407495,
+     0.22851966322458567
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.20925474011209394,
+     0.22855361844045466
+    ],
+    "enrolled": 2001491,
+    "ghost_enrolled": 189636,
+    "ghost_enrolled_share": 0.0947473658387672
+   },
+   "other drug trials": {
+    "trials": 15307,
+    "ghost_trials": 3389,
+    "ghost_share": 0.22140197295355066,
+    "ghost_share_wilson95": [
+     0.21489498406345972,
+     0.22804876119448772
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.21484538625413346,
+     0.22806459902722923
+    ],
+    "enrolled": 4275856,
+    "ghost_enrolled": 466600,
+    "ghost_enrolled_share": 0.10912434843455907
+   },
+   "no non-control drug intervention": {
+    "trials": 5501,
+    "ghost_trials": 1762,
+    "ghost_share": 0.3203053990183603,
+    "ghost_share_wilson95": [
+     0.3081043691271161,
+     0.33275722247564493
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.30798240057247245,
+     0.3328192798025526
+    ],
+    "enrolled": 3680407,
+    "ghost_enrolled": 383394,
+    "ghost_enrolled_share": 0.10417163101798252
+   }
+  },
+  "generic_x_sponsor": {
+   "Industry": {
+    "trials": 1810,
+    "ghost_trials": 259,
+    "ghost_share": 0.1430939226519337,
+    "ghost_share_wilson95": [
+     0.12771725484674742,
+     0.15998234330885983
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.12727407932994303,
+     0.16007995221019036
+    ],
+    "enrolled": 776646,
+    "ghost_enrolled": 51285,
+    "ghost_enrolled_share": 0.06603394596766095
+   },
+   "Academic/NIH": {
+    "trials": 5327,
+    "ghost_trials": 1302,
+    "ghost_share": 0.24441524310118265,
+    "ghost_share_wilson95": [
+     0.23306193141273196,
+     0.25613690876391976
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.23292370063117898,
+     0.2561874269511976
+    ],
+    "enrolled": 1223992,
+    "ghost_enrolled": 138193,
+    "ghost_enrolled_share": 0.112903515709253
+   },
+   "Other/unclassified": {
+    "trials": 16,
+    "ghost_trials": 4,
+    "ghost_share": 0.25,
+    "ghost_share_wilson95": [
+     0.10182067491213048,
+     0.49498316535508774
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.07266203825288216,
+     0.5237708198961273
+    ],
+    "enrolled": 853,
+    "ghost_enrolled": 158,
+    "ghost_enrolled_share": 0.18522860492379836
+   }
+  },
+  "by_area_x_sponsor": {
+   "Cancer/Oncology": {
+    "Industry": {
+     "trials": 2551,
+     "ghost_trials": 382,
+     "ghost_share": 0.1497451979615837,
+     "ghost_share_wilson95": [
+      0.13642561291984293,
+      0.16411806902554368
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.13611054104411222,
+      0.16418899077805021
+     ],
+     "enrolled": 596174,
+     "ghost_enrolled": 42170,
+     "ghost_enrolled_share": 0.070734382915055
+    },
+    "Academic/NIH": {
+     "trials": 5486,
+     "ghost_trials": 1280,
+     "ghost_share": 0.23332118118847978,
+     "ghost_share_wilson95": [
+      0.22231824243775558,
+      0.2446973313364729
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.2221822972309467,
+      0.2447444072853001
+     ],
+     "enrolled": 711254,
+     "ghost_enrolled": 107463,
+     "ghost_enrolled_share": 0.1510894842067672
+    }
+   },
+   "Alzheimer's/Dementia": {
+    "Industry": {
+     "trials": 176,
+     "ghost_trials": 24,
+     "ghost_share": 0.13636363636363635,
+     "ghost_share_wilson95": [
+      0.09337768765138527,
+      0.19488431356147856
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.08936468445122672,
+      0.19607238984052258
+     ],
+     "enrolled": 44388,
+     "ghost_enrolled": 4255,
+     "ghost_enrolled_share": 0.09585924123637019
+    },
+    "Academic/NIH": {
+     "trials": 136,
+     "ghost_trials": 33,
+     "ghost_share": 0.2426470588235294,
+     "ghost_share_wilson95": [
+      0.17831528492081586,
+      0.32111785464793974
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.17329004405551626,
+      0.3235503376838662
+     ],
+     "enrolled": 12644,
+     "ghost_enrolled": 2931,
+     "ghost_enrolled_share": 0.231809553938627
+    }
+   },
+   "Cardiovascular": {
+    "Industry": {
+     "trials": 750,
+     "ghost_trials": 142,
+     "ghost_share": 0.18933333333333333,
+     "ghost_share_wilson95": [
+      0.16290487064442952,
+      0.21892801404592951
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.16189470831558125,
+      0.21923956786546564
+     ],
+     "enrolled": 548239,
+     "ghost_enrolled": 18492,
+     "ghost_enrolled_share": 0.033729814916487154
+    },
+    "Academic/NIH": {
+     "trials": 1157,
+     "ghost_trials": 276,
+     "ghost_share": 0.23854796888504753,
+     "ghost_share_wilson95": [
+      0.21488071056095748,
+      0.26394562235221813
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.21424786033471666,
+      0.26418472709566676
+     ],
+     "enrolled": 378978,
+     "ghost_enrolled": 22351,
+     "ghost_enrolled_share": 0.058977038244964086
+    }
+   },
+   "Mental Health": {
+    "Industry": {
+     "trials": 557,
+     "ghost_trials": 94,
+     "ghost_share": 0.1687612208258528,
+     "ghost_share_wilson95": [
+      0.13994956429113972,
+      0.2021104881594897
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.13858457919405193,
+      0.20250052493553702
+     ],
+     "enrolled": 163321,
+     "ghost_enrolled": 18352,
+     "ghost_enrolled_share": 0.11236766857905597
+    },
+    "Academic/NIH": {
+     "trials": 1007,
+     "ghost_trials": 215,
+     "ghost_share": 0.2135054617676266,
+     "ghost_share_wilson95": [
+      0.18930927627842856,
+      0.23987915385070227
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.18856660681814155,
+      0.2401311648620253
+     ],
+     "enrolled": 107515,
+     "ghost_enrolled": 19053,
+     "ghost_enrolled_share": 0.1772124819792587
+    }
+   },
+   "Other": {
+    "Industry": {
+     "trials": 8708,
+     "ghost_trials": 1789,
+     "ghost_share": 0.20544327055581074,
+     "ghost_share_wilson95": [
+      0.19708814336462294,
+      0.21405816545555173
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.19699958888117344,
+      0.21408447705423353
+     ],
+     "enrolled": 3833980,
+     "ghost_enrolled": 457953,
+     "ghost_enrolled_share": 0.11944585000443403
+    },
+    "Academic/NIH": {
+     "trials": 7391,
+     "ghost_trials": 2470,
+     "ghost_share": 0.3341902313624679,
+     "ghost_share_wilson95": [
+      0.3235248537301156,
+      0.3450278781102129
+     ],
+     "ghost_share_clopper_pearson95": [
+      0.32343574994542107,
+      0.34507562963028715
+     ],
+     "enrolled": 3558910,
+     "ghost_enrolled": 346221,
+     "ghost_enrolled_share": 0.09728287593673343
+    }
+   }
+  },
+  "by_pcd_year": {
+   "2015": {
+    "trials": 3489,
+    "ghost_trials": 943,
+    "ghost_share": 0.2702780166236744,
+    "ghost_share_wilson95": [
+     0.25580053549390785,
+     0.2852607984089402
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.25559606876439134,
+     0.28534583067638974
+    ],
+    "enrolled": 1148272,
+    "ghost_enrolled": 113759,
+    "ghost_enrolled_share": 0.09906973260690846
+   },
+   "2016": {
+    "trials": 3446,
+    "ghost_trials": 899,
+    "ghost_share": 0.2608821822402786,
+    "ghost_share_wilson95": [
+     0.2464929908257302,
+     0.2758038974018934
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.24628371343059907,
+     0.2758873997028807
+    ],
+    "enrolled": 854280,
+    "ghost_enrolled": 126792,
+    "ghost_enrolled_share": 0.1484197218710493
+   },
+   "2017": {
+    "trials": 3055,
+    "ghost_trials": 731,
+    "ghost_share": 0.2392798690671031,
+    "ghost_share_wilson95": [
+     0.22448433017280936,
+     0.25473026089195105
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.22424264109735317,
+     0.25481792353411514
+    ],
+    "enrolled": 1237277,
+    "ghost_enrolled": 100769,
+    "ghost_enrolled_share": 0.08144417135370657
+   },
+   "2018": {
+    "trials": 3087,
+    "ghost_trials": 671,
+    "ghost_share": 0.21736313573048266,
+    "ghost_share_wilson95": [
+     0.20316955250857735,
+     0.2322592705971532
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.20292468493272725,
+     0.23233910622393047
+    ],
+    "enrolled": 834735,
+    "ghost_enrolled": 104129,
+    "ghost_enrolled_share": 0.12474497894541381
+   },
+   "2019": {
+    "trials": 3068,
+    "ghost_trials": 631,
+    "ghost_share": 0.20567144719687092,
+    "ghost_share_wilson95": [
+     0.19174137067264618,
+     0.22033766263353927
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.1914920183747319,
+     0.22041428682048583
+    ],
+    "enrolled": 862575,
+    "ghost_enrolled": 78219,
+    "ghost_enrolled_share": 0.09068081036431615
+   },
+   "2020": {
+    "trials": 2874,
+    "ghost_trials": 599,
+    "ghost_share": 0.20842032011134307,
+    "ghost_share_wilson95": [
+     0.19396449403100796,
+     0.22365457081949103
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.19369922391436542,
+     0.22373746878660192
+    ],
+    "enrolled": 735268,
+    "ghost_enrolled": 76477,
+    "ghost_enrolled_share": 0.10401241452096378
+   },
+   "2021": {
+    "trials": 2954,
+    "ghost_trials": 674,
+    "ghost_share": 0.22816519972918078,
+    "ghost_share_wilson95": [
+     0.21339078814827211,
+     0.24364569526070678
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.21313788392136698,
+     0.24373279343359497
+    ],
+    "enrolled": 928796,
+    "ghost_enrolled": 123233,
+    "ghost_enrolled_share": 0.13268037330048793
+   },
+   "2022": {
+    "trials": 3024,
+    "ghost_trials": 767,
+    "ghost_share": 0.25363756613756616,
+    "ghost_share_wilson95": [
+     0.23844942197719823,
+     0.26945083625483746
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.2382091232201841,
+     0.269544008191738
+    ],
+    "enrolled": 2107019,
+    "ghost_enrolled": 188321,
+    "ghost_enrolled_share": 0.08937793157062181
+   },
+   "2023": {
+    "trials": 2964,
+    "ghost_trials": 801,
+    "ghost_share": 0.2702429149797571,
+    "ghost_share_wilson95": [
+     0.25456057934235227,
+     0.28652002792795445
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.25432004009295667,
+     0.2866205253203369
+    ],
+    "enrolled": 1249532,
+    "ghost_enrolled": 127931,
+    "ghost_enrolled_share": 0.10238313224471242
+   }
+  }
+ },
+ "G2_results_plausible": {
+  "overall": {
+   "trials": 27961,
+   "ghost_trials": 7450,
+   "ghost_share": 0.26644254497335573,
+   "ghost_share_wilson95": [
+    0.261292966058965,
+    0.27165629026945626
+   ],
+   "ghost_share_clopper_pearson95": [
+    0.26126722214015274,
+    0.271666438472192
+   ],
+   "enrolled": 9957754,
+   "ghost_enrolled": 1205006,
+   "ghost_enrolled_share": 0.12101182656249591
+  },
+  "by_sponsor": {
+   "Industry": {
+    "trials": 12742,
+    "ghost_trials": 2520,
+    "ghost_share": 0.19777115052582012,
+    "ghost_share_wilson95": [
+     0.19094660316654632,
+     0.2047778749007788
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.19088545293311593,
+     0.20479516394503436
+    ],
+    "enrolled": 5186102,
+    "ghost_enrolled": 577237,
+    "ghost_enrolled_share": 0.11130459832837843
+   },
+   "Academic/NIH": {
+    "trials": 15177,
+    "ghost_trials": 4917,
+    "ghost_share": 0.3239770705673058,
+    "ghost_share_wilson95": [
+     0.31657693671012826,
+     0.33146628839743014
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.3165329579376909,
+     0.3314887064905738
+    ],
+    "enrolled": 4769301,
+    "ghost_enrolled": 626852,
+    "ghost_enrolled_share": 0.13143477419437355
+   },
+   "Other/unclassified": {
+    "trials": 42,
+    "ghost_trials": 13,
+    "ghost_share": 0.30952380952380953,
+    "ghost_share_wilson95": [
+     0.19071102858794878,
+     0.4602599393608908
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.17622108264195513,
+     0.4708606289321168
+    ],
+    "enrolled": 2351,
+    "ghost_enrolled": 917,
+    "ghost_enrolled_share": 0.3900467886005955
+   }
+  },
+  "by_disease_area": {
+   "Cancer/Oncology": {
+    "trials": 8045,
+    "ghost_trials": 1909,
+    "ghost_share": 0.2372902423865755,
+    "ghost_share_wilson95": [
+     0.2281208155575609,
+     0.2467104354210943
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.2280283762430669,
+     0.24674277294207053
+    ],
+    "enrolled": 1307671,
+    "ghost_enrolled": 185464,
+    "ghost_enrolled_share": 0.14182772272230554
+   },
+   "Alzheimer's/Dementia": {
+    "trials": 312,
+    "ghost_trials": 64,
+    "ghost_share": 0.20512820512820512,
+    "ghost_share_wilson95": [
+     0.16403817315352923,
+     0.25339106274530077
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.1617080521660297,
+     0.25424653471915726
+    ],
+    "enrolled": 57032,
+    "ghost_enrolled": 8254,
+    "ghost_enrolled_share": 0.14472576798990042
+   },
+   "Cardiovascular": {
+    "trials": 1914,
+    "ghost_trials": 482,
+    "ghost_share": 0.25182863113897597,
+    "ghost_share_wilson95": [
+     0.23289285033578727,
+     0.27175859223748605
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.232513567046608,
+     0.2719069589598014
+    ],
+    "enrolled": 927532,
+    "ghost_enrolled": 69905,
+    "ghost_enrolled_share": 0.07536667198544093
+   },
+   "Mental Health": {
+    "trials": 1570,
+    "ghost_trials": 340,
+    "ghost_share": 0.21656050955414013,
+    "ghost_share_wilson95": [
+     0.19689078559722095,
+     0.237613881304303
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.1964124471676675,
+     0.23777412451575095
+    ],
+    "enrolled": 271674,
+    "ghost_enrolled": 42472,
+    "ghost_enrolled_share": 0.15633443023623902
+   },
+   "Other": {
+    "trials": 16120,
+    "ghost_trials": 4655,
+    "ghost_share": 0.2887717121588089,
+    "ghost_share_wilson95": [
+     0.28182672766455646,
+     0.2958173457163233
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.28178334775116204,
+     0.29583636606883706
+    ],
+    "enrolled": 7393845,
+    "ghost_enrolled": 898911,
+    "ghost_enrolled_share": 0.12157558077022172
+   }
+  }
+ },
+ "sensitivity": {
+  "exclude_phase1_2": {
+   "trials": 24503,
+   "ghost_trials": 5756,
+   "ghost_share": 0.2349100110190589,
+   "ghost_share_wilson95": [
+    0.22964363932507217,
+    0.2402594886716948
+   ],
+   "ghost_share_clopper_pearson95": [
+    0.22961310706298937,
+    0.24026985525459824
+   ],
+   "enrolled": 9698960,
+   "ghost_enrolled": 980039,
+   "ghost_enrolled_share": 0.10104578222819766
+  },
+  "pcd_2015_2022": {
+   "trials": 24997,
+   "ghost_trials": 5915,
+   "ghost_share": 0.2366283954074489,
+   "ghost_share_wilson95": [
+    0.2314003871219067,
+    0.24193733946271295
+   ],
+   "ghost_share_clopper_pearson95": [
+    0.2313705187191638,
+    0.24194756481513446
+   ],
+   "enrolled": 8708222,
+   "ghost_enrolled": 911699,
+   "ghost_enrolled_share": 0.1046940466147969
+  },
+  "pcd_on_or_before_2022_12_17_full_4y": {
+   "trials": 24805,
+   "ghost_trials": 5849,
+   "ghost_share": 0.2357992340253981,
+   "ghost_share_wilson95": [
+    0.23055772501964156,
+    0.24112256195563542
+   ],
+   "ghost_share_clopper_pearson95": [
+    0.23052759588785868,
+    0.24113283531386348
+   ],
+   "enrolled": 8612783,
+   "ghost_enrolled": 890609,
+   "ghost_enrolled_share": 0.10340548461513543
+  },
+  "pcd_on_or_before_2023_12_17_full_3y": {
+   "trials": 27791,
+   "ghost_trials": 6658,
+   "ghost_share": 0.23957396279371018,
+   "ghost_share_wilson95": [
+    0.23459201569685234,
+    0.24462789561491527
+   ],
+   "ghost_share_clopper_pearson95": [
+    0.23456524008133406,
+    0.2446371846809522
+   ],
+   "enrolled": 9923428,
+   "ghost_enrolled": 1031509,
+   "ghost_enrolled_share": 0.1039468417566994
+  },
+  "exclude_enrollment_over_10000": {
+   "trials": 27870,
+   "ghost_trials": 6710,
+   "ghost_share": 0.24076067456045927,
+   "ghost_share_wilson95": [
+    0.2357771059137116,
+    0.24581569781419765
+   ],
+   "ghost_share_clopper_pearson95": [
+    0.23575044444156773,
+    0.24582500094882287
+   ],
+   "enrolled": 6597903,
+   "ghost_enrolled": 932223,
+   "ghost_enrolled_share": 0.14129080103178238
+  },
+  "pubmed_link_core_fields_only": {
+   "trials": 27961,
+   "ghost_trials": 6892,
+   "ghost_share": 0.24648617717535137,
+   "ghost_share_wilson95": [
+    0.24146980679516983,
+    0.2515721966477541
+   ],
+   "ghost_share_clopper_pearson95": [
+    0.24144341671254835,
+    0.25158166462025233
+   ],
+   "enrolled": 9957754,
+   "ghost_enrolled": 1092850,
+   "ghost_enrolled_share": 0.10974864412195762
+  },
+  "generic_active_rx_otc_only": {
+   "generic-drug trials": {
+    "trials": 6891,
+    "ghost_trials": 1534,
+    "ghost_share": 0.2226092004063271,
+    "ghost_share_wilson95": [
+     0.21294330765791647,
+     0.23258418955390586
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.21283364569379634,
+     0.23261999659070298
+    ],
+    "enrolled": 1930331,
+    "ghost_enrolled": 187617,
+    "ghost_enrolled_share": 0.09719421176989854
+   },
+   "other drug trials": {
+    "trials": 15569,
+    "ghost_trials": 3420,
+    "ghost_share": 0.21966728755861006,
+    "ghost_share_wilson95": [
+     0.21323347563601164,
+     0.22623940263850767
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.2131846119081093,
+     0.22625486356663402
+    ],
+    "enrolled": 4347016,
+    "ghost_enrolled": 468619,
+    "ghost_enrolled_share": 0.107802455753556
+   }
+  },
+  "sponsor_class_detail": {
+   "FED": {
+    "trials": 144,
+    "ghost_trials": 16,
+    "ghost_share": 0.1111111111111111,
+    "ghost_share_wilson95": [
+     0.0695593871009681,
+     0.17287233067694935
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.06485903597078638,
+     0.1741607503941491
+    ],
+    "enrolled": 57297,
+    "ghost_enrolled": 1519,
+    "ghost_enrolled_share": 0.026510986613609788
+   },
+   "INDIV": {
+    "trials": 36,
+    "ghost_trials": 8,
+    "ghost_share": 0.2222222222222222,
+    "ghost_share_wilson95": [
+     0.11716331975796462,
+     0.3808470294611818
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.10115053034491275,
+     0.39151764915738135
+    ],
+    "enrolled": 1934,
+    "ghost_enrolled": 277,
+    "ghost_enrolled_share": 0.14322647362978283
+   },
+   "INDUSTRY": {
+    "trials": 12742,
+    "ghost_trials": 2431,
+    "ghost_share": 0.190786375765186,
+    "ghost_share_wilson95": [
+     0.1840576020922073,
+     0.19770153672505084
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.18399598174042583,
+     0.1977182966524924
+    ],
+    "enrolled": 5186102,
+    "ghost_enrolled": 541222,
+    "ghost_enrolled_share": 0.10436007621909481
+   },
+   "NETWORK": {
+    "trials": 347,
+    "ghost_trials": 61,
+    "ghost_share": 0.17579250720461095,
+    "ghost_share_wilson95": [
+     0.1393543951869651,
+     0.2193302917473929
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.13721769156550417,
+     0.22000453360106087
+    ],
+    "enrolled": 251923,
+    "ghost_enrolled": 12502,
+    "ghost_enrolled_share": 0.049626274695045706
+   },
+   "NIH": {
+    "trials": 609,
+    "ghost_trials": 12,
+    "ghost_share": 0.019704433497536946,
+    "ghost_share_wilson95": [
+     0.011307038226668075,
+     0.0341230781924628
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.01022200290385856,
+     0.034166515199098614
+    ],
+    "enrolled": 149893,
+    "ghost_enrolled": 1481,
+    "ghost_enrolled_share": 0.009880381338688264
+   },
+   "OTHER": {
+    "trials": 13616,
+    "ghost_trials": 3971,
+    "ghost_share": 0.2916421856639248,
+    "ghost_share_wilson95": [
+     0.284067404524927,
+     0.29933450091169506
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.2840162426238301,
+     0.29935726311897853
+    ],
+    "enrolled": 4156490,
+    "ghost_enrolled": 439718,
+    "ghost_enrolled_share": 0.10579070321352872
+   },
+   "OTHER_GOV": {
+    "trials": 461,
+    "ghost_trials": 214,
+    "ghost_share": 0.4642082429501085,
+    "ghost_share_wilson95": [
+     0.41916634140429027,
+     0.5098417120431772
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.41795519871933573,
+     0.510923272288107
+    ],
+    "enrolled": 153698,
+    "ghost_enrolled": 42799,
+    "ghost_enrolled_share": 0.27846165857720984
+   },
+   "UNKNOWN": {
+    "trials": 6,
+    "ghost_trials": 3,
+    "ghost_share": 0.5,
+    "ghost_share_wilson95": [
+     0.1876163064826506,
+     0.8123836935173494
+    ],
+    "ghost_share_clopper_pearson95": [
+     0.11811724875702521,
+     0.8818827512429748
+    ],
+    "enrolled": 417,
+    "ghost_enrolled": 112,
+    "ghost_enrolled_share": 0.2685851318944844
+   }
+  }
+ },
+ "pubmed_positive_control": {
+  "n_trials": 150,
+  "single_query_pmids": 173,
+  "recovered_by_batched_map": 173,
+  "recovery": 1.0,
+  "trial_level_disagreements": 0
+ },
+ "G1_registry_annotations": {
+  "results_submitted_never_posted": 251,
+  "results_submitted_never_posted_enrolled": 28347,
+  "certified_delay_filed": 279,
+  "note": "results submitted to the registry but returned in quality-control review and never posted; still no public results"
+ },
+ "G1_estimated_enrollment": {
+  "trials": 140,
+  "enrolled": 18988
+ },
+ "linkage_caveats": {
+  "trials_linked_only_by_mentions_outside_core_fields": 176,
+  "G1_trials_with_variant_spelling_mention": 1,
+  "pmids_requested_not_returned_by_efetch": 23
+ },
+ "validation": {
+  "expanded": {
+   "published": 32,
+   "share": 0.32,
+   "share_wilson95": [
+    0.23669147324999093,
+    0.41662618610452384
+   ],
+   "share_clopper_pearson95": [
+    0.230219916761577,
+    0.4207668616316226
+   ],
+   "patient_weighted_share": 0.2397770916484675,
+   "adjusted_ghost_trials": 4566.879999999999,
+   "adjusted_ghost_trials_95": [
+    3917.9385341220177,
+    5126.380065653061
+   ],
+   "adjusted_ghost_enrolled": 790350.5422095037,
+   "adjusted_ghost_enrolled_95": [
+    649119.4111005535,
+    906703.8218365946
+   ],
+   "n_reverified": 80,
+   "newly_published": 12,
+   "routes": {
+    "raters_agree": 78,
+    "tie_break_least_claim": 2
+   }
+  },
+  "rater_b_model": "codex",
+  "original_search_retrieval": {
+   "candidate_entries": 1326,
+   "candidate_entries_with_abstract": 1173,
+   "queries_at_original_cap": 154
+  },
+  "n_sampled": 100,
+  "published_unlinked": 20,
+  "share_published_unlinked": 0.2,
+  "share_wilson95": [
+   0.1333669333310325,
+   0.2888291655931589
+  ],
+  "share_clopper_pearson95": [
+   0.12665555210195586,
+   0.2918426890886281
+  ],
+  "share_bootstrap95": [
+   0.13,
+   0.28
+  ],
+  "patient_weighted_share_published": 0.1869116650350177,
+  "patient_weighted_bootstrap95": [
+   0.07728205425148471,
+   0.3184075574988994
+  ],
+  "raw_G1_trials": 6716,
+  "raw_G1_enrolled": 1039630,
+  "adjusted_ghost_trials": 5372.8,
+  "adjusted_ghost_trials_95": [
+   4776.223323876345,
+   5820.307675748785
+  ],
+  "adjusted_ghost_enrolled": 845311.0256796445,
+  "adjusted_ghost_enrolled_95": [
+   708603.9509974192,
+   959285.2579385289
+  ],
+  "verifier_agreement": {
+   "agree": 99,
+   "n": 100,
+   "raw": 0.99
+  },
+  "routes": {
+   "raters_agree": 99,
+   "tie_break_least_claim": 1
+  },
+  "sensitivity_ties_as_unpublished": {
+   "published": 19,
+   "share": 0.19,
+   "share_wilson95": [
+    0.12514751509768735,
+    0.27778845379064376
+   ],
+   "share_clopper_pearson95": [
+    0.11844319613254355,
+    0.28069795797361247
+   ],
+   "patient_weighted_share": 0.1698170042924919,
+   "adjusted_ghost_trials": 5439.96,
+   "adjusted_ghost_trials_95": [
+    4850.372744342037,
+    5875.509288603932
+   ],
+   "adjusted_ghost_enrolled": 863083.1478273966,
+   "adjusted_ghost_enrolled_95": [
+    727515.1877718886,
+    973645.550817646
+   ],
+   "published_unlinked": 19
+  },
+  "yes_matches_citing_registry_number_in_full_text": 10,
+  "adjudication_ties_repeating_both_original_answers": 1,
+  "adjustment_assumption": "the overall factor is applied to every breakdown (assumes a similar unlinked-publication rate across groups)"
+ }
+}

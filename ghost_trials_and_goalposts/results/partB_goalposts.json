@@ -1,0 +1,1208 @@
+{
+ "cohort_by_stratum": {
+  "Academic/NIH": 600,
+  "Industry": 600
+ },
+ "history_status": {
+  "Industry": {
+   "none": 6,
+   "ok": 593,
+   "fetch_failed": 1
+  },
+  "Academic/NIH": {
+   "ok": 597,
+   "fetch_failed": 2,
+   "none": 1
+  }
+ },
+ "retrospective": {
+  "Industry": {
+   "k": 91,
+   "n": 593,
+   "share": 0.15345699831365936,
+   "wilson95": [
+    0.12668567770327138,
+    0.18468923781935398
+   ],
+   "clopper_pearson95": [
+    0.1253896800617857,
+    0.18502674437000627
+   ]
+  },
+  "Academic/NIH": {
+   "k": 100,
+   "n": 597,
+   "share": 0.16750418760469013,
+   "wilson95": [
+    0.13969563371794788,
+    0.19956434215120303
+   ],
+   "clopper_pearson95": [
+    0.1384177110277355,
+    0.1999241171641631
+   ]
+  }
+ },
+ "retrospective_net_changed": {
+  "Industry": {
+   "k": 88,
+   "n": 91,
+   "share": 0.967032967032967,
+   "wilson95": [
+    0.907506930570377,
+    0.9887255932323175
+   ],
+   "clopper_pearson95": [
+    0.9066675719943564,
+    0.9931491136891213
+   ]
+  },
+  "Academic/NIH": {
+   "k": 91,
+   "n": 100,
+   "share": 0.91,
+   "wilson95": [
+    0.837737871472837,
+    0.9519274599974348
+   ],
+   "clopper_pearson95": [
+    0.8360177449703647,
+    0.9580164043716077
+   ]
+  }
+ },
+ "archive_capture_before_start": {
+  "n": 1,
+  "net_changed": 1
+ },
+ "negative_control_same_date": {
+  "n": 593,
+  "post_archive_difference": 0
+ },
+ "prospective": {
+  "Industry": {
+   "prospective_with_history": 502,
+   "net_changed_any_text": {
+    "k": 485,
+    "n": 502,
+    "share": 0.9661354581673307,
+    "wilson95": [
+     0.9464401661399381,
+     0.9787509027990992
+    ],
+    "clopper_pearson95": [
+     0.9463320991729093,
+     0.9801512886653285
+    ]
+   },
+   "measure_or_timeframe_changed": {
+    "k": 453,
+    "n": 502,
+    "share": 0.9023904382470119,
+    "wilson95": [
+     0.8732913825413826,
+     0.9253778308162477
+    ],
+    "clopper_pearson95": [
+     0.8730110371712106,
+     0.9269133979540305
+    ]
+   },
+   "measure_title_changed": {
+    "k": 410,
+    "n": 502,
+    "share": 0.8167330677290837,
+    "wilson95": [
+     0.7805270542017961,
+     0.8481284157183189
+    ],
+    "clopper_pearson95": [
+     0.7800606142949417,
+     0.8496240627115336
+    ]
+   },
+   "timeframe_changed": {
+    "k": 387,
+    "n": 502,
+    "share": 0.7709163346613546,
+    "wilson95": [
+     0.7321792388736087,
+     0.8055386473473701
+    ],
+    "clopper_pearson95": [
+     0.7316204999684399,
+     0.8069870098391001
+    ]
+   },
+   "description_only": {
+    "k": 32,
+    "n": 502,
+    "share": 0.06374501992031872,
+    "wilson95": [
+     0.04551249984833108,
+     0.08860355101641607
+    ],
+    "clopper_pearson95": [
+     0.04400651986798623,
+     0.08880023374226419
+    ]
+   },
+   "number_of_primaries_changed": {
+    "k": 125,
+    "n": 502,
+    "share": 0.24900398406374502,
+    "wilson95": [
+     0.21317741367123905,
+     0.2886427799769716
+    ],
+    "clopper_pearson95": [
+     0.21175254383633524,
+     0.28924061668396117
+    ]
+   },
+   "changed_timing": {
+    "during_only": 2,
+    "any_after_primary_completion": 446,
+    "unresolved": 37
+   },
+   "any_change_after_primary_completion": {
+    "k": 446,
+    "n": 502,
+    "share": 0.8884462151394422,
+    "wilson95": [
+     0.8579035385482627,
+     0.9130890189009349
+    ],
+    "clopper_pearson95": [
+     0.8575910875372595,
+     0.9146255463142239
+    ]
+   },
+   "changed_then_reverted": 0,
+   "post_archive_change": 137,
+   "median_versions_archived": 18.0
+  },
+  "Academic/NIH": {
+   "prospective_with_history": 497,
+   "net_changed_any_text": {
+    "k": 456,
+    "n": 497,
+    "share": 0.9175050301810865,
+    "wilson95": [
+     0.8899965062833692,
+     0.9386090188606142
+    ],
+    "clopper_pearson95": [
+     0.8897495815309335,
+     0.9401514598828248
+    ]
+   },
+   "measure_or_timeframe_changed": {
+    "k": 407,
+    "n": 497,
+    "share": 0.8189134808853119,
+    "wilson95": [
+     0.7826531963986801,
+     0.8502816264221459
+    ],
+    "clopper_pearson95": [
+     0.7821862226721611,
+     0.8517937070663777
+    ]
+   },
+   "measure_title_changed": {
+    "k": 353,
+    "n": 497,
+    "share": 0.710261569416499,
+    "wilson95": [
+     0.6688869111395966,
+     0.7484108111618312
+    ],
+    "clopper_pearson95": [
+     0.6682035673996974,
+     0.7497972236431047
+    ]
+   },
+   "timeframe_changed": {
+    "k": 313,
+    "n": 497,
+    "share": 0.6297786720321932,
+    "wilson95": [
+     0.5864830192624261,
+     0.6710835174690774
+    ],
+    "clopper_pearson95": [
+     0.5856491123962929,
+     0.6723543321008991
+    ]
+   },
+   "description_only": {
+    "k": 49,
+    "n": 497,
+    "share": 0.09859154929577464,
+    "wilson95": [
+     0.0753811483286152,
+     0.12795956364138628
+    ],
+    "clopper_pearson95": [
+     0.0738310847376375,
+     0.12824532231195784
+    ]
+   },
+   "number_of_primaries_changed": {
+    "k": 106,
+    "n": 497,
+    "share": 0.21327967806841047,
+    "wilson95": [
+     0.17953722941036837,
+     0.2514204219967756
+    ],
+    "clopper_pearson95": [
+     0.1780570637169415,
+     0.25195341712013297
+    ]
+   },
+   "changed_timing": {
+    "during_only": 13,
+    "any_after_primary_completion": 392,
+    "unresolved": 51
+   },
+   "any_change_after_primary_completion": {
+    "k": 392,
+    "n": 497,
+    "share": 0.7887323943661971,
+    "wilson95": [
+     0.7506990240854712,
+     0.8223366041466329
+    ],
+    "clopper_pearson95": [
+     0.7501701011985455,
+     0.8238189292370717
+    ]
+   },
+   "changed_then_reverted": 0,
+   "post_archive_change": 128,
+   "median_versions_archived": 13.0
+  },
+  "All": {
+   "prospective_with_history": 999,
+   "net_changed_any_text": {
+    "k": 941,
+    "n": 999,
+    "share": 0.9419419419419419,
+    "wilson95": [
+     0.9256768258630124,
+     0.9548212750415679
+    ],
+    "clopper_pearson95": [
+     0.9255897426018365,
+     0.9556224650262842
+    ]
+   },
+   "measure_or_timeframe_changed": {
+    "k": 860,
+    "n": 999,
+    "share": 0.8608608608608609,
+    "wilson95": [
+     0.8380138221841507,
+     0.880943290785501
+    ],
+    "clopper_pearson95": [
+     0.8378355133894504,
+     0.8817345268736468
+    ]
+   },
+   "measure_title_changed": {
+    "k": 763,
+    "n": 999,
+    "share": 0.7637637637637638,
+    "wilson95": [
+     0.7364443432395376,
+     0.7890624508450761
+    ],
+    "clopper_pearson95": [
+     0.7361677692230817,
+     0.7897955464628664
+    ]
+   },
+   "timeframe_changed": {
+    "k": 700,
+    "n": 999,
+    "share": 0.7007007007007007,
+    "wilson95": [
+     0.6715781337146615,
+     0.7282856697538965
+    ],
+    "clopper_pearson95": [
+     0.6712406311479306,
+     0.7289726180550216
+    ]
+   },
+   "description_only": {
+    "k": 81,
+    "n": 999,
+    "share": 0.08108108108108109,
+    "wilson95": [
+     0.06571582427233555,
+     0.09965573806386643
+    ],
+    "clopper_pearson95": [
+     0.06490898140545458,
+     0.09977045037096977
+    ]
+   },
+   "number_of_primaries_changed": {
+    "k": 231,
+    "n": 999,
+    "share": 0.23123123123123124,
+    "wilson95": [
+     0.20614572291688696,
+     0.2583758170765903
+    ],
+    "clopper_pearson95": [
+     0.20540916745364393,
+     0.25864747421294976
+    ]
+   },
+   "changed_timing": {
+    "during_only": 15,
+    "any_after_primary_completion": 838,
+    "unresolved": 88
+   },
+   "any_change_after_primary_completion": {
+    "k": 838,
+    "n": 999,
+    "share": 0.8388388388388388,
+    "wilson95": [
+     0.8147476186801619,
+     0.8603341642330893
+    ],
+    "clopper_pearson95": [
+     0.814546390680873,
+     0.8611143748891895
+    ]
+   },
+   "changed_then_reverted": 0,
+   "post_archive_change": 265,
+   "median_versions_archived": 15.0
+  }
+ },
+ "industry_minus_academic_net_changed": {
+  "diff": 0.048630427986244174,
+  "newcombe95": [
+   0.019763788655869956,
+   0.07889374456405003
+  ],
+  "fisher_p": 0.0010654319036790243
+ },
+ "frame_weighted_net_changed_share": 0.9456644440765213,
+ "bisection_full_history_check": {
+  "n_trials": 40,
+  "n_versions": 882,
+  "n_compared": 32,
+  "n_without_bisection": 8,
+  "true_change_points": 38,
+  "missed": 0,
+  "missed_share": 0.0,
+  "spurious": 0,
+  "trials_with_any_miss": 0,
+  "archive_any_change_status_affected": 0,
+  "baseline_mismatch": 0,
+  "net_change_status_affected": 0
+ },
+ "rater_b_model": "codex",
+ "rating_strata": {
+  "Academic/NIH|after": {
+   "eligible": 443,
+   "sampled": 83
+  },
+  "Academic/NIH|during": {
+   "eligible": 13,
+   "sampled": 13
+  },
+  "Industry|after": {
+   "eligible": 483,
+   "sampled": 82
+  },
+  "Industry|during": {
+   "eligible": 2,
+   "sampled": 2
+  }
+ },
+ "n_rated": 180,
+ "rated_category_counts": {
+  "wording_only": 73,
+  "timeframe_or_metric_shift": 67,
+  "substantive_goalpost_move": 38,
+  "unassessable": 2
+ },
+ "unweighted_rated_category_proportions": {
+  "wording_only": {
+   "k": 73,
+   "n": 180,
+   "share": 0.40555555555555556,
+   "wilson95": [
+    0.33652629847443355,
+    0.4785317400218711
+   ],
+   "clopper_pearson95": [
+    0.33314616058730284,
+    0.48112888355804795
+   ]
+  },
+  "timeframe_or_metric_shift": {
+   "k": 67,
+   "n": 180,
+   "share": 0.37222222222222223,
+   "wilson95": [
+    0.30496481784076596,
+    0.44481958718364617
+   ],
+   "clopper_pearson95": [
+    0.30146773757739453,
+    0.44726043207604815
+   ]
+  },
+  "substantive_goalpost_move": {
+   "k": 38,
+   "n": 180,
+   "share": 0.2111111111111111,
+   "wilson95": [
+    0.15784799003901068,
+    0.2764471865379213
+   ],
+   "clopper_pearson95": [
+    0.15393694833067015,
+    0.27805341985576737
+   ]
+  },
+  "unassessable": {
+   "k": 2,
+   "n": 180,
+   "share": 0.011111111111111112,
+   "wilson95": [
+    0.0030523748459926198,
+    0.03960100089958458
+   ],
+   "clopper_pearson95": [
+    0.0013484509916209153,
+    0.03955884340218078
+   ]
+  }
+ },
+ "bootstrap_replicates": 10000,
+ "rated_by_stratum": {
+  "Industry|during": {
+   "wording_only": {
+    "k": 1,
+    "n": 2,
+    "share": 0.5,
+    "wilson95": [
+     0.09453120573423074,
+     0.9054687942657693
+    ],
+    "clopper_pearson95": [
+     0.01257911709342505,
+     0.9874208829065749
+    ]
+   },
+   "timeframe_or_metric_shift": {
+    "k": 1,
+    "n": 2,
+    "share": 0.5,
+    "wilson95": [
+     0.09453120573423074,
+     0.9054687942657693
+    ],
+    "clopper_pearson95": [
+     0.01257911709342505,
+     0.9874208829065749
+    ]
+   },
+   "substantive_goalpost_move": {
+    "k": 0,
+    "n": 2,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.6576197724933469
+    ],
+    "clopper_pearson95": [
+     0.0,
+     0.841886116991581
+    ]
+   },
+   "unassessable": {
+    "k": 0,
+    "n": 2,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.6576197724933469
+    ],
+    "clopper_pearson95": [
+     0.0,
+     0.841886116991581
+    ]
+   }
+  },
+  "Industry|after": {
+   "wording_only": {
+    "k": 38,
+    "n": 82,
+    "share": 0.4634146341463415,
+    "wilson95": [
+     0.3595509602047088,
+     0.5705527439677377
+    ],
+    "clopper_pearson95": [
+     0.35253094843887267,
+     0.5770184910294749
+    ]
+   },
+   "timeframe_or_metric_shift": {
+    "k": 34,
+    "n": 82,
+    "share": 0.4146341463414634,
+    "wilson95": [
+     0.3141656014131662,
+     0.5227430416558754
+    ],
+    "clopper_pearson95": [
+     0.30682607410836793,
+     0.5287942005465072
+    ]
+   },
+   "substantive_goalpost_move": {
+    "k": 8,
+    "n": 82,
+    "share": 0.0975609756097561,
+    "wilson95": [
+     0.05026868828269794,
+     0.1808720576142121
+    ],
+    "clopper_pearson95": [
+     0.04306884344010384,
+     0.18321393839942765
+    ]
+   },
+   "unassessable": {
+    "k": 2,
+    "n": 82,
+    "share": 0.024390243902439025,
+    "wilson95": [
+     0.006714370331163358,
+     0.08463378391063939
+    ],
+    "clopper_pearson95": [
+     0.002967541551422734,
+     0.08534322495508262
+    ]
+   }
+  },
+  "Academic/NIH|during": {
+   "wording_only": {
+    "k": 8,
+    "n": 13,
+    "share": 0.6153846153846154,
+    "wilson95": [
+     0.355228915126657,
+     0.8229029220223743
+    ],
+    "clopper_pearson95": [
+     0.31577760291406304,
+     0.8614206611098394
+    ]
+   },
+   "timeframe_or_metric_shift": {
+    "k": 4,
+    "n": 13,
+    "share": 0.3076923076923077,
+    "wilson95": [
+     0.12680703655710515,
+     0.5763065681945096
+    ],
+    "clopper_pearson95": [
+     0.0909203945720966,
+     0.6142616617507044
+    ]
+   },
+   "substantive_goalpost_move": {
+    "k": 1,
+    "n": 13,
+    "share": 0.07692307692307693,
+    "wilson95": [
+     0.013710421242556586,
+     0.3331395092109959
+    ],
+    "clopper_pearson95": [
+     0.0019456284973467482,
+     0.3602974352678775
+    ]
+   },
+   "unassessable": {
+    "k": 0,
+    "n": 13,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.22809537235419838
+    ],
+    "clopper_pearson95": [
+     0.0,
+     0.24705263800047092
+    ]
+   }
+  },
+  "Academic/NIH|after": {
+   "wording_only": {
+    "k": 26,
+    "n": 83,
+    "share": 0.3132530120481928,
+    "wilson95": [
+     0.22361394104451462,
+     0.4194137047253793
+    ],
+    "clopper_pearson95": [
+     0.21586099832928646,
+     0.42442522360918195
+    ]
+   },
+   "timeframe_or_metric_shift": {
+    "k": 28,
+    "n": 83,
+    "share": 0.3373493975903614,
+    "wilson95": [
+     0.24484304754652997,
+     0.44424554715628084
+    ],
+    "clopper_pearson95": [
+     0.2371862019477646,
+     0.44949935915525147
+    ]
+   },
+   "substantive_goalpost_move": {
+    "k": 29,
+    "n": 83,
+    "share": 0.3493975903614458,
+    "wilson95": [
+     0.2555612557016784,
+     0.45655781346759094
+    ],
+    "clopper_pearson95": [
+     0.2479583759899734,
+     0.4619295410343194
+    ]
+   },
+   "unassessable": {
+    "k": 0,
+    "n": 83,
+    "share": 0.0,
+    "wilson95": [
+     3.469446951953614e-18,
+     0.04423530964197385
+    ],
+    "clopper_pearson95": [
+     0.0,
+     0.0434711521664418
+    ]
+   }
+  }
+ },
+ "routes": {
+  "raters_agree": 151,
+  "adjudicators_agree": 16,
+  "tie_break_least_claim": 13
+ },
+ "inter_rater": {
+  "n_pairs": 180,
+  "raw_agreement": 0.8388888888888889,
+  "cohen_kappa": 0.7534712383111363,
+  "kappa_boot95": [
+   0.6674077345014838,
+   0.8337950138504154
+  ],
+  "confusion": {
+   "2-2": 56,
+   "1-1": 61,
+   "1-2": 19,
+   "3-3": 32,
+   "2-3": 9,
+   "4-4": 2,
+   "2-1": 1
+  }
+ },
+ "horvitz_thompson": {
+  "wording_only": {
+   "overall": 0.38364976536994433,
+   "overall_boot95": [
+    0.31155637724555013,
+    0.45598513440163435
+   ],
+   "by_sponsor": {
+    "Industry": {
+     "estimate": 0.4478670683121174,
+     "boot95": [
+      0.3432132012298216,
+      0.552266648672523
+     ]
+    },
+    "Academic/NIH": {
+     "estimate": 0.29531405299265473,
+     "boot95": [
+      0.20690109165010798,
+      0.38672232900363057
+     ]
+    }
+   },
+   "industry_minus_academic": {
+    "estimate": 0.1525530153194627,
+    "boot95": [
+     0.015481119729255564,
+     0.2902173192633756
+    ],
+    "boot_share_below_zero": 0.0144
+   },
+   "nh_domain": {
+    "Industry": 502,
+    "Academic/NIH": 497
+   },
+   "N_frame": {
+    "Industry": 6744,
+    "Academic/NIH": 4952
+   },
+   "n_cohort": {
+    "Industry": 600,
+    "Academic/NIH": 600
+   }
+  },
+  "timeframe_or_metric_shift": {
+   "overall": 0.3621259015320184,
+   "overall_boot95": [
+    0.2923527644560445,
+    0.4335192267907322
+   ],
+   "by_sponsor": {
+    "Industry": {
+     "estimate": 0.40093285395005346,
+     "boot95": [
+      0.2977044476327116,
+      0.5064689431692941
+     ]
+    },
+    "Academic/NIH": {
+     "estimate": 0.3087440304477467,
+     "boot95": [
+      0.22019006720439696,
+      0.4009353316881986
+     ]
+    }
+   },
+   "industry_minus_academic": {
+    "estimate": 0.09218882350230678,
+    "boot95": [
+     -0.049522330522129204,
+     0.2294284575200297
+    ],
+    "boot_share_below_zero": 0.0939
+   },
+   "nh_domain": {
+    "Industry": 502,
+    "Academic/NIH": 497
+   },
+   "N_frame": {
+    "Industry": 6744,
+    "Academic/NIH": 4952
+   },
+   "n_cohort": {
+    "Industry": 600,
+    "Academic/NIH": 600
+   }
+  },
+  "substantive_goalpost_move": {
+   "overall": 0.1863001658584886,
+   "overall_boot95": [
+    0.13527518612266437,
+    0.24076017720057455
+   ],
+   "by_sponsor": {
+    "Industry": {
+     "estimate": 0.09386842872412789,
+     "boot95": [
+      0.03522504892367906,
+      0.1614788276793668
+     ]
+    },
+    "Academic/NIH": {
+     "estimate": 0.3134469467406851,
+     "boot95": [
+      0.22395543589657768,
+      0.40767094792152675
+     ]
+    }
+   },
+   "industry_minus_academic": {
+    "estimate": -0.2195785180165572,
+    "boot95": [
+     -0.3284980672144478,
+     -0.10933077774140568
+    ],
+    "boot_share_below_zero": 1.0
+   },
+   "nh_domain": {
+    "Industry": 502,
+    "Academic/NIH": 497
+   },
+   "N_frame": {
+    "Industry": 6744,
+    "Academic/NIH": 4952
+   },
+   "n_cohort": {
+    "Industry": 600,
+    "Academic/NIH": 600
+   }
+  },
+  "unassessable": {
+   "overall": 0.013588611316070101,
+   "overall_boot95": [
+    0.0,
+    0.03425743367399289
+   ],
+   "by_sponsor": {
+    "Industry": {
+     "estimate": 0.02346710718103197,
+     "boot95": [
+      0.0,
+      0.05899678544953733
+     ]
+    },
+    "Academic/NIH": {
+     "estimate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "industry_minus_academic": {
+    "estimate": 0.02346710718103197,
+    "boot95": [
+     0.0,
+     0.05899678544953733
+    ],
+    "boot_share_below_zero": 0.0
+   },
+   "nh_domain": {
+    "Industry": 502,
+    "Academic/NIH": 497
+   },
+   "N_frame": {
+    "Industry": 6744,
+    "Academic/NIH": 4952
+   },
+   "n_cohort": {
+    "Industry": 600,
+    "Academic/NIH": 600
+   }
+  },
+  "substantive_move_after_primary_completion_strict": {
+   "overall": 0.12890509663417515,
+   "overall_boot95": [
+    0.08542859944460657,
+    0.1761525652369549
+   ],
+   "by_sponsor": {
+    "Industry": {
+     "estimate": 0.05866776795257993,
+     "boot95": [
+      0.011772144517608161,
+      0.11559799708249457
+     ]
+    },
+    "Academic/NIH": {
+     "estimate": 0.22552180553198709,
+     "boot95": [
+      0.1415842491918895,
+      0.31295735087589627
+     ]
+    }
+   },
+   "industry_minus_academic": {
+    "estimate": -0.16685403757940714,
+    "boot95": [
+     -0.2654298810801145,
+     -0.06781288039937554
+    ],
+    "boot_share_below_zero": 0.9999
+   },
+   "nh_domain": {
+    "Industry": 502,
+    "Academic/NIH": 497
+   },
+   "N_frame": {
+    "Industry": 6744,
+    "Academic/NIH": 4952
+   },
+   "n_cohort": {
+    "Industry": 600,
+    "Academic/NIH": 600
+   }
+  },
+  "substantive_move_after_primary_completion_lenient": {
+   "overall": 0.13342574274579422,
+   "overall_boot95": [
+    0.08942407501899162,
+    0.18148879899659073
+   ],
+   "by_sponsor": {
+    "Industry": {
+     "estimate": 0.05866776795257993,
+     "boot95": [
+      0.011772144517608161,
+      0.11559799708249457
+     ]
+    },
+    "Academic/NIH": {
+     "estimate": 0.2362609391287484,
+     "boot95": [
+      0.15117675322225085,
+      0.32355313770701827
+     ]
+    }
+   },
+   "industry_minus_academic": {
+    "estimate": -0.17759317117616846,
+    "boot95": [
+     -0.2771465776161761,
+     -0.07768578080806736
+    ],
+    "boot_share_below_zero": 0.9999
+   },
+   "nh_domain": {
+    "Industry": 502,
+    "Academic/NIH": 497
+   },
+   "N_frame": {
+    "Industry": 6744,
+    "Academic/NIH": 4952
+   },
+   "n_cohort": {
+    "Industry": 600,
+    "Academic/NIH": 600
+   }
+  },
+  "substantive_move_after_primary_completion_fallback_any_after_pcd_change": {
+   "overall": 0.1764118902779946,
+   "overall_boot95": [
+    0.1261044597356787,
+    0.22961257755777612
+   ],
+   "by_sponsor": {
+    "Industry": {
+     "estimate": 0.09386842872412789,
+     "boot95": [
+      0.03522504892367906,
+      0.1614788276793668
+     ]
+    },
+    "Academic/NIH": {
+     "estimate": 0.28995660711255483,
+     "boot95": [
+      0.2033295798976951,
+      0.3820398455994064
+     ]
+    }
+   },
+   "industry_minus_academic": {
+    "estimate": -0.19608817838842696,
+    "boot95": [
+     -0.304205883226755,
+     -0.08734756992290833
+    ],
+    "boot_share_below_zero": 0.9998
+   },
+   "nh_domain": {
+    "Industry": 502,
+    "Academic/NIH": 497
+   },
+   "N_frame": {
+    "Industry": 6744,
+    "Academic/NIH": 4952
+   },
+   "n_cohort": {
+    "Industry": 600,
+    "Academic/NIH": 600
+   }
+  },
+  "substantive_move_after_primary_completion_confirmed_transition_only": {
+   "overall": 0.12890509663417515,
+   "overall_boot95": [
+    0.08542859944460657,
+    0.1761525652369549
+   ],
+   "by_sponsor": {
+    "Industry": {
+     "estimate": 0.05866776795257993,
+     "boot95": [
+      0.011772144517608161,
+      0.11559799708249457
+     ]
+    },
+    "Academic/NIH": {
+     "estimate": 0.22552180553198709,
+     "boot95": [
+      0.1415842491918895,
+      0.31295735087589627
+     ]
+    }
+   },
+   "industry_minus_academic": {
+    "estimate": -0.16685403757940714,
+    "boot95": [
+     -0.2654298810801145,
+     -0.06781288039937554
+    ],
+    "boot_share_below_zero": 0.9999
+   },
+   "nh_domain": {
+    "Industry": 502,
+    "Academic/NIH": 497
+   },
+   "N_frame": {
+    "Industry": 6744,
+    "Academic/NIH": 4952
+   },
+   "n_cohort": {
+    "Industry": 600,
+    "Academic/NIH": 600
+   }
+  }
+ },
+ "rated_post_pcd_substantive_counts": {
+  "strict": 26,
+  "lenient": 27,
+  "fallback_any_after_pcd_change": 35,
+  "confirmed_transition_only": 26,
+  "missing_transition_grades": 0
+ },
+ "substantive_subtypes_first_deciding_source": {
+  "added": 16,
+  "timeframe": 15,
+  "wording": 19,
+  "replaced": 15,
+  "promoted": 10,
+  "metric": 19,
+  "demoted": 11,
+  "dropped": 11
+ },
+ "significance_test": {
+  "substantive_move": {
+   "n": 38,
+   "sig": 1,
+   "nonsig": 4,
+   "no_p": 33,
+   "share_sig_among_with_p": {
+    "k": 1,
+    "n": 5,
+    "share": 0.2,
+    "wilson95": [
+     0.03622410863243014,
+     0.6244653702374747
+    ],
+    "clopper_pearson95": [
+     0.0050507633794680575,
+     0.7164179361180895
+    ]
+   },
+   "share_sig_all_trials_no_p_as_nonsig": {
+    "k": 1,
+    "n": 38,
+    "share": 0.02631578947368421,
+    "wilson95": [
+     0.004660587685768783,
+     0.1349487611595213
+    ],
+    "clopper_pearson95": [
+     0.0006660362042023656,
+     0.13809902979242006
+    ]
+   }
+  },
+  "unchanged": {
+   "n": 58,
+   "sig": 0,
+   "nonsig": 3,
+   "no_p": 55,
+   "share_sig_among_with_p": {
+    "k": 0,
+    "n": 3,
+    "share": 0.0,
+    "wilson95": [
+     5.551115123125783e-17,
+     0.5614970317550454
+    ],
+    "clopper_pearson95": [
+     0.0,
+     0.7075982261787134
+    ]
+   },
+   "share_sig_all_trials_no_p_as_nonsig": {
+    "k": 0,
+    "n": 58,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.062117855787202914
+    ],
+    "clopper_pearson95": [
+     0.0,
+     0.06162100890391983
+    ]
+   }
+  },
+  "by_sponsor": {
+   "Industry": {
+    "substantive_move": {
+     "sig": 1,
+     "nonsig": 0,
+     "no_p": 7
+    },
+    "unchanged": {
+     "sig": 0,
+     "nonsig": 2,
+     "no_p": 15
+    }
+   },
+   "Academic/NIH": {
+    "substantive_move": {
+     "sig": 0,
+     "nonsig": 4,
+     "no_p": 26
+    },
+    "unchanged": {
+     "sig": 0,
+     "nonsig": 1,
+     "no_p": 40
+    }
+   }
+  },
+  "difference": {
+   "diff": 0.2,
+   "newcombe95": [
+    -0.38489440009540915,
+    0.6244653702374747
+   ],
+   "fisher_p_two_sided": 1.0
+  },
+  "cmh_by_sponsor": {
+   "pooled_odds_ratio": null,
+   "pooled_or_95": null,
+   "chi2": 0.12500000000000014,
+   "p": 0.7236736098317629,
+   "n_strata": 1,
+   "n_strata_with_both_groups": 2,
+   "continuity_correction": true,
+   "uncorrected_p": 0.157299207050281
+  }
+ }
+}

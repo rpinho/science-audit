@@ -1,0 +1,14 @@
+{
+ "frozen_at_utc": "2026-12-17T17:20:06+00:00",
+ "note": "Hashes of frozen inputs, written before any full study record, PubMed record or registry version history of an eligible trial was downloaded.",
+ "files": {
+  "PROTOCOL_FROZEN.md": "6662aeac98bab0633b1f14b69a31a706b3bc318474e73d85fa371046fc234bfb",
+  "config/study_config.json": "b784475c7999ee57460f6ff56c003f53f27187fd73f8b90cd4a353fedd1a173e",
+  "prompts/ghost_verify_prompt.md": "50ab300253a91443b62cd32b5ca483ede08966fb0ef34063a3d99dc33528e469",
+  "prompts/ghost_adjudicator_prompt.md": "eba45a1d5ee0d83c133ade2a0f72333666723967bef9c17fe9541b66f648f19b",
+  "prompts/goalpost_rater_prompt.md": "7db903d6dbfeb77b87f696c012f9d4f5d19bd777726b23a6feaddbe41cd309f7",
+  "prompts/goalpost_adjudicator_prompt.md": "883d5f6fef1b1b8e83c7f179c5d0bb77d1f1839d180676fab8682baa1c80b3c7",
+  "code/common.py": "f007ff08debc6b6867c2bec43a23c63564e7c1c6a52934780f412dd99da598d8"
+ },
+ "run_records": []
+}
