@@ -1,12 +1,13 @@
 # The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
+[![v2.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25313693.svg)](https://doi.org/10.5281/zenodo.25313693)
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 
 **Repository:** <https://github.com/rpinho/conclusion-impact-pyramid-2026>  
 **Zenodo Concept DOI (all versions):** <https://doi.org/10.5281/zenodo.25312212>  
-**Zenodo v1.0.0 DOI:** <https://doi.org/10.5281/zenodo.25312213>  
+**Zenodo v2.0.0 DOI:** <https://doi.org/10.5281/zenodo.25313693> (v1.0.0: <https://doi.org/10.5281/zenodo.25312213>)  
 **Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))
 
 This is unrefereed open-science work directed by me and executed with AI agents (Claude and Codex), followed by two cross-model blind AI referee audits reported verbatim in [`referee_reports/`](referee_reports/). It is not peer-reviewed. A Tier 3 rating means a verified discrepancy touches the primary evidence for a headline claim; it does not mean the claim is false or that misconduct occurred.
