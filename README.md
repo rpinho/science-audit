@@ -1,6 +1,7 @@
 # The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
+[![v6.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25361836.svg)](https://doi.org/10.5281/zenodo.25361836)
 [![v5.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25349464.svg)](https://doi.org/10.5281/zenodo.25349464)
 [![v4.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25336936.svg)](https://doi.org/10.5281/zenodo.25336936)
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
@@ -22,6 +23,8 @@ I classified confirmed discrepancies across two probability-sampled corpus audit
 ## v6.0.0 Update
 
 Release `v6.0.0` adds [Ghost trials and moved goalposts](ghost_trials_and_goalposts/). In a census of 27,961 completed Phase 2–3 trials, the publication check estimated that 5,373 trials representing 845,311 registered enrollments lacked public results in the sources searched. In the separate archive audit, an estimated 18.6% of prospectively registered trials with complete histories had a substantive primary-outcome change after the trial began. The release includes the frozen protocol, aggregate results, figure and two rounds of AI referee review.
+
+Pinho, R. (2026). *Ghost Trials and Moved Goalposts: Missing Public Results and Primary Outcome Changes in Phase 2–3 Trials* (v6.0.0). Zenodo. [10.5281/zenodo.25361836](https://doi.org/10.5281/zenodo.25361836)
 
 ## v5.0.0 Update
 
