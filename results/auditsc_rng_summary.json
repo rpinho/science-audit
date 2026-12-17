@@ -1,0 +1,914 @@
+{
+  "snapshot_local_date": "2026-12-16",
+  "timezone": "America/New_York",
+  "capture_scope": "Public read-only evidence; evening snapshot; audit conducted by one non-blinded reviewer.",
+  "sources": {
+    "launch": "https://x.com/MarcusBuffett/status/2133238076612739526",
+    "audit_science": "https://audit.science/",
+    "audit_methods": "https://audit.science/methodology",
+    "audit_repo": "https://github.com/marcusbuffett/science-audit",
+    "overview": "https://audit.science/rpc/stats.overview",
+    "default_list": "https://audit.science/rpc/findings.list",
+    "outcome_filter": "https://audit.science/rpc/findings.list?only_outcome_changing=1",
+    "blacklight_post": "https://blacklight.science/posts/papers-report-rng-data/",
+    "blacklight_csv": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+    "elton_post": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "observatory_findings": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+    "observatory_detectors": "https://github.com/The-Metascience-Observatory/metascience-observatory-rng-detector",
+    "observatory_false_positives": "https://metascienceobservatory.org/docs/rng-false-positive-control",
+    "ipd_statement": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "hoijman_recipe": "https://blacklight.science/posts/papers-report-rng-data/recipes/Ns41586-021-03200-3/repro.py"
+  },
+  "snapshot_sha256": {
+    "audit.html": "9712087c5de9be42205abb6b38077f307c814572de153a9824ee8e89d430e78a",
+    "launch.html": "473bed1f53e5c981dbd4b104308850da95a6f8963fd8288c1de3b9c5b9ad0109",
+    "stats.json": "78db1347702ca7b2c54e86857193d9427da78a90161bc3ed270da5b11ad69f05",
+    "default.json": "90f5ce787df4d983c2ae992ce63155066250739bea7550da2846b948720769cf",
+    "outcome.json": "a67cb0110283a9bc146b281ed7c70959452600c10a310b6385bf5bf286dde0b9",
+    "black.csv": "5cf601c19ce5d5e26c4452152bd11cad5befbfeab125f19ab4d2fe4535de6de6",
+    "obs.html": "bddc7bec619a462f855a889cd7f2589eff5b6a615f9f5ef58afd0845968d2d8f"
+  },
+  "audit_science": {
+    "launch_claim": {
+      "findings": 4046,
+      "papers": 273000,
+      "findings_per_100_papers": 1.4820512820512821,
+      "verification": "Public post verified. Launch cohort, finding IDs and novelty ledger not available in captured sources."
+    },
+    "live_snapshot": {
+      "papers": 375954,
+      "stored_findings": 4836,
+      "homepage_bootstrap_stored_findings": 4835,
+      "platform_confirmed_findings": 4224,
+      "platform_confirmed_critical": 436,
+      "platform_confirmed_high": 470,
+      "platform_confirmed_medium_low": 3318,
+      "overview_outcome_labeled_critical_high_findings": 305,
+      "overview_novel_high_critical_papers": 628,
+      "default_public_findings": 766,
+      "outcome_filtered_public_findings": 236,
+      "overview_and_filtered_count_reconciled": false
+    },
+    "sample": {
+      "selection": "Full first page of the explicit Outcome-changing filter, default severity-and-impact order, no replacements.",
+      "page": 1,
+      "n_findings": 20,
+      "n_distinct_papers": 20,
+      "pmc_jats_checked": 20,
+      "crossref_identity_checked": 20,
+      "confirmed_discrepancies": 20,
+      "wholly_refuted_or_misread_core_flags": 0,
+      "unresolved_core_observations": 0,
+      "tier_counts_among_confirmed": {
+        "tier_1": 1,
+        "tier_2": 11,
+        "tier_3": 8
+      },
+      "tier_fractions_among_confirmed": {
+        "tier_1": 0.05,
+        "tier_2": 0.55,
+        "tier_3": 0.4
+      },
+      "platform_marked_novel": 19,
+      "platform_marked_on_pubpeer": 1,
+      "outcome_impact_sensitivity": {
+        "move_4616_and_4130_to_tier_2": {
+          "tier_1": 1,
+          "tier_2": 13,
+          "tier_3": 6
+        },
+        "move_3853_to_tier_3": {
+          "tier_1": 1,
+          "tier_2": 10,
+          "tier_3": 9
+        }
+      },
+      "findings": [
+        {
+          "rank": 1,
+          "id": 3853,
+          "doi": "10.1038/s41467-019-08653-9",
+          "pmcid": "PMC6368552",
+          "paper_title": "Selective electroreduction of carbon dioxide to methanol on copper selenide nanocatalysts",
+          "finding_url": "https://audit.science/finding/3853",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368552/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6368552.1/PMC6368552.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-019-08653-9",
+          "primary_artifacts": [
+            {
+              "name": "41467_2019_8653_MOESM3_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6368552.1/41467_2019_8653_MOESM3_ESM.xlsx",
+              "sha256": "859793a2d0a61731fa25ab95de224ff7e08202add6c680554181008c2f398f1a"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Figs. 2c, 3 and Supplementary Fig. 10",
+          "evidence": "Figure 2 rows 1520–1525 (six products) had 34/36 symmetric triplets. Figure 3 had 31/32 and Supplementary Fig. 10 had 104/108. For the headline methanol result the stored observations are 80.0, 75.19999999999999 and 77.6 with a 2.4 SD.",
+          "impact_assessment": "The file fails to establish independently measured precision for the primary 77.6% figure. The symmetry preserves the point estimate and catalyst ordering, and the available evidence leaves open whether an export reconstructed triplicates from genuine summaries. Borderline Tier 3 if the original run-level data cannot substantiate the headline comparison."
+        },
+        {
+          "rank": 2,
+          "id": 3297,
+          "doi": "10.1038/s41467-019-11978-0",
+          "pmcid": "PMC6728375",
+          "paper_title": "Gut microbiota confers host resistance to obesity by metabolizing dietary polyunsaturated fatty acids.",
+          "finding_url": "https://audit.science/finding/3297",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6728375/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6728375.1/PMC6728375.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-019-11978-0",
+          "primary_artifacts": [
+            {
+              "name": "41467_2019_11978_MOESM4_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6728375.1/41467_2019_11978_MOESM4_ESM.xlsx",
+              "sha256": "7ad217cf28d0407870d5370d95d93c4c537535d3a71e6b53d357cf15d21a53cf"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Fig. 6a–b, HYA dose series",
+          "evidence": "In Figure 6, across rows 15–22 and 138–145, 96/96 derived-looking HYA entries match fixed pairwise averages within the rounding tolerance of 0.0005. At the first dose in each block, treating the first four versus all eight values as inputs yields SE 13.69 versus 7.50 and 17.82 versus 9.07.",
+          "impact_assessment": "The caption reports eight and six cultures from three and two biological replicates, respectively. Pooling or a mixed source table could explain the export. The independent sample count and SE remain unresolved, while the receptor response direction survives."
+        },
+        {
+          "rank": 3,
+          "id": 3267,
+          "doi": "10.1038/s41467-021-23201-0",
+          "pmcid": "PMC8131593",
+          "paper_title": "Perfluoroalkyl substance pollutants activate the innate immune system through the AIM2 inflammasome.",
+          "finding_url": "https://audit.science/finding/3267",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8131593/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8131593.1/PMC8131593.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-021-23201-0",
+          "primary_artifacts": [
+            {
+              "name": "41467_2021_23201_MOESM4_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8131593.1/41467_2021_23201_MOESM4_ESM.xlsx",
+              "sha256": "6210e3a493e535bf205132fd2d504fde9a3f3615028084aa53a439b90e69d9a2"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": true
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Supplementary Fig. 5a–b; main Fig. 5 context",
+          "evidence": "In Sup Fig 5, columns L–O and Q–T, rows 5–7 and 12–14, all 16 cytokine-release groups have an averaged third value within 0.00001; nine match at stored precision. For the first TNF-α dose contrast, the two-sided pooled t-test gives P = .00218 with all entries and .05592 using the first two.",
+          "impact_assessment": "This sensitivity concerns auxiliary cytokines. The primary AIM2, IL-1β and in vivo evidence extends beyond these contrasts. The 2022 correction concerns a different panel (Supplementary Fig. 13b)."
+        },
+        {
+          "rank": 4,
+          "id": 1347,
+          "doi": "10.1038/s41593-020-0679-6",
+          "pmcid": "PMC7611962",
+          "paper_title": "Astrocytes contribute to remote memory formation by modulating hippocampal-cortical communication during learning.",
+          "finding_url": "https://audit.science/finding/1347",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7611962/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7611962.1/PMC7611962.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41593-020-0679-6",
+          "primary_artifacts": [
+            {
+              "name": "EMS117998-supplement-Source_Data_for_main_Figure_2.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7611962.1/EMS117998-supplement-Source_Data_for_main_Figure_2.xlsx",
+              "sha256": "95596ad84900e92883c39ca950a50f8041574f35b0b6c107eeba100c9b64cf4a"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 3,
+          "locus": "Fig. 2g, remote-recall ACC c-Fos",
+          "evidence": "In Remote Fig 2 Extended Data 4 the column labeled ACC is the shared formula F3/3 filled across nine populated cells, with F labeled CA1. Both produce the same one-sided t(7) = 2.6127, P = .017389.",
+          "impact_assessment": "The published workbook fails to provide an independent ACC readout for the claimed downstream recruitment on remote recall. Other projection and behavioral experiments leave the broader memory conclusion open."
+        },
+        {
+          "rank": 5,
+          "id": 3363,
+          "doi": "10.1038/s41467-023-40280-3",
+          "pmcid": "PMC10382535",
+          "paper_title": "Cancer cell-mitochondria hybrid membrane coated Gboxin loaded nanomedicines for glioblastoma treatment",
+          "finding_url": "https://audit.science/finding/3363",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382535/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10382535.1/PMC10382535.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-023-40280-3",
+          "primary_artifacts": [
+            {
+              "name": "41467_2023_40280_MOESM4_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10382535.1/41467_2023_40280_MOESM4_ESM.xlsx",
+              "sha256": "a24a2a1252fbcb3f26834113632f7d285046061dd5e842b15755453af811e6b8"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Fig. 4c, spheroid penetration",
+          "evidence": "Columns G–I and O–Q in rows 6–11 of figure 4c give 12/12 exact third-entry midpoints for the MM-NP and bare-NP groups. The file contains constants and the caption describes three biologically independent samples.",
+          "impact_assessment": "The midpoint preserves the comparator means; it changes the implied precision and sample structure. Mouse accumulation and survival outcomes are separate experiments."
+        },
+        {
+          "rank": 6,
+          "id": 3761,
+          "doi": "10.1038/s41467-023-37459-z",
+          "pmcid": "PMC10067939",
+          "paper_title": "Parabacteroides distasonis ameliorates hepatic fibrosis potentially via modulating intestinal bile acid metabolism and hepatocyte pyroptosis in male mice",
+          "finding_url": "https://audit.science/finding/3761",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10067939/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10067939.1/PMC10067939.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-023-37459-z",
+          "primary_artifacts": [
+            {
+              "name": "41467_2023_37459_MOESM3_ESM.zip",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10067939.1/41467_2023_37459_MOESM3_ESM.zip",
+              "sha256": "70be56ad57d2f138d822f61e68ddf8ade4f67fc595a2b9c403431a2702bd5b32"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Supplementary Fig. 12g and main bile-acid data",
+          "evidence": "All 70 celastrol-group fourth values (five groups across 14 metabolites) match the mean of inputs two and three. In the main Fig 3j tab, headed Fig 3g, bile-acid rows recur with the fifth TAA input equal to the mean of inputs two and three.",
+          "impact_assessment": "The source needs sample IDs and an explanation of aggregation or imputation. Published support also includes distinct experimental lines. The targeted checks establish an uncertainty problem and do not re-estimate the central fibrosis result."
+        },
+        {
+          "rank": 7,
+          "id": 4042,
+          "doi": "10.1038/s41467-025-59532-5",
+          "pmcid": "PMC12095463",
+          "paper_title": "Dermatologist-like explainable AI enhances melanoma diagnosis accuracy: eye-tracking study",
+          "finding_url": "https://audit.science/finding/4042",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12095463/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12095463.1/PMC12095463.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-025-59532-5",
+          "primary_artifacts": [
+            {
+              "name": "41467_2025_59532_MOESM4_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12095463.1/41467_2025_59532_MOESM4_ESM.xlsx",
+              "sha256": "8133e9376a7fd5195e7efef9e08df4c40d52d712e0bf666ae55cfb413ffb7c70"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 3,
+          "locus": "Figs. 3a/3c eye-tracker device subset",
+          "evidence": "In Fig3a rows 355–754, fixation counts correlate with consecutive 400-draw blocks of NumPy RandomState(50) at r = .90763 and .91606. Regressions using participant fixed effects, seed draw and disagreement give R² = .99089 and .99231.",
+          "impact_assessment": "The device-study fixation result cited in the abstract loses independent support from these rows. The separate headline diagnostic-accuracy gain remains outside the finding."
+        },
+        {
+          "rank": 8,
+          "id": 4639,
+          "doi": "10.1038/s41467-019-11002-5",
+          "pmcid": "PMC6610088",
+          "paper_title": "Iron-dependent histone 3 lysine 9 demethylation controls B cell proliferation and humoral immune responses",
+          "finding_url": "https://audit.science/finding/4639",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6610088/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6610088.1/PMC6610088.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-019-11002-5",
+          "primary_artifacts": [
+            {
+              "name": "41467_2019_11002_MOESM4_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6610088.1/41467_2019_11002_MOESM4_ESM.xlsx",
+              "sha256": "291bd29c68bbfeea8beae63549c1fdfe5f7aab72eb7ec6c630f8088ac8328f98"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Supplementary Fig. 1, age-stratified vitamin D",
+          "evidence": "For example, H34:H47 repeats B5:B18 plus a constant −125.754635. A log–log regression with the ≥10 workbook columns gives P = .000852 in all 59 rows and .197339 in the first 32.",
+          "impact_assessment": "This is a secondary vitamin-D association. The exact shifted sequence and sensitivity do not establish which rows are correct or change the principal iron/B-cell claim. Age labels in the figure require a separate audit."
+        },
+        {
+          "rank": 9,
+          "id": 4051,
+          "doi": "10.1038/ncomms13479",
+          "pmcid": "PMC5118546",
+          "paper_title": "The lipid sensor GPR120 promotes brown fat activation and FGF21 release from adipocytes",
+          "finding_url": "https://audit.science/finding/4051",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5118546/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5118546.1/PMC5118546.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/ncomms13479",
+          "primary_artifacts": [
+            {
+              "name": "PMC5118546.1.pdf",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5118546.1/PMC5118546.1.pdf",
+              "sha256": "2c941e64cd1e40b75371d2e476c9c994a98800d9a777e75762ce54637dcb10b0"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 1,
+          "locus": "Figs. 5a and 7a, representative images",
+          "evidence": "Local registration of publisher-PDF pixels matched the EPA field in Fig. 7a to a smaller region of the ITA field in Fig. 5a (high-pass normalized correlation .852 for the registered crop); the conditions differ in the captions.",
+          "impact_assessment": "The evidence establishes an illustrative image-label or assembly discrepancy. Separate gene-expression, temperature and respiratory measurements support the quantitative inference and were outside this image check."
+        },
+        {
+          "rank": 10,
+          "id": 3762,
+          "doi": "10.1038/s43587-024-00612-4",
+          "pmcid": "PMC11186790",
+          "paper_title": "Small extracellular vesicles from young plasma reverse age-related functional declines by improving mitochondrial energy metabolism",
+          "finding_url": "https://audit.science/finding/3762",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11186790/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11186790.1/PMC11186790.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s43587-024-00612-4",
+          "primary_artifacts": [
+            {
+              "name": "43587_2024_612_MOESM5_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11186790.1/43587_2024_612_MOESM5_ESM.xlsx",
+              "sha256": "f3225ac2902164d4e5944d3576c0bb81923ab1950c1473e62f54cb57040e9ef8"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Fig. 2i, organ markers",
+          "evidence": "In Fig2i, 19/21 last entries lie within half a last digit of the preceding two entries' mean. The liver, spleen and kidney young-vesicle versus aged-control contrasts were above .05 after removing the last entry from each group in a two-comparison SciPy Dunnett sensitivity analysis.",
+          "impact_assessment": "Organ-specific marker support weakens. The broader mitochondrial, functional and mechanistic results have separate evidence. Dropping these inputs is a stress test, and the sensitivity is conditional on the selected comparison family."
+        },
+        {
+          "rank": 11,
+          "id": 1162,
+          "doi": "10.1038/s41467-023-37785-2",
+          "pmcid": "PMC10086027",
+          "paper_title": "Hypoimmune anti-CD19 chimeric antigen receptor T cells provide lasting tumor control in fully immunocompetent allogeneic humanized mice.",
+          "finding_url": "https://audit.science/finding/1162",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10086027/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10086027.1/PMC10086027.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-023-37785-2",
+          "primary_artifacts": [
+            {
+              "name": "41467_2023_37785_MOESM3_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10086027.1/41467_2023_37785_MOESM3_ESM.xlsx",
+              "sha256": "b84baf7612787931a2913851e8a0ce629d157f3d551dcb1b78ada5f9ae91a35b"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Fig. 3, daily 3:1 rechallenge",
+          "evidence": "Six direct checks gave exact equality over all 135 time points in each specified comparison. For example, N3:N137 = AJ138:AJ272. The three-way match AJ3:AJ137 = AK138:AK272 = AJ273:AJ407 also holds.",
+          "impact_assessment": "Well IDs and exclusions would clarify the extent of dependence across days and arms. The long-term in vivo clearance and persistence results are separate from this in vitro assay."
+        },
+        {
+          "rank": 12,
+          "id": 4725,
+          "doi": "10.1038/s41467-024-48840-x",
+          "pmcid": "PMC11126687",
+          "paper_title": "Transparent radiative cooling cover window for flexible and foldable electronic displays.",
+          "finding_url": "https://audit.science/finding/4725",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11126687/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11126687.1/PMC11126687.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-024-48840-x",
+          "primary_artifacts": [
+            {
+              "name": "41467_2024_48840_MOESM3_ESM.zip",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11126687.1/41467_2024_48840_MOESM3_ESM.zip",
+              "sha256": "9fbf56497bfcd61b4121a1c90489f321ac5da9a9f812d26230fcac0fd0cd8c35"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 3,
+          "locus": "Fig. 4f, device cooling",
+          "evidence": "B4:B5324 minus C4:C5324 equals 7.1 °C at all 5,321 rows, with 5,305 distinct readings in the bare trace. The source labels both series as temperatures measured under illumination.",
+          "impact_assessment": "The reported 7.1 °C device benefit is built into the two deposited traces from time zero. Independent logs are required to substantiate this central experimental result. Separate material properties need their own assessment."
+        },
+        {
+          "rank": 13,
+          "id": 4130,
+          "doi": "10.1038/s41467-022-33991-6",
+          "pmcid": "PMC9588060",
+          "paper_title": "PD-L1-directed PlGF/VEGF blockade synergizes with chemotherapy by targeting CD141+ cancer-associated fibroblasts in pancreatic cancer",
+          "finding_url": "https://audit.science/finding/4130",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9588060/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9588060.1/PMC9588060.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-022-33991-6",
+          "primary_artifacts": [
+            {
+              "name": "41467_2022_33991_MOESM4_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9588060.1/41467_2022_33991_MOESM4_ESM.xlsx",
+              "sha256": "52375e1afc3e341b16dcc57d6d04f805f361d3ae3a5c8d56ec7829cccf949207"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 3,
+          "locus": "Figs. 1d, 4e and 5c, collagen endpoints",
+          "evidence": "Fig. 5c has 100 workbook observations (98 distinct values) and 62 distinct values also occur in Fig. 1d or Fig. 4e. The captions describe different cohorts and treatment conditions.",
+          "impact_assessment": "These direct collagen quantifications materially support the abstract-level anti-fibrotic/combination result. Field-to-mouse identifiers are needed to determine why values recur. Tumor volumes and cellular-composition results have separate measurements."
+        },
+        {
+          "rank": 14,
+          "id": 3382,
+          "doi": "10.1038/s41467-018-03505-4",
+          "pmcid": "PMC5862886",
+          "paper_title": "A bright organic NIR-II nanofluorophore for three-dimensional imaging into biological tissues",
+          "finding_url": "https://audit.science/finding/3382",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5862886/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5862886.1/PMC5862886.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-018-03505-4",
+          "primary_artifacts": [
+            {
+              "name": "41467_2018_3505_Fig2_HTML.jpg",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5862886.1/41467_2018_3505_Fig2_HTML.jpg",
+              "sha256": "b7b3c4a08205904be0c49909456ca4969c4b6809d9ddcdbfbbf7c602aeba2d0c"
+            },
+            {
+              "name": "41467_2018_3505_Fig3_HTML.jpg",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5862886.1/41467_2018_3505_Fig3_HTML.jpg",
+              "sha256": "8de5d85273038cd829d193795e3aa8b4ebcf03cba4d364e0fe8d604212cac250"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Figs. 2c and 3a, fluorescence images",
+          "evidence": "Registration of two published figure JPGs gave high-pass normalized crop correlation .895, including fine intensity features. The captions assign >1300 nm/20 ms and >1200 nm/5 ms to the two depictions.",
+          "impact_assessment": "This undermines the assignment of a specific acquisition configuration. The paper's separate flow-tracking and 3D confocal demonstrations do not rely on this image pair."
+        },
+        {
+          "rank": 15,
+          "id": 4049,
+          "doi": "10.1038/s41467-024-52565-2",
+          "pmcid": "PMC11437077",
+          "paper_title": "Mechanical force regulates ligand binding and function of PD-1.",
+          "finding_url": "https://audit.science/finding/4049",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11437077/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11437077.1/PMC11437077.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-024-52565-2",
+          "primary_artifacts": [
+            {
+              "name": "41467_2024_52565_MOESM8_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11437077.1/41467_2024_52565_MOESM8_ESM.xlsx",
+              "sha256": "104bac85dab37751b6d7af06619c31a3eef96eb9f22d83a97239bfc1793d12ec"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 3,
+          "locus": "Figs. 2c, 3c–d, 6i and S3b, readouts",
+          "evidence": "The numerical sequence was spot-reproduced in multiple Fig. 2c spans. For example, B20:B59 is 40/40 for round(9000 + 2600 × MATLAB-compatible default normal draws at zero-based 8000–8039), scaled by 0.1083333² to within 0.011 pixel² after inverse conversion. Fig. 6j also repeats 235 numerical cells from Fig. 6i at identical addresses.",
+          "impact_assessment": "Fig. 2c is direct quantitative evidence for the central mechanosensitive inhibitory effect. The platform's full 1,303-match count was outside this spot check. The other mechanical and structural assays require separate evaluation."
+        },
+        {
+          "rank": 16,
+          "id": 3274,
+          "doi": "10.1038/s41467-019-13603-6",
+          "pmcid": "PMC6940392",
+          "paper_title": "B cell-intrinsic epigenetic modulation of antibody responses by dietary fiber-derived short-chain fatty acids.",
+          "finding_url": "https://audit.science/finding/3274",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6940392/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6940392.1/PMC6940392.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-019-13603-6",
+          "primary_artifacts": [
+            {
+              "name": "41467_2019_13603_MOESM3_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6940392.1/41467_2019_13603_MOESM3_ESM.xlsx",
+              "sha256": "826bf2422e72917a53e2172c1733cb6cf75a3e83ef7cbb9e4f3c862e6716a401"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": false,
+            "already_on_pubpeer": true,
+            "pubpeer_url": "https://pubpeer.com/publications/A866A50FA55139B1A83DEC00B544A1",
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Fig. 6d, B-cell transcript ratios",
+          "evidence": "B–D, F–H and J–L in rows 17–19 give 9/9 first-entry midpoints, three of which are constant normalized nil controls. In F17:H17 versus nil, pooled two-sided P = .01718 (or .15166 omitting the midpoint). Paired alternatives give .05921 and .26458.",
+          "impact_assessment": "The six nonconstant treated-group matches are the informative ones. Ratios and unpaired versus paired testing leave the reported stars unresolved. Other expression and cell-phenotype outcomes underpin the broader mechanism. Audit Science marks the paper as already on PubPeer."
+        },
+        {
+          "rank": 17,
+          "id": 4736,
+          "doi": "10.1038/s41467-022-33986-3",
+          "pmcid": "PMC9622911",
+          "paper_title": "Plasma membrane flipping of Syntaxin-2 regulates its inhibitory action on insulin granule exocytosis",
+          "finding_url": "https://audit.science/finding/4736",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9622911/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9622911.1/PMC9622911.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-022-33986-3",
+          "primary_artifacts": [
+            {
+              "name": "41467_2022_33986_MOESM4_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9622911.1/41467_2022_33986_MOESM4_ESM.xlsx",
+              "sha256": "744f3e06050a8d47f7a8c5f13460eb618a7bd597ef50b2e5e141f8fb1663f34a"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 3,
+          "locus": "Figs. 1e–f, insulin-granule fusion",
+          "evidence": "Fig. 1 N6:O20 reproduces 30/30 rounded counts with consecutive MATLAB-compatible default-normal draws (17.4 + 2.2z and 26.13 + 3.7z). Q6:Q17 matches 12/12 with 92.1306 + 15.7z at zero-based draw index 493.",
+          "impact_assessment": "The predocked fusion comparison directly supports a central experimental claim. The Fig. 1f sheet and plot should be reconciled separately, and other secretion and imaging endpoints require their own checks."
+        },
+        {
+          "rank": 18,
+          "id": 3944,
+          "doi": "10.1038/s41467-025-56566-7",
+          "pmcid": "PMC11775347",
+          "paper_title": "Ferromagnetic Fe-TiO2 spin catalysts for enhanced ammonia electrosynthesis",
+          "finding_url": "https://audit.science/finding/3944",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11775347/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11775347.1/PMC11775347.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-025-56566-7",
+          "primary_artifacts": [
+            {
+              "name": "41467_2025_56566_MOESM5_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11775347.1/41467_2025_56566_MOESM5_ESM.xlsx",
+              "sha256": "03d32e3defe922cc9d4d26c635912dc94f96b97ef054fefffd0f316f05c9a57b"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 2,
+          "locus": "Fig. 3e, ammonia yield stability",
+          "evidence": "Fig. 3 W3:W102 matches Python Random(42).uniform(23.7,25.5) to five decimals for 99 cycles and three decimals for the final cycle. The source header assigns this column to efficiency, while its scale corresponds to the figure's ammonia-yield trace.",
+          "impact_assessment": "The stability experiment loses its independent yield series. The primary field-effect comparison of yield and Faradaic efficiency at fixed voltages appears in other panels."
+        },
+        {
+          "rank": 19,
+          "id": 4616,
+          "doi": "10.1038/s41467-024-47283-8",
+          "pmcid": "PMC11069524",
+          "paper_title": "High-density, highly sensitive sensor array of spiky carbon nanospheres for strain field mapping.",
+          "finding_url": "https://audit.science/finding/4616",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11069524/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11069524.1/PMC11069524.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-024-47283-8",
+          "primary_artifacts": [
+            {
+              "name": "41467_2024_47283_MOESM12_ESM.zip",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11069524.1/41467_2024_47283_MOESM12_ESM.zip",
+              "sha256": "6c00b61bd349e607d61a16cd9c84c9fb9973ba543563571b6891b6baf7357b02"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 3,
+          "locus": "Fig. 6a, 10-mm strain map",
+          "evidence": "Of 256 grid entries, 48 are cells governed by Excel RAND formulas (including shared-formula followers) and another 145 are horizontal or vertical neighbor means within half of the fifth decimal.",
+          "impact_assessment": "This particular map is presented as a measurement of a small embedded object through a 10-mm layer and directly supports the paper's advertised mapping performance. A measured-pixel mask and disclosed interpolation would change the interpretation. The other layers and calibration were outside this check. Borderline Tier 3 if the target is array capability averaged across all demonstrations."
+        },
+        {
+          "rank": 20,
+          "id": 3855,
+          "doi": "10.1038/s41467-024-46245-4",
+          "pmcid": "PMC10915158",
+          "paper_title": "Janus microparticles-based targeted and spatially-controlled piezoelectric neural stimulation via low-intensity focused ultrasound",
+          "finding_url": "https://audit.science/finding/3855",
+          "published_article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10915158/",
+          "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10915158.1/PMC10915158.1.xml",
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-024-46245-4",
+          "primary_artifacts": [
+            {
+              "name": "41467_2024_46245_MOESM9_ESM.xlsx",
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10915158.1/41467_2024_46245_MOESM9_ESM.xlsx",
+              "sha256": "07bd2aa08bc42f51aa261dd6a68f0ac83d881593b79e721ea530b6f60b4e15b1"
+            }
+          ],
+          "platform_labels": {
+            "severity": "critical",
+            "verdict": "confirmed",
+            "conclusion_impact": "changes_or_invalidates_outcome",
+            "novel_discovery": true,
+            "already_on_pubpeer": false,
+            "pubpeer_url": null,
+            "paper_has_correction": false
+          },
+          "independent_core_verdict": "confirmed_discrepancy",
+          "tier": 3,
+          "locus": "Figs. 2c, 2d, 2f, 2g and 3g, neuron-level data",
+          "evidence": "Across the five named tabs, full runs of 394/394 entries in 33 columns reproduce to five decimals under one-decimal affine transformations of MT19937 RandomState(5489) uniform draws. The respective tab counts are 60, 84, 128, 42 and 80.",
+          "impact_assessment": "The matches invalidate these series as independent support for primary neuron-level response claims. Other panels remain independently assessable."
+        }
+      ]
+    }
+  },
+  "rng_projects": {
+    "blacklight": {
+      "csv_rows": 500,
+      "distinct_paper_urls": 500,
+      "rows_for_selected_journals": {
+        "Nature Communications": 168,
+        "PLOS One": 47,
+        "Nature": 20
+      },
+      "reported_papers_screened_exceeds": 1000000,
+      "screened_to_listed_upper_bound_per_100000": 50
+    },
+    "observatory": {
+      "launch_public_papers": 380,
+      "launch_overlap_with_blacklight": 147,
+      "launch_union_reported_lists": 733,
+      "live_papers_screened": 7965839,
+      "live_public_papers": 407,
+      "live_published_human_reviewed": 70,
+      "live_overlap_with_initial_blacklight": 169,
+      "live_union_using_reported_overlap": 738,
+      "live_published_per_100000_screened": 5.109317424065438,
+      "overlap_method": "Counts read from project sources. An independent row-level join of the live lists was outside the audit.",
+      "documented_later_nominal_sequence_cutoff": 5.684341886080802e-14,
+      "minimum_sequence_length_under_later_rule": 8
+    },
+    "named_cases": [
+      {
+        "doi": "10.1038/s41467-026-70282-w",
+        "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13096545/",
+        "panel": "5k",
+        "tier": 3,
+        "description": "A mechanistically central time-course segment in the α-MSH arm loses independent measurement support.",
+        "workbook_in_zip": "Source Data/Source_data.xlsx",
+        "sheet": "Fig5k",
+        "matched_cells": [
+          "E8:E38",
+          "F8:F38",
+          "G8:G38"
+        ],
+        "exact_counts_on_inferred_integer_scale": [
+          31,
+          31,
+          31
+        ],
+        "independent_matches": 93,
+        "independently_tested_values": 93,
+        "generator": "NumPy default_rng, PCG64 standard_normal",
+        "seed": 2025,
+        "offsets_zero_based": [
+          6,
+          151,
+          296
+        ],
+        "baselines": [
+          12520,
+          10612,
+          12082
+        ],
+        "transform": "floor(6000 + 300*z) / baseline - 1",
+        "max_absolute_normalized_residual": 4.95665284372393e-08,
+        "user_facing_scope": "Other series and separate experiments were outside the numerical reproduction.",
+        "sha256_source": "6436373b8ac93cde6dfd34c6253d97eb58dc6331b14e90745556b4ea0cd42dd8",
+        "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-70282-w/MediaObjects/41467_2026_70282_MOESM5_ESM.zip"
+      },
+      {
+        "doi": "10.1038/s41586-026-10464-0",
+        "article": "https://www.bakerlab.org/wp-content/uploads/2026/05/s41586-026-10464-0.pdf",
+        "panel": "2d",
+        "tier": 3,
+        "description": "The original size calibration loses quantitative support. The directional size–angle ordering survives the one-block stress test.",
+        "sheet": "Fig2d_cone-angle_size",
+        "matched_cells": [
+          "E169:E318"
+        ],
+        "reference_cells": "E147:E168",
+        "independent_matches": 150,
+        "independently_tested_values": 150,
+        "blacklight_reported_matches": 441,
+        "blacklight_reported_values": 450,
+        "generator": "NumPy RandomState legacy normal",
+        "seed": 42,
+        "offsets_zero_based": [
+          0
+        ],
+        "transform": "rint(mean(E147:E168) + sample_sd(E147:E168) * z)",
+        "reference_mean_nm": 132.45454545454547,
+        "reference_sample_sd_nm": 13.32997793277662,
+        "median_nm_all_10_degree_column": 138.217,
+        "median_nm_10_degree_column_without_match_block": 148.489,
+        "author_remeasurement_micrographs": 67,
+        "author_update_date": "2026-12-14",
+        "author_update_url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "user_facing_scope": "Exact reproduction covers the 10° subset. The full 441/450 claim, fluorescence abnormality and rater-level remeasurement are outside the independent reproduction.",
+        "sha256_source": "f88befdffb707be947d8543a890017d904995e6ed76190ff03d413ad5c6b76cc",
+        "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10464-0/MediaObjects/41586_2026_10464_MOESM6_ESM.xlsx"
+      }
+    ],
+    "additional_elton_tare_check": {
+      "doi": "10.3389/fnume.2026.1784215",
+      "pmcid": "PMC13044050",
+      "table": "Table 1",
+      "tier": 3,
+      "tier_scope": "Traceability of the included-study table and primary-claim support for the abstract-level age meta-regression. Effect on pooled survival unverified.",
+      "matches": 200,
+      "values_tested": 200,
+      "n_rows": 40,
+      "matches_by_column": {
+        "year": 40,
+        "country_region": 40,
+        "tare_sample_size": 40,
+        "mean_age": 40,
+        "male_percentage": 40
+      },
+      "generator": "NumPy RandomState legacy generator in two runs",
+      "seed": 42,
+      "second_run_raw_words_skipped_after_sample_size": 203,
+      "pmc_jats_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13044050.1/PMC13044050.1.xml",
+      "pmc_jats_sha256": "f7b80f43c4b721e37da767b1c5ba18a135f4bbcc8a425af7542c35b711687815",
+      "elton_recipe_url": "https://github.com/Metascience-Observatory-Reproductions/Front-Nucl-Med-2026-PMC13044050-10.1038--fnume.2026.1784215-tare-study-characteristics"
+    },
+    "additional_hoijman_numeric_check": {
+      "doi": "10.1038/s41586-021-03200-3",
+      "panel": "2h",
+      "sheet": "Fig2h",
+      "range": "F3:F80",
+      "matches": 78,
+      "values_tested": 78,
+      "seed": 0,
+      "offset_zero_based": 1158,
+      "scale": 30,
+      "rounded_decimal_places": 4,
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-021-03200-3/MediaObjects/41586_2021_3200_MOESM19_ESM.xlsx",
+      "source_sha256": "ff8e18471343a02d3f23dff7f1588710b63ccf16b968131a5fb2317e1982ecb3",
+      "severity_assessed": false
+    }
+  },
+  "broad_scanner_comparator": {
+    "pipeline": "Metascience Observatory Europe PMC supplementary-file copy-pasted data screen.",
+    "eligible_papers_with_supplementary_data": 534756,
+    "papers_scanned": 246133,
+    "detector_highly_suspicious": 31628,
+    "detector_suspicious": 49056,
+    "subset_ai_screened": 6484,
+    "ai_dismissed": 4677,
+    "ai_dismissed_fraction": 0.7213140037014188,
+    "ai_unclear": 248,
+    "ai_worth_investigating": 1559,
+    "human_review_count": 9,
+    "human_actual_issues": 6,
+    "human_minor_issues": 2,
+    "human_unsure": 0,
+    "human_dismissed": 1,
+    "interpretation": "The rate describes AI dismissal of the screened subset, not validated false-discovery proportions for all flags or all broad scanners."
+  },
+  "analysis_limits": [
+    "Single reviewer, aware of the findings, with a selected 20-paper first page.",
+    "Confirmed status covers the core observable discrepancy. Original raw data, full pipelines, remaining results, and case-specific priority were beyond reproducible public evidence in many cases.",
+    "Notebook and image checks are targeted. Exclusion sensitivity analyses do not identify the true analysis or sample size.",
+    "No estimate of corpus prevalence, recall, project-wide precision, or human agreement was attempted from the convenience sample."
+  ],
+  "access": [
+    "Public Audit Science direct HTTPS and list/overview RPCs returned 200; general web indexer could not open the site.",
+    "Audit Science pipeline RPC returned 503.",
+    "Public X post accessible; interaction prompted sign-in.",
+    "Europe PMC full-text route failed and PMC legacy OA service returned 403. Obtained XML through the public PMC OA S3 distribution.",
+    "One Crossref request returned 429, followed by a successful ordinary read.",
+    "Zenodo API for the optional PLOS sports-science case returned 403; no independent sports-case check is counted."
+  ],
+  "methodology_proposals": [
+    "Publish frozen finding and corpus manifests with stage, novelty, claim, evidence locator, status and selection predicates.",
+    "Estimate stage-specific precision and recall using stratified random reviews, negative controls and labelled known positives, with independent raters and intervals clustered by paper.",
+    "For seed matches, publish exact generator, seed, offset, tolerance, original data hash, plot linkage and correction history."
+  ],
+  "x_reply_drafts": [
+    "@MarcusBuffett Thanks for making the cases inspectable. I reproduced 20/20 core discrepancies on the first outcome-filter page and rated 8 as affecting a primary claim. Could you share a dated list of the 4,046 finding IDs and the novelty and impact rules?",
+    "@BlacklightSci I reproduced 93/93 Shiiba Fig. 5k values and 150/150 in the Baker 10° block. Could the CSV give the seed, draw offset and cell range for each match, plus whether it feeds a figure or test? The microcube update shows why that matters.",
+    "@moreisdifferent The dashboard shows 4,677 of 6,484 copy-paste hits dismissed by AI. Could you share human review of a stratified sample of both AI passes and dismissals, including how often a confirmed issue affects a primary claim?"
+  ]
+}

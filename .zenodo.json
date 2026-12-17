@@ -1,0 +1,43 @@
+{
+  "title": "The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits (2026)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-17",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Pinho, Ricardo",
+      "orcid": "0009-0006-2744-2599"
+    }
+  ],
+  "description": "<p>Cross-study evaluation separating raw automated error flags and cosmetic slips from discrepancies that affect primary scientific conclusions across six datasets, verified by cross-model blind referee reviews.</p><p><strong>Method in one sentence:</strong> Confirmed discrepancies from two probability-sampled corpus audits (clinical trials and <em>Nature</em> Portfolio Excel Source Data) and four public third-party audits or case series were graded under an operational four-tier consequence rubric (Tier 1 cosmetic/display, Tier 2 secondary/control, Tier 3 primary conclusion/endpoint affected, Tier U unassessable), then audited by independent cross-model blind referees.</p><p><strong>Reconciled headline findings:</strong> In unfiltered probability-sampled corpora, verified error rates of 10–21% shrink to roughly 0.5–2.5% affecting primary evidence: clinical trials (<em>N</em> = 15,363 checkable; 27.2% raw flags, 21.2% verified) yielded 0.46%–0.69% Tier 3 depending on one referee-reclassified case; <em>Nature</em> Source Data (<em>N</em> = 994; 31.3% raw flags, 10.02% Horvitz-Thompson verified) yielded 2.53% Tier 3 (95% Wilson CI 1.72%–3.70%) with 0 demonstrated reversals across 82 confirmed papers; Simmons's 100-paper OA ledger (57% raw flagged, 20% verified) held 1–2 Tier 3 papers (+1 unassessable). By contrast, targeted or pre-filtered sleuth sets concentrate primary-evidence hits: 2/4 spot-checked pairs in @melissa, 8–9/20 (40–45%) on Audit Science's Dec 16 page-1 outcome filter, and 3/3 tier-checked named RNG cases from Blacklight/Elton (&lt;0.05% of 1M–8M scanned papers).</p><p><strong>Truthful AI-assistance and privacy disclosure:</strong> Ricardo Pinho directed the study design, rubric freeze, cross-model blind refereeing, and verification standards. AI agents (Claude and Codex) performed the primary tier classifications, independent public ledger/figure/workbook reproductions, and cross-model blind referee reviews; both full referee reports are shipped verbatim. Not peer-reviewed. Zero private cohort identifiers (DOIs, PMCIDs, PMIDs, article titles, workbook filenames, or internal packet IDs) are released.</p>",
+  "keywords": [
+    "open science",
+    "metascience",
+    "scientific integrity",
+    "reproducibility",
+    "conclusion impact",
+    "clinical trials",
+    "source data",
+    "blind referee"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rpinho/conclusion-impact-pyramid-2026",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25309614",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25244664",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Reports, operational rubric, figures, and aggregate JSON summaries are licensed under CC-BY-4.0; software inside code/ is licensed under MIT. Local filesystem paths were scrubbed and zero private cohort identifiers are shipped."
+}

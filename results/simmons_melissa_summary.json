@@ -1,0 +1,722 @@
+{
+ "generated": "2026-12-16",
+ "auditor": "independent re-check, public sources only",
+ "study_1_simmons": {
+  "source": "https://deniabilitylabs.com/paper-audit (Research/008) + /reports/paper-audit/ledger.json; also /psych-audit (Research/009)",
+  "fetch": "clean HTTP 200, no Cloudflare/CAPTCHA; X post itself not viewed (login wall)",
+  "headline_accounting": {
+   "papers_audited": 100,
+   "papers_with_findings": 20,
+   "findings": 29,
+   "paper_rate_pct": 20.0,
+   "findings_per_100_papers": 29,
+   "thirty_percent_matches": "the separate 1,000-paper psychology audit (298/1000 = 29.8%), not the 100-paper audit (20/100 = 20%); 29/100 is a findings count, not a paper rate",
+   "sample": "top-cited OA 2023-2025 in 4 venues; HSSC 61, Frontiers in Psychology 16, Religions 14, Frontiers in Sociology 9 (not balanced; HSSC dominates)",
+   "pipeline": "154 raw flags on 57 papers -> top 30 by severity sent to an adversarial defense pass -> 29 kept, 1 disproved; 124 flags never adjudicated",
+   "category_mix": {
+    "source_misrepresentation": 17,
+    "statistical_decision": 11,
+    "ghost_citation": 1
+   },
+   "base_rates_for_context": [
+    "Nuijten et al. 2016 (10.3758/s13428-015-0664-2): about half of psychology papers with NHST had >=1 inconsistent p, about 1 in 8 a gross one",
+    "Jergas & Baethge 2015 (10.7717/peerj.1364): quotation errors 25.4% overall, 11.9% major (medical journals)"
+   ]
+  },
+  "independent_verification": {
+   "findings_checked": 29,
+   "methods": "verbatim quote in live OA full text (PMC JATS / nature.com / mdpi.com), scipy recomputation, Crossref/arXiv/OpenLibrary metadata",
+   "counts_by_verification": {
+    "HOLDS": 23,
+    "HOLDS_WEAK": 3,
+    "HOLDS_FRAMING_OVERSTATED": 2,
+    "PARTIAL_UNVERIFIED": 1
+   },
+   "false_positives": 0,
+   "precision_note": "28/29 hold as real errors at least in weak form; 1 partially unverifiable (print pagination). 2 are real inconsistencies whose consequence the ledger overstates (#19, #20)."
+  },
+  "tier_counts_by_finding": {
+   "TIER_U_UNASSESSABLE": 1,
+   "TIER_3_PRIMARY_CONCLUSION_AFFECTED": 1,
+   "TIER_1_COSMETIC_OR_CITATION_SLIP": 20,
+   "TIER_2_SECONDARY_RESULT_AFFECTED": 7
+  },
+  "tier_counts_by_paper_max": {
+   "TIER_U_UNASSESSABLE": 1,
+   "TIER_3_PRIMARY_CONCLUSION_AFFECTED": 1,
+   "TIER_1_COSMETIC_OR_CITATION_SLIP": 11,
+   "TIER_2_SECONDARY_RESULT_AFFECTED": 7
+  },
+  "tier_by_category": {
+   "FABRICATED_OR_GHOST_CITATION": {
+    "TIER_1_COSMETIC_OR_CITATION_SLIP": 1
+   },
+   "QUOTE_OR_SOURCE_MISREPRESENTATION": {
+    "TIER_1_COSMETIC_OR_CITATION_SLIP": 17
+   },
+   "STATISTICAL_DECISION_ERROR": {
+    "TIER_U_UNASSESSABLE": 1,
+    "TIER_3_PRIMARY_CONCLUSION_AFFECTED": 1,
+    "TIER_2_SECONDARY_RESULT_AFFECTED": 7,
+    "TIER_1_COSMETIC_OR_CITATION_SLIP": 2
+   }
+  },
+  "findings": [
+   {
+    "rank": 1,
+    "doi": "10.3389/fsoc.2023.1273371",
+    "journal": "Frontiers in Sociology",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 57,
+    "ledger_summary": "Reports chi-square = 0.066 (df = 10) as p = 0.002 when the real p-value is 1.000, then claims RMSEA = 0.370 is lower than the 0.085 threshold (it is 4.35x higher).",
+    "verification": "HOLDS",
+    "methods": "QS",
+    "tier": "TIER_U_UNASSESSABLE",
+    "note": "chi2(10)=0.066 gives p~1.000 not 0.002 (recomputed); RMSEA 0.370 is not < 0.085. The fit block is internally impossible either way, so whether the SEM fits cannot be judged from the paper: if RMSEA 0.370 is real the SEM inference is unsupported (Tier 3); if it is a typo (e.g. 0.037) the slip is cosmetic (Tier 1)."
+   },
+   {
+    "rank": 2,
+    "doi": "10.1057/s41599-025-05817-5",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 87,
+    "ledger_summary": "Marks an SEM path with C.R. = 1.166 as significant at p = 0.043**, when IBM SPSS AMOS gives p = 0.244 (not significant). The adjacent row does the same thing (C.R. = 0.393 reported as p = 0.094* instead of 0.694).",
+    "verification": "HOLDS",
+    "methods": "QS",
+    "tier": "TIER_3_PRIMARY_CONCLUSION_AFFECTED",
+    "note": "C.R.=1.166 -> p=0.244 and C.R.=0.393 -> p=0.694 (recomputed), printed 0.043** and 0.094*. These two SEM paths (corrective/motivational AI feedback -> self-reflection) are the first headline result in the abstract. The quantile-regression robustness table (Table 6) prints no SEs, shows CAIF ~0 at the median, and uses an inverted star legend, so it cannot rescue the claim as printed."
+   },
+   {
+    "rank": 3,
+    "doi": "10.3389/fpsyg.2024.1455015",
+    "journal": "Frontiers in Psychology",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 180,
+    "ledger_summary": "Cites an electric-vehicle charging station paper for fMRI stress-and-creativity brain scans, and an Atari 2600 reinforcement-learning paper for a 25% drop in human divergent thinking.",
+    "verification": "HOLDS",
+    "methods": "QC",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Crossref: 10.1016/j.segan.2024.101292 is an EV charging-station layout paper; arXiv 2402.05439 is an RL temporally-extended-actions paper. Literature-review citations; the paper's own survey/SEM results are not touched."
+   },
+   {
+    "rank": 4,
+    "doi": "10.3389/fpsyg.2024.1455015",
+    "journal": "Frontiers in Psychology",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 180,
+    "ledger_summary": "Claims Giancola et al. (2022) studied 180 architecture students using AI design tools (it studied 63 young adults on emotional intelligence) and cites a study of 203 gym-goers on exercise dependence for anxiety and creativity under stress.",
+    "verification": "HOLDS",
+    "methods": "QC",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Crossref: Giancola 2022 = trait EI/divergent-thinking study; Wagan 2021 = exercise dependence. The specific figures attributed to them (180 architecture students, +35%) are not in those sources. Literature review only."
+   },
+   {
+    "rank": 5,
+    "doi": "10.3389/fpsyg.2023.1164288",
+    "journal": "Frontiers in Psychology",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 193,
+    "ledger_summary": "Reports a statistically significant direct path (gamma = 0.259, p = 0.038, even starred as significant in Figure 1) and then declares in the prose that there was no direct association.",
+    "verification": "HOLDS",
+    "methods": "Q",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "note": "Text says no direct association while printing gamma1'=.259, p=.038. Affects the direct-path interpretation; the mediation finding the paper is built on is intact."
+   },
+   {
+    "rank": 6,
+    "doi": "10.1057/s41599-023-01914-5",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 254,
+    "ledger_summary": "Table 12 shows a paired t-test of T = -12.251 (df = 33, Sig = <0.01, exact p = 7.97e-14) for the control group, yet the Results prose right beside it declares p > 0.05 and no significant effect.",
+    "verification": "HOLDS",
+    "methods": "QS",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "note": "Table 12 control-group paired t(33)=-12.251 (p=8e-14) vs prose \"more significant than 0.05 ... did not significantly affect\". Secondary claim about the control arm; but the PBL-superiority inference leans on within-group contrasts, so the error weakens (does not by itself reverse) the main comparison."
+   },
+   {
+    "rank": 7,
+    "doi": "10.1057/s41599-023-02132-9",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 54,
+    "ledger_summary": "Two consecutive sentences state opposite directions for male stereotypes, and both the prose and Figure 3 stamp p = 0.003 (**) onto a comparison whose real p-value is 0.414.",
+    "verification": "HOLDS",
+    "methods": "QS",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "note": "Back-to-back sentences give opposite directions; recomputed p=0.41 if +/- are SEs (supported by SE ratio^2 = n ratio). One gender sub-comparison; the stereotype-consistency effect (main thesis) is untouched."
+   },
+   {
+    "rank": 8,
+    "doi": "10.3389/fpsyg.2023.1255594",
+    "journal": "Frontiers in Psychology",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 502,
+    "ledger_summary": "Claims a significant vocabulary interaction (B = 0.41, SE = 0.29, p = 0.046) when z = 1.414 gives p = 0.157 two-tailed (0.079 one-tailed). Across Table 3, 17 of 25 cells fail rounding bounds.",
+    "verification": "HOLDS",
+    "methods": "QS",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "note": "B=0.41, SE=0.29 -> z=1.41, p=0.157 two-tailed / 0.079 one-tailed vs printed 0.046. Pretest x course moderation is a secondary claim; widespread Table 3 inconsistency lowers confidence in the table as a whole."
+   },
+   {
+    "rank": 9,
+    "doi": "10.1057/s41599-024-04109-8",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 64,
+    "ledger_summary": "Calls a control-group vocabulary effect (F(2, 86) = 4.82, eta-squared = 0.10) a non-significant 'marginal trend' at p = 0.056; the actual p-value is 0.010 (and stays under 0.034 under every sphericity correction).",
+    "verification": "HOLDS",
+    "methods": "QS",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "note": "F(2,86)=4.82 -> p=0.010, printed 0.056 \"marginal\". The paper uses control-arm non-significance to argue \"distinctive benefits\"; the right test is group x time. Two neighbouring cells (fluency F=2.85 -> p=0.063 printed 0.141; accuracy F=2.16 -> 0.122 printed 0.134) are also off but do not cross 0.05."
+   },
+   {
+    "rank": 10,
+    "doi": "10.1057/s41599-025-04447-1",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 43,
+    "ledger_summary": "Abstract and Conclusions claim river systems, population density, and cultural history all significantly drive both outcomes, contradicting Table 6 where River is non-significant for both (p = 0.148, p = 0.517) and rankings are inverted.",
+    "verification": "HOLDS",
+    "methods": "Q",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "note": "Table 6 River q-statistic p=0.148/0.517 yet abstract lists river systems as significant. Abstract overstatement of one factor; the main geodetector ranking stands."
+   },
+   {
+    "rank": 11,
+    "doi": "10.3389/fsoc.2023.1304093",
+    "journal": "Frontiers in Sociology",
+    "category": "FABRICATED_OR_GHOST_CITATION",
+    "cited_by": 196,
+    "ledger_summary": "Cites 'Brown, M., and Smith, J. (2015)' in Journal of Adolescent Research Vol. 30, pp. 245-274. Crossref and OpenAlex show no such article, title, authors, or page span exists.",
+    "verification": "HOLDS",
+    "methods": "QC",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Crossref lists all 36 items in J. Adolesc. Res. vol. 30; none matches Brown & Smith (2015) or pp. 245-274 (issue 2 has 244-267 \"Coping With Confinement\"). A non-existent reference in a background sentence."
+   },
+   {
+    "rank": 12,
+    "doi": "10.3389/fpsyg.2023.1181712",
+    "journal": "Frontiers in Psychology",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 651,
+    "ledger_summary": "Attributes the 89% homework / 53% papers / 48% exams college ChatGPT survey (actually a Study.com poll) to Robert McGee's SSRN paper testing political bias using 80 Irish limericks.",
+    "verification": "HOLDS",
+    "methods": "QC",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Crossref: 10.2139/ssrn.4359405 = McGee \"Is Chat GPT biased against conservatives?\". Survey percentages attributed to it. Review/background claim. (Study.com origin of the numbers not independently re-checked.)"
+   },
+   {
+    "rank": 13,
+    "doi": "10.3389/fpsyg.2023.1181712",
+    "journal": "Frontiers in Psychology",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 651,
+    "ledger_summary": "Cites Anthropic's Constitutional AI paper (Bai et al., 2022) as proof that AI detected experimental data reliability and helped researchers write and publish academic papers.",
+    "verification": "HOLDS",
+    "methods": "Q",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Reference entry (Bai, Kadavath, Kundu, Askell, Kernion, Jones 2022) is the Constitutional AI paper; cited for AI checking experimental data and helping publish papers. Background claim."
+   },
+   {
+    "rank": 14,
+    "doi": "10.3389/fsoc.2023.1273371",
+    "journal": "Frontiers in Sociology",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 57,
+    "ledger_summary": "Cites a Signa Vitae medical article on Morocco's COVID-19 vaccination campaign as its source for how many Arabic and English newspapers operate in the UAE.",
+    "verification": "HOLDS",
+    "methods": "QC",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Crossref: 10.22514/sv.2021.080 = COVID-19 vaccination in Morocco (Signa Vitae), cited for UAE newspaper counts. Background."
+   },
+   {
+    "rank": 15,
+    "doi": "10.1057/s41599-024-02806-y",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 57,
+    "ledger_summary": "Inverts John Searle's famous 1980 Chinese Room paper, claiming Searle argued thinking comes only from a non-physical soul rather than material brain processes (the exact opposite of his text).",
+    "verification": "HOLDS",
+    "methods": "QK",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Paper attributes to Searle (1980) a soul-based, non-material view of thinking; \"Minds, brains, and programs\" argues intentionality is a causal product of brains (biological naturalism). A mischaracterised premise in a conceptual legal essay; its legal-personhood argument does not depend on Searle."
+   },
+   {
+    "rank": 16,
+    "doi": "10.3390/rel15030290",
+    "journal": "Religions",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 148,
+    "ledger_summary": "Cites a legal paper on whether weak or strong AI can own property or hold legal personhood to support a claim about AI misinterpreting religious texts and lacking scholars' cultural context.",
+    "verification": "HOLDS_WEAK",
+    "methods": "Q",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Brown (2020) on AI property/legal personhood cited for AI lacking cultural context in religious interpretation. A loose/tangential citation; \"misrepresentation\" is a strong label for it."
+   },
+   {
+    "rank": 17,
+    "doi": "10.3390/rel15030290",
+    "journal": "Religions",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 148,
+    "ledger_summary": "Cites an NIH biomedical AI health-equity listening session (PLOS Digital Health) for the claim that 24/7 AI virtual companions expand global religious outreach and spiritual guidance.",
+    "verification": "HOLDS_WEAK",
+    "methods": "Q",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Vishwanatha et al. 2023 (AIM-AHEAD health-equity listening sessions) cited for virtual spiritual companions expanding outreach. Tangential support rather than inversion."
+   },
+   {
+    "rank": 18,
+    "doi": "10.3389/fpsyg.2024.1455015",
+    "journal": "Frontiers in Psychology",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 180,
+    "ledger_summary": "Cites a Nature Climate Change paper on Arctic soil methane sinks and permafrost respiration to back a claim about ChatGPT, Midjourney, Stable Diffusion, and DALL-E boosting creative cognition.",
+    "verification": "HOLDS",
+    "methods": "QC",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Crossref: 10.1038/s41558-023-01785-3 = Arctic soil methane sink (Nature Climate Change), cited for generative AI enhancing creative cognition. Background."
+   },
+   {
+    "rank": 19,
+    "doi": "10.3389/fpsyg.2023.1298361",
+    "journal": "Frontiers in Psychology",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 240,
+    "ledger_summary": "Table 3 prints SFVA beta = -0.14, SE = 0.32 as p < 0.001 (true two-tailed p = 0.662) and Gender beta = 0.20, SE = 0.06 as p = 0.74 (true p = 0.0009), flipping significance in both directions.",
+    "verification": "HOLDS_FRAMING_OVERSTATED",
+    "methods": "QS",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Table 3 is internally inconsistent, but every other SE in the standardized model is 0.03-0.06; SFVA SE=0.32 is almost certainly a typo for 0.03 (then p<1e-5, matching the printed p<.001 and the prose). The same effect is independently significant in Table 2 (beta=-0.23, SE=.03). Gender is a covariate. A table-typesetting slip, not a two-way significance flip of the main result."
+   },
+   {
+    "rank": 20,
+    "doi": "10.1057/s41599-024-04064-4",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 54,
+    "ledger_summary": "Table 8 reports beta = 0.103, SE = 0.026, t = 1.848, p = 0.035 for birdsong moderating restorativeness. The ratio is 3.962, not 1.848, and t = 1.848 gives two-tailed p = 0.065 (not significant).",
+    "verification": "HOLDS_FRAMING_OVERSTATED",
+    "methods": "QS",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "beta/SE = 0.103/0.026 = 3.96 (p~7e-5), so beta, SE and printed p=0.035 all say \"significant\"; only the printed t=1.848 disagrees. The ledger reads the t as correct and the effect as non-significant; the more parsimonious reading is a mistyped t. Conclusion direction likely unaffected."
+   },
+   {
+    "rank": 21,
+    "doi": "10.3390/rel16080999",
+    "journal": "Religions",
+    "category": "STATISTICAL_DECISION_ERROR",
+    "cited_by": 27,
+    "ledger_summary": "Table 7 prints Spearman rho = 0.146 with p = 0.024 (copied from the row above) instead of the true two-tailed p = 0.093, causing the text to claim 12 significant areas instead of 11.",
+    "verification": "HOLDS",
+    "methods": "QS",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "note": "rho=0.146, n=133 -> p=0.094 (recomputed) vs printed 0.024; one of 12 \"significant areas\" becomes 11. Minor secondary count."
+   },
+   {
+    "rank": 22,
+    "doi": "10.1057/s41599-023-01662-6",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 227,
+    "ledger_summary": "Cites an environmental impact assessment of highway construction in Khyber Pakhtunkhwa, Pakistan (Khwaja et al., 2018) for a finding on employee extrinsic motivation.",
+    "verification": "HOLDS",
+    "methods": "Q",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Reference: Khwaja et al. 2018 = preliminary EIA of CPEC road construction, cited for employee extrinsic motivation. Discussion citation."
+   },
+   {
+    "rank": 23,
+    "doi": "10.1057/s41599-023-01662-6",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 227,
+    "ledger_summary": "Cites a clinical child psychology study of maltreated preschoolers (Toth et al., 2000) for the claim that school administrators must make teachers feel motivated and valuable.",
+    "verification": "HOLDS",
+    "methods": "Q",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Reference: Toth et al. 2000 = narratives of maltreated preschoolers, cited for administrators motivating teachers. Background."
+   },
+   {
+    "rank": 24,
+    "doi": "10.1057/s41599-023-01662-6",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 227,
+    "ledger_summary": "Cites a Journal of Contemporary China study of Chinese corporate social responsibility in East Africa (Tan Mullins, 2020) for measuring job promotion, rotation, enrichment, and job security.",
+    "verification": "HOLDS",
+    "methods": "QC",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Crossref: Tan-Mullins = Chinese CSR in East Africa (J. Contemp. China), cited for job promotion/rotation measures. Background."
+   },
+   {
+    "rank": 25,
+    "doi": "10.1057/s41599-023-02367-6",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 51,
+    "ledger_summary": "States twice (in prose and in Figure 1's caption) that CDC Director Robert Redfield admitted flu cases were misdiagnosed as COVID-19, directly underneath a screenshot of the tweet saying the reverse.",
+    "verification": "HOLDS",
+    "methods": "QK",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Paper says Redfield conceded flu cases may have been misdiagnosed as COVID-19; his March 2020 House testimony said the reverse (some deaths attributed to influenza were later found to be COVID-19). A factual slip in background and caption; the discourse-analysis thesis is unaffected."
+   },
+   {
+    "rank": 26,
+    "doi": "10.3390/rel15030290",
+    "journal": "Religions",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 148,
+    "ledger_summary": "Cites a digital-health review of medical chatbots for diabetes, heart failure, and COVID triage (Dingler et al., 2021) for the claim that AI can replicate spiritual leaders.",
+    "verification": "HOLDS_WEAK",
+    "methods": "Q",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Dingler et al. 2021 (conversational agents in digital health) cited for AI replicating spiritual-leader interactions: an analogical stretch rather than a reversal."
+   },
+   {
+    "rank": 27,
+    "doi": "10.3390/rel15111383",
+    "journal": "Religions",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 24,
+    "ledger_summary": "Quotes Al-Ghazali's Deliverance from Error while citing page 67 of a different book (The Incoherence of the Philosophers, where the quote does not appear) and page 10 of a 1980 translation that does not start until page 61.",
+    "verification": "PARTIAL_UNVERIFIED",
+    "methods": "Q",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Reference list confirms Ghazali 2000 = The Incoherence of the Philosophers while the quote is from al-Munqidh. The 1980 translation's pagination could not be checked without the print edition, and the 2000 cite may be a parallel-text pointer. Page-reference slip at most."
+   },
+   {
+    "rank": 28,
+    "doi": "10.1057/s41599-024-03251-7",
+    "journal": "Humanities and Social Sciences Communications",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 47,
+    "ledger_summary": "In a study grouping poems by dynasty, places Northern Song poet Xie Bi (950-1012 CE) inside the Ming Dynasty table while calling him a Tang Dynasty poet in the paragraph beside it.",
+    "verification": "HOLDS",
+    "methods": "QK",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Xie Bi (950-1012) is Northern Song; text calls him Tang. A historical attribution slip in a soundscape study; Ming-table placement not re-checked."
+   },
+   {
+    "rank": 29,
+    "doi": "10.3390/rel15111383",
+    "journal": "Religions",
+    "category": "QUOTE_OR_SOURCE_MISREPRESENTATION",
+    "cited_by": 24,
+    "ledger_summary": "Cites 'Rahman 1958, p. 302' for Fazlur Rahman's Prophecy in Islam. Every English edition of the book is 118 to 128 pages long, so page 302 does not exist.",
+    "verification": "HOLDS",
+    "methods": "QC",
+    "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+    "note": "Open Library: Prophecy in Islam editions run 118-120 pp (median), so p. 302 cannot exist. Page-number slip."
+   }
+  ],
+  "psych_1000_audit_spot_check": {
+   "papers": 1000,
+   "papers_flagged": 298,
+   "findings": 301,
+   "category_mix": {
+    "internal_data_or_N_contradiction": 151,
+    "statistical_decision": 119,
+    "source_misrepresentation": 9,
+    "stat_reporting": 9,
+    "retracted_citation": 5,
+    "ghost_citation": 4,
+    "wrong_doi": 4
+   },
+   "sample_size": 7,
+   "sample_hold": 7,
+   "sample_tiers": {
+    "TIER_2_SECONDARY_RESULT_AFFECTED": 4,
+    "TIER_U_UNASSESSABLE": 1,
+    "TIER_1_COSMETIC_OR_CITATION_SLIP": 2
+   },
+   "sample": [
+    {
+     "rank": 1,
+     "doi": "10.3389/fpsyg.2024.1279872",
+     "verification": "HOLDS",
+     "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+     "note": "27 chi-square tests computed on column percentages instead of counts (N~95k); non-significance claims unreliable, though the prevalence differences are small in absolute terms."
+    },
+    {
+     "rank": 5,
+     "doi": "10.1192/j.eurpsy.2025.29",
+     "verification": "HOLDS",
+     "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+     "note": "Table 1 rows \"Family suicide history\" and \"Bullied\" print identical counts 14(26)/4(9) with different chi2/p; also other chi2/p pairs in the table disagree. Most consistent with a copied counts cell rather than the same data analysed twice; bullying is a secondary abstract claim (main thesis: insomnia/depression)."
+    },
+    {
+     "rank": 7,
+     "doi": "10.3389/fpsyg.2025.1636707",
+     "verification": "HOLDS",
+     "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+     "note": "Interaction b=0.031, SE=0.027, CI spans 0, yet Sig.=0.045 supports H6c; one sub-hypothesis."
+    },
+    {
+     "rank": 8,
+     "doi": "10.3389/fpsyg.2024.1469746",
+     "verification": "HOLDS",
+     "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+     "note": "Abstract/Discussion claim two significant paths that Table 6 rejects."
+    },
+    {
+     "rank": 119,
+     "doi": "10.1371/journal.pone.0291325",
+     "verification": "HOLDS",
+     "tier": "TIER_U_UNASSESSABLE",
+     "note": "5/6 mediation estimates lie outside their own bootstrap CIs; SE-based z for each path still >2, so most likely a CI display slip, but the primary mediation table cannot be read as printed."
+    },
+    {
+     "rank": 154,
+     "doi": "10.3390/ijerph21050596",
+     "verification": "HOLDS",
+     "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+     "note": "r=0.10 at N=201 starred *** (p=0.158); descriptive correlation matrix."
+    },
+    {
+     "rank": 271,
+     "doi": "10.3390/ijerph20032752",
+     "verification": "HOLDS",
+     "tier": "TIER_1_COSMETIC_OR_CITATION_SLIP",
+     "note": "Table 1: 303 girls + 257 boys = 560 (102%) vs stated N=550; descriptive slip."
+    }
+   ]
+  }
+ },
+ "study_2_melissa": {
+  "source": "https://rtrd.dev/duped/alz/",
+  "fetch": "clean HTTP 200; figures from PMC open-access bucket",
+  "headline_accounting": {
+   "cases": 12,
+   "image_pairs": 12,
+   "papers": 12,
+   "within_paper_cases": 4,
+   "cross_paper_cases": 4,
+   "blot_pairs": 7,
+   "microscopy_pairs": 5,
+   "denominator": "not stated (a case series, not a prevalence estimate)",
+   "cost_claim": "~$1.08 / 1h11m for the first batch of 4 cases (self-reported, not checkable)"
+  },
+  "independent_verification": {
+   "pairs_checked": 12,
+   "verdict_counts": {
+    "CONFIRMED": 12,
+    "LIKELY": 0,
+    "NOT_CONFIRMED": 0,
+    "UNASSESSABLE": 0
+   },
+   "extra": "J Adv Res Fig 4D p-GSK-3b = Fig 4A BACE-1 rotated 180 deg also CONFIRMED; Oct 2026 corrigendum (PMC13839435) exists, fixes only 4D beta-actin; NEP and 4D/4A overlaps persist",
+   "description_accuracy": "accurate on panels/labels; minor: 3_1 role slightly overstated (total IkB, endpoint is p-IkB/GAPDH); 2_2 dated 2022 (online 2021); unreported vertical stretch in 3_1 and 2_2; r reported without unrelated-strip baselines (raw r for unrelated blots ~0.8-0.9)",
+   "not_checked": "PubPeer and Retraction Watch status (not queried); correction status from Crossref/Europe PMC/PMC only"
+  },
+  "tier_counts_by_pair": {
+   "TIER_2_SECONDARY_RESULT_AFFECTED": 12
+  },
+  "tier_counts_by_case": {
+   "TIER_2_SECONDARY_RESULT_AFFECTED": 12
+  },
+  "pairs": [
+   {
+    "pair_id": "t_0",
+    "case": "2026.12.15.alz.001",
+    "pmcids": [
+     "PMC3790825"
+    ],
+    "figure": "Fig 5, NeuN row: Fas block 'Saline' vs FasL block 'AD (day 14)'",
+    "verdict": "CONFIRMED",
+    "role": "Representative double-immunofluorescence images (NeuN = neuronal marker channel) for the qualitative co-localization statement 'Fas co-localizes mainly with NeuN, FasL mainly with RORgamma'. Fig 5 has no quantification of its own; Fas/FasL expression levels come from separate gene/protein data.",
+    "conclusion_dependence": "Low-to-moderate: the main Th17 conclusion rests on several other experiments; this panel illustrates the cell-type co-localization claim, which is supported only qualitatively by Fig 5.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.976
+   },
+   {
+    "pair_id": "g_0",
+    "case": "2026.12.15.alz.002",
+    "pmcids": [
+     "PMC10003411"
+    ],
+    "figure": "Fig 2A IBA1 IHC, panel d (5-month Tg) vs panel f (7-month Tg)",
+    "verdict": "CONFIRMED",
+    "role": "Representative IHC images of the age time-course (2-8 months) of IBA1+ microglia; counts are quantified separately in Fig 2C (n=5 mice/group).",
+    "conclusion_dependence": "Low: Fig 2 is baseline characterisation of the model; the paper's main claim (BG45 / class I HDAC inhibition reduces microglial inflammation) rests on later figures. The quantification in 2C is not derived from the displayed photo alone.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.891
+   },
+   {
+    "pair_id": "q_0",
+    "case": "2026.12.15.alz.003 (1/4)",
+    "pmcids": [
+     "PMC2453232"
+    ],
+    "figure": "Fig 6B hippocampus SOD vs Fig 6B hippocampus tubulin",
+    "verdict": "CONFIRMED",
+    "role": "Representative western blots validating iTRAQ proteomics (Fig 6A cortex, 6B hippocampus); per-protein WB ratios are used in Fig 6C/D (iTRAQ/WB ratio ~1).",
+    "conclusion_dependence": "Moderate for the validation claim (WB agreement with iTRAQ for the affected proteins); low for the paper's primary iTRAQ dataset, which does not depend on the blots.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.97
+   },
+   {
+    "pair_id": "q_1",
+    "case": "2026.12.15.alz.003 (2/4)",
+    "pmcids": [
+     "PMC2453232"
+    ],
+    "figure": "Fig 6B hippocampus SOD vs Fig 6B hippocampus syntaxin",
+    "verdict": "CONFIRMED",
+    "role": "Representative western blots validating iTRAQ proteomics (Fig 6A cortex, 6B hippocampus); per-protein WB ratios are used in Fig 6C/D (iTRAQ/WB ratio ~1).",
+    "conclusion_dependence": "Moderate for the validation claim (WB agreement with iTRAQ for the affected proteins); low for the paper's primary iTRAQ dataset, which does not depend on the blots.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.964
+   },
+   {
+    "pair_id": "q_2",
+    "case": "2026.12.15.alz.003 (3/4)",
+    "pmcids": [
+     "PMC2453232"
+    ],
+    "figure": "Fig 6A cortex G-alpha-o vs Fig 6B hippocampus parvalbumin",
+    "verdict": "CONFIRMED",
+    "role": "Representative western blots validating iTRAQ proteomics (Fig 6A cortex, 6B hippocampus); per-protein WB ratios are used in Fig 6C/D (iTRAQ/WB ratio ~1).",
+    "conclusion_dependence": "Moderate for the validation claim (WB agreement with iTRAQ for the affected proteins); low for the paper's primary iTRAQ dataset, which does not depend on the blots.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.99
+   },
+   {
+    "pair_id": "q_3",
+    "case": "2026.12.15.alz.003 (4/4)",
+    "pmcids": [
+     "PMC2453232"
+    ],
+    "figure": "Fig 6A cortex SOD vs Fig 6A cortex syntaxin",
+    "verdict": "CONFIRMED",
+    "role": "Representative western blots validating iTRAQ proteomics (Fig 6A cortex, 6B hippocampus); per-protein WB ratios are used in Fig 6C/D (iTRAQ/WB ratio ~1).",
+    "conclusion_dependence": "Moderate for the validation claim (WB agreement with iTRAQ for the affected proteins); low for the paper's primary iTRAQ dataset, which does not depend on the blots.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.995
+   },
+   {
+    "pair_id": "f_0",
+    "case": "2026.12.15.alz.004",
+    "pmcids": [
+     "PMC6545540"
+    ],
+    "figure": "Fig 9A beta-actin vs Fig 9C beta-actin (Drosophila head lysates, LIF 0/500/1500 ng/ml)",
+    "verdict": "CONFIRMED",
+    "role": "Loading control (beta-actin) for the LIF blot (9A, shows LIF reaches fly brain) and for the LC3II blot (9C, autophagy marker reduced by LIF); both are reported with *P<.05.",
+    "conclusion_dependence": "Low-to-moderate: Fig 9 is the in vivo Drosophila confirmation of cell-culture findings (Figs 1-8); the normalisation of 9A/9C depends on this strip, but the paper's mechanistic conclusions rest mainly on HT-22 and primary-cell data.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.994
+   },
+   {
+    "pair_id": "1_0",
+    "case": "2026.12.14.alz.001 (1/2)",
+    "pmcids": [
+     "PMC6095209",
+     "PMC12102137"
+    ],
+    "figure": "2018 Cereb Cortex Fig 3a (Case 33, 77 y m, NFT II, prefrontal cortex, 200 um) vs 2025 Acta Neuropathol Fig 4c (female 52 y, NFT I, entorhinal pre-alpha, 100 um)",
+    "verdict": "CONFIRMED",
+    "role": "Representative AT8 tau immunohistochemistry photomicrographs. 2018: illustrate 'Group 2' neocortical pyramidal cells (phase 2 of the proposed sequence). 2025: illustrate early entorhinal pre-alpha cell involvement (Fig 4c distal dendrites, 4d proximal dendrites). Purely qualitative; no quantification derived from them.",
+    "conclusion_dependence": "Low-to-moderate: both papers are descriptive neuroanatomy and use the photos as exemplars of a proposed stage; the 2025 photos are captioned as entorhinal region whereas the 2018 captions give prefrontal cortex and inferior temporal gyrus, so the illustration of the entorhinal sequence is what is affected, not a quantitative result.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.828
+   },
+   {
+    "pair_id": "1_1",
+    "case": "2026.12.14.alz.001 (2/2)",
+    "pmcids": [
+     "PMC6095209",
+     "PMC12102137"
+    ],
+    "figure": "2018 Cereb Cortex Fig 3b (Case 3, 52 y f, NFT I, inferior temporal gyrus, 100 um) vs 2025 Acta Neuropathol Fig 4d (male 77 y, NFT II, entorhinal pre-alpha, 100 um)",
+    "verdict": "CONFIRMED",
+    "role": "Representative AT8 tau immunohistochemistry photomicrographs. 2018: illustrate 'Group 2' neocortical pyramidal cells (phase 2 of the proposed sequence). 2025: illustrate early entorhinal pre-alpha cell involvement (Fig 4c distal dendrites, 4d proximal dendrites). Purely qualitative; no quantification derived from them.",
+    "conclusion_dependence": "Low-to-moderate: both papers are descriptive neuroanatomy and use the photos as exemplars of a proposed stage; the 2025 photos are captioned as entorhinal region whereas the 2018 captions give prefrontal cortex and inferior temporal gyrus, so the illustration of the entorhinal sequence is what is affected, not a quantitative result.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.843
+   },
+   {
+    "pair_id": "5_0",
+    "case": "2026.12.14.alz.002",
+    "pmcids": [
+     "PMC5342482",
+     "PMC6255868"
+    ],
+    "figure": "2016 Oncotarget Fig 3A, 3xTg/Treg row, CA1 column vs 2018 Sci Rep Fig 5a, 3xTg/Abeta (vaccinated) column, top row (hippocampal CA1)",
+    "verdict": "CONFIRMED",
+    "role": "Representative anti-Abeta IHC images. 2016: Treg-treated 3xTg (the group showing reduced Abeta; quantified in Fig 3C-E). 2018: Abeta-vaccinated 3xTg CA1 (comparator group for bvPLA2 add-on; quantified in Fig 5b).",
+    "conclusion_dependence": "Low-to-moderate: both papers quantify Abeta burden separately (bar charts, n per group); the photos are representative, but they are the visual evidence for a treatment-group effect in each paper.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.981
+   },
+   {
+    "pair_id": "3_1",
+    "case": "2026.12.14.alz.003",
+    "pmcids": [
+     "PMC9937980",
+     "PMC10344752"
+    ],
+    "figure": "Feb 2023 Heliyon (AS-IV) Fig 3A GAPDH (7 lanes: 0/15/30/60 min LPS, AS-IV 15/30/60) vs Jul 2023 Heliyon (micheliolide) Fig 8C IkB (7 lanes: control, LPS 30/60/120, MCL 30/60/120)",
+    "verdict": "CONFIRMED",
+    "role": "Feb: GAPDH loading control for p-IkB/IkB (denominator of the quantified p-IkB/GAPDH ratio in Fig 3D). Jul: total-IkB strip displayed between p-IkB and GAPDH in the drug-effect blot (Fig 8C); the quantified endpoint in Fig 8D is p-IkB/GAPDH, so the IkB strip itself is not the quantified result.",
+    "conclusion_dependence": "Moderate: the NF-kB inhibition claim in each paper uses this blot set; the overlap directly affects the Feb normalisation strip and the Jul total-IkB reference, not the p-IkB bands themselves.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.995
+   },
+   {
+    "pair_id": "2_2",
+    "case": "2026.12.14.alz.004",
+    "pmcids": [
+     "PMC7354664",
+     "PMC8721355"
+    ],
+    "figure": "2020 Oxid Med Cell Longev (magnolol) Fig 10b p-GSK-3b (Ser9) vs J Adv Res (nano-honokiol; online 2021-03-31, vol 35 Jan 2022) Fig 4A NEP",
+    "verdict": "CONFIRMED",
+    "role": "2020: p-GSK-3b (Ser9) blot quantified as p-GSK-3b/GSK-3b (Fig 10b bar chart), mechanistic evidence for magnolol. J Adv Res: NEP blot quantified in Fig 4A-3 (NEP/beta-actin), part of the Abeta-degrading-enzyme result for nano-HO.",
+    "conclusion_dependence": "Moderate: in each paper the strip is a quantified result for a drug effect (not a loading control). Neither paper's headline behavioural result depends on it.",
+    "tier": "TIER_2_SECONDARY_RESULT_AFFECTED",
+    "r_best": 0.998
+   }
+  ],
+  "cases": {
+   "2026.12.15.alz.001": [
+    "t_0"
+   ],
+   "2026.12.15.alz.002": [
+    "g_0"
+   ],
+   "2026.12.15.alz.003 (1/4)": [
+    "q_0"
+   ],
+   "2026.12.15.alz.003 (2/4)": [
+    "q_1"
+   ],
+   "2026.12.15.alz.003 (3/4)": [
+    "q_2"
+   ],
+   "2026.12.15.alz.003 (4/4)": [
+    "q_3"
+   ],
+   "2026.12.15.alz.004": [
+    "f_0"
+   ],
+   "2026.12.14.alz.001 (1/2)": [
+    "1_0"
+   ],
+   "2026.12.14.alz.001 (2/2)": [
+    "1_1"
+   ],
+   "2026.12.14.alz.002": [
+    "5_0"
+   ],
+   "2026.12.14.alz.003": [
+    "3_1"
+   ],
+   "2026.12.14.alz.004": [
+    "2_2"
+   ]
+  }
+ },
+ "x_reply_drafts": "drafts/x_reply_ideas.md (xlint PASS, cuts file alongside; drafts only)"
+}

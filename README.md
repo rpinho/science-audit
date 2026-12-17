@@ -1,0 +1,94 @@
+# The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312213.svg)](https://doi.org/10.5281/zenodo.25312213)
+[![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
+
+**Repository:** <https://github.com/rpinho/conclusion-impact-pyramid-2026>  
+**Zenodo DOI:** <https://doi.org/10.5281/zenodo.25312213>  
+**Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))
+
+This is unrefereed open-science work directed by me and executed with AI agents (Claude and Codex), followed by two cross-model blind AI referee audits reported verbatim in [`referee_reports/`](referee_reports/). It is not peer-reviewed. A Tier 3 rating means a verified discrepancy touches the primary evidence for a headline claim; it does not mean the claim is false or that misconduct occurred.
+
+![Conclusion-Impact Pyramid across six datasets](figures/fig_pyramid_6studies.png)
+
+## Method in One Sentence
+
+I classified confirmed discrepancies across two probability-sampled corpus audits and four public third-party sleuth datasets under an operational four-tier consequence rubric ([`RUBRIC.md`](RUBRIC.md)) and had an independent cross-model blind AI referee audit every cohort.
+
+## Reconciled Findings Across Six Datasets
+
+Across the three unfiltered corpus probability audits, 27% to 57% of papers trigger an automated or initial flag, 10% to 21% hold a verified discrepancy, and **0.5% to 2.5%** have a discrepancy touching primary evidence for a headline claim (Tier 3). Targeted or pre-filtered sleuth sets concentrate primary-claim hits (40% to 100% among selected cases), though their screening denominators are missing or tiny (`<0.05%` in RNG screens).
+
+| Dataset | Frame / Sample | Raw Flags | Verified Errors | Tier 1 (Cosmetic / Table 1) | Tier 2 (Secondary / Control) | Tier 3 (Primary Evidence) | Tier U (Unclear) | Corpus Primary Share |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| **Clinical Trials** (2024-2026 PMC OA) | `15,363` checkable (`92` TRUE of `118`) | `27.18%` | `21.19%` | `73.91%` (`68`) | `22.83%` (`21`) | `2.17%` (`2`)* | `1.09%` (`1`) | **`0.46%–0.69%`** |
+| ***Nature* Portfolio Source Data** (v2 holdout) | `994` scannable (`82` confirmed; HT-wt) | `31.29%` | `10.02%` | `6.0%` (`6`) | `64.7%` (`50`) | `25.2%` (`22`) | `4.0%` (`4`) | **`2.53%`** (`1.72%–3.70%`) |
+| **Simmons Research/008** (100 top-cited OA) | `100` papers (`20` papers / `29` findings) | `57.0%` | `20.0%` | `55%` (`11`) | `30%` (`6`) | `10%` (`2`)* | `5%` (`1`) | **`~1–2%`** (`1–2/100 + 1 U`) |
+| **`@melissa` Alzheimer's Case Series** (spot-check) | `4` of `12` pairs reproduced (no N) | n/a | `4/4` (`12/12` initial) | `0%` | `50%` (`2/4`)* | `50%` (`2/4`)* | `0%` | n/a (`2/4` spot-checked) |
+| **Audit Science (`audit.science` p.1)** (Dec 16) | `20` top-ranked outcome-filter cases | n/a | `20/20` | `0%` (`0`)* | `55%` (`11`) | `45%` (`9`; `8–9/20`)* | `0%` | n/a (`40%–45%` of p.1) |
+| **Blacklight / Elton RNG Cases** | `3` tier-rated named cases | `<0.05%` | `93/93, 150/150, 200/200` | `0%` | `0%` | `100%` (`3/3`) | `0%` | **`<0.05%`** (`1M–8M` screened) |
+
+*\* Asterisked cells incorporate post-audit updates from the cross-model blind referee reports (details below). Parentheses show raw paper/case counts except for Nature Source Data, where percentages are Horvitz-Thompson (HT) weighted shares of confirmed papers.*
+
+Key takeaways from each tier and cohort:
+
+- **Clinical Trials (`N = 15,363` checkable of `31,545`):** Initial adjudication ([`RCT_CONCLUSION_IMPACT_REPORT.md`](reports/RCT_CONCLUSION_IMPACT_REPORT.md)) found `68/20/3/1` (`0.69%` Tier 3, fixed-frame Wilson 95% CI `0.24%–1.96%`). Claude's blind referee check ([`REFEREE_PYRAMID_CLAUDE.md`](referee_reports/REFEREE_PYRAMID_CLAUDE.md)) agreed on `12/12` random Tier 1/2 cases and `2/3` Tier 3 cases, and reclassified one case (`B09`) to Tier 2 because the paper's adjusted ANCOVA reproduced from the correct counts (`9, 95% CI -34 to 52`). That gives `68/21/2/1`, or **`0.46%`** (fixed-frame Wilson `0.13%–1.62%`; Clopper-Pearson `0.06%–1.63%`, ~71 papers), presented as **`0.46%–0.69%`** depending on that call. Two printed-row `p = 0.05` threshold flips held up, though neither was caused by the sampled arithmetic slip itself.
+- ***Nature* Portfolio Source Data (`N = 994`, `82` confirmed):** `75.6%` (`235/311`) of scanner-flagged papers were benign or explained on audit, leaving `10.02%` HT prevalence (`7.69%–12.54%` bootstrap CI). Tier 3 covers `22/82` papers (`25.2%` HT share; **`2.53%`** corpus prevalence, Wilson `1.72%–3.70%`, bootstrap `1.51%–3.67%`). **Zero** of the 82 papers showed a demonstrated conclusion reversal (`18` Tier 3 claims weakened, `3` undermined, `1` unaffected). Dual blind same-model raters agreed on `78/82` (`95.1%`, Cohen's kappa `0.913`), and Codex's independent blind review of `25` packets ([`REFEREE_PYRAMID_CODEX.md`](referee_reports/REFEREE_PYRAMID_CODEX.md)) matched `22/25` and reproduced `2.53%` exactly (`2.43%–2.63%` across single swaps).
+- **Simmons Research/008 (`N = 100` OA papers):** All `29` findings across `20/100` papers held core verification (`23` exact, `3` weak citations, `2` overstated framing, `1` partly unverified). Note that a "30%" figure circulated online corresponds to Simmons's separate `1,000`-paper psychology audit (`Research/009`, `298/1,000 = 29.8%`, where `7/7` spot-checks held: `2` T1, `4` T2, `0` T3, `1` TU). Excluding the weak/partly unverified findings leaves `25` across `19` papers. Codex's blind review flagged `#10` as a second Tier 3 case alongside `#2` (`#1` remains Tier U), giving `11` T1 / `6` T2 / `2` T3 / `1` TU (`1–2` Tier 3 per 100).
+- **`@melissa` Alzheimer's Case Series (`12` pairs across `8` cases):** Claude's re-check confirmed `12/12` image pairs against original PMC figures (`NUANCED_AUDIT_SIMMONS_MELISSA.md`) and noted that unrelated western blot strips already score raw correlation `~0.8–0.9`. Codex's blind spot-check (`4/4` reproduced) rejected an all-Tier-2 grading because pairs `3_1` and `2_2` sit on quantified endpoints specifically claimed in those abstracts (`2/4` spot-checked Tier 3).
+- **Audit Science Page 1 (`n = 20`, Dec 16 evening snapshot):** Codex confirmed `20/20` core discrepancies directly against PMC JATS XML and publisher deposits (`8` Tier 3 initially). Claude's blind check confirmed `10/10` spot-checked discrepancies and shifted `4051` (`T1 -> T2`) and `3944` (`T2 -> T3` borderline), yielding **`8–9/20 (40%–45%)`** Tier 3. In the same report, the Metascience Observatory copy-paste screen's `4,677/6,484` (`72.13%`) rate is an AI-triage dismissal share (`0/4,677` dismissals human-checked; the `9` human reviews combine `5` pilot papers and `4` AI-escalated papers).
+- **Blacklight / Elton RNG Cases:** Public lists cover `<50` per `100,000` (`500` of `>1,000,000` screened on Blacklight) and `5.11` per `100,000` (`407` of `7,965,839` screened on Observatory). Exact generator reproductions held for Shiiba et al. Fig. 5k (`93/93`, Tier 3), Wang et al. / Baker *Nature* Fig. 2d (`150/150` in the 10-degree block and `441/450` across three blocks, Tier 3 for originally printed size calibration while directional size-angle ordering persists after removing all 3 RNG blocks, Spearman `rho = -0.954`), Lin & Tan Table 1 (`200/200`, Tier 3 for Table 1 traceability and abstract age meta-regression), plus Hoijman et al. Fig. 2h (`78/78`, untiered numeric reproduction).
+
+## What the Cross-Model Blind Referees Changed
+
+Full referee reports sit unchanged in [`referee_reports/`](referee_reports/) alongside the original sub-reports in [`reports/`](reports/):
+
+1. **Clinical Trials Tier 3 revised from `3/92` (`0.69%`) to `2–3/92` (`0.46%–0.69%`):** Claude's blind check (`REFEREE_PYRAMID_CLAUDE.md`) showed case `B09`'s adjusted ANCOVA reproduced from correct counts, moving it from Tier 3 to Tier 2 and replacing zero-bounded rare-tier bootstrap CIs with fixed-frame Wilson (`0.13%–1.62%`) and Clopper-Pearson (`0.06%–1.63%`) intervals.
+2. **Simmons Tier 3 revised from `1` to `1–2` of `100` (and `0 false positives` framing dropped):** Codex's referee check (`REFEREE_PYRAMID_CODEX.md`) promoted finding `#10` (river systems claimed significant in abstract vs `p = 0.148/0.517`) to Tier 3 alongside `#2`, and rejected a blanket "0 false positives" claim given `3` weak citations and `1` partly unverified print check.
+3. **`@melissa` spot-check revised from `0/8` Tier 3 to `2/4` spot-checked Tier 3:** Codex's referee check found pairs `3_1` and `2_2` affect quantified endpoints claimed in abstracts (`p-IkB/GAPDH`, `p-GSK-3beta`, `NEP`).
+4. **Audit Science page 1 revised from `8/20` (`40%`) to `8–9/20` (`40%–45%`) Tier 3:** Claude's blind check moved `4051` up to Tier 2 and `3944` up to borderline Tier 3, and confirmed Baker's `441/450` across all three blocks (`13`, `10`, and `8` degrees).
+
+## Parent Studies and Privacy Boundaries
+
+This synthesis builds on two released parent audits (neither private paper cohort is redistributed here):
+
+- **Clinical Trials Arithmetic Audit (2024-2026 PMC OA):** [rpinho/rct-arithmetic-consistency-audit-2026](https://github.com/rpinho/rct-arithmetic-consistency-audit-2026) ([`doi:10.5281/zenodo.25244664`](https://doi.org/10.5281/zenodo.25244664))
+- ***Nature* Portfolio Source Data Census (`v2` Holdout):** [rpinho/nature-sourcedata-consistency-audit-2026](https://github.com/rpinho/nature-sourcedata-consistency-audit-2026) ([`doi:10.5281/zenodo.25309614`](https://doi.org/10.5281/zenodo.25309614))
+
+**Zero private cohort identifiers are shipped.** No DOIs, PMCIDs, PMIDs, titles, author names, workbook filenames, or internal review packet IDs from either the *Nature* Portfolio or Clinical Trials cohorts appear anywhere in this repository. External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, and `results/auditsc_rng_summary.json` refer strictly to publicly published third-party audit ledgers and named public case studies.
+
+## Repository Contents
+
+- [`RUBRIC.md`](RUBRIC.md): Frozen four-tier consequence rubric (`TIER_1`, `TIER_2`, `TIER_3`, `TIER_U`) and tie-break rules.
+- [`reports/CONCLUSION_IMPACT_REPORT.md`](reports/CONCLUSION_IMPACT_REPORT.md): *Nature* Portfolio 82-paper impact report (maps to [`results/nature_impact_summary.json`](results/nature_impact_summary.json)).
+- [`reports/RCT_CONCLUSION_IMPACT_REPORT.md`](reports/RCT_CONCLUSION_IMPACT_REPORT.md): Clinical Trials 92-paper impact report (maps to [`results/rct_impact_summary.json`](results/rct_impact_summary.json)).
+- [`reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`](reports/NUANCED_AUDIT_SIMMONS_MELISSA.md): Independent verification of Simmons (`Research/008`, `Research/009` spot-check) and `@melissa` (maps to [`results/simmons_melissa_summary.json`](results/simmons_melissa_summary.json)).
+- [`reports/NUANCED_AUDIT_AUDITSC_RNG.md`](reports/NUANCED_AUDIT_AUDITSC_RNG.md): Independent verification of Audit Science page 1, Blacklight/Elton RNG cases, and Observatory screens (maps to [`results/auditsc_rng_summary.json`](results/auditsc_rng_summary.json)).
+- [`referee_reports/REFEREE_PYRAMID_CODEX.md`](referee_reports/REFEREE_PYRAMID_CODEX.md): Independent Codex blind referee report on *Nature* Portfolio, Simmons, and `@melissa`.
+- [`referee_reports/REFEREE_PYRAMID_CLAUDE.md`](referee_reports/REFEREE_PYRAMID_CLAUDE.md): Independent Claude blind referee report on Clinical Trials, Audit Science, Blacklight/Baker, and Observatory.
+- [`figures/fig_pyramid_6studies.png`](figures/fig_pyramid_6studies.png): Reconciled 6-dataset summary figure (`Panel A`: tier composition; `Panel B`: corpus prevalence funnel).
+- [`code/`](code/): Public aggregate reproduction scripts (`recompute_rct_tiers.py`, `build_fig6.py`) and the two-phase Horvitz-Thompson impact estimator (`compute_impact.py`).
+
+## Reproduce
+
+Reproduce the Clinical Trials pre-referee (`68/20/3/1`) and referee-adjusted (`68/21/2/1`) projections, Wilson/Clopper-Pearson bounds, and `100,000`-draw bootstrap intervals from `results/rct_impact_summary.json`:
+
+```bash
+uv run --no-project --with numpy --with scipy python code/recompute_rct_tiers.py
+```
+
+Regenerate [`figures/fig_pyramid_6studies.png`](figures/fig_pyramid_6studies.png):
+
+```bash
+uv run --no-project --with matplotlib python code/build_fig6.py
+```
+
+The *Nature* Portfolio estimator [`code/compute_impact.py`](code/compute_impact.py) takes `<v2_study_dir> <impact_study_dir>` and writes aggregate Horvitz-Thompson tables when run against the private `v2` adjudication archive and per-paper ratings (not redistributed).
+
+## AI Assistance and Licenses
+
+Ricardo Pinho designed the study, froze the rubric, directed the analyses, and reviewed outputs. AI agents (Claude and Codex) performed the primary classifications, public case reproductions, and cross-model blind referee reviews.
+
+- **Reports, rubric, figures, and aggregate JSON outputs:** [CC-BY-4.0](LICENSE)
+- **Code in `code/`:** [MIT](LICENSE)
