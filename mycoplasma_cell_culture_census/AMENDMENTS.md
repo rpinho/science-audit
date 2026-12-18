@@ -1,0 +1,28 @@
+# Amendment 01
+
+Recorded at 2026-12-18T01:01:13.228794+00:00, before cohort ascertainment or read scoring.
+
+The initial reference gate verified seven Complete Genome RefSeq assemblies and found one Scaffold and one Contig RefSeq assembly for *Mycoplasmoides pirum* (legacy name *Mycoplasma pirum*). The scaffold-level assembly is eligible for this species only. Use the highest assembly level in the current, species-matched RefSeq inventory, with Scaffold as the minimum. Within that level retain the frozen preference for reference, representative, then other RefSeq assemblies, using versioned accession to break ties. Retain the seven verified Complete Genome assets already on disk after rechecking their checksums. Verify the selected scaffold assembly, sequence and annotation against the frozen identity and integrity criteria. Gaps and missing sequence can reduce marker coverage and sensitivity for this species.
+
+The user authorized an achieved cohort of 300–500 distinct projects, equally split between human and mouse. Keep the original 250-per-host target, archive-year allocation, rank, eligibility criteria, and missing-data rules. A smaller cohort must still meet the balanced minimum of 150 projects per host, with any shortfalls reported. Calibration and control requirements precede cohort processing. The scoring thresholds, specificity panel, confirmation and disclosure rules remain in the frozen protocol.
+
+
+# Amendment 02
+
+Recorded at 2026-12-18T01:28:12.819818+00:00, after the initial control results and before any supplemental control reads or cohort scoring.
+
+Nine distinct samples from one project with negative mycoplasma testing documented in both the paper Methods and archive growth protocols met the frozen *Mycoplasma hyorhinis* non-rRNA criteria in the 3 MiB screen, the 12 MiB prefix, and the deep-only set of reads. Each had corroboration from a distinct sibling sample. Retain the original 19/28 agreement with the stated negative labels as an audit outcome. Reclassify the discordant study as method-claimed negative with sequencing evidence of microbial sequence only if an exact search of both orientations finds full-length reads supporting at least three distinct annotated coding genes per run in the screen and in the deep-only reads after exclusion of all reads with exact matches to GRCh38 or GRCm39. This evidence concerns archived libraries and does not determine whether organisms were viable, when the signal was introduced, or whether the historical assay was accurate at the time of testing.
+
+Retain the 19 previously concordant negative observations from the other three projects. Freeze supplemental negative labels from two independently tested human and mouse culture projects before streaming any supplemental control reads. Require at least ten additional usable distinct BioSamples, and zero microbial calls across all evaluable clean negative controls, for the amended gate. Report the observed specificity and the two 95% binomial intervals with the labeled sample denominator. Retain the original positive and pure-host controls and the original gate record. Keep all original and supplemental control projects out of the cohort. No index, threshold, screening-depth, confirmation, eligibility, or disclosure changes.
+
+## Amendment 02 execution record
+
+The independent read-level audit matched 62 complete reads from the screening prefixes to a single annotated coding gene per read, covering 3–10 distinct genes in each run. In the deep-only reads it matched 216 complete reads covering 13–29 genes per run. Whole-assembly searches found zero full-length matches for these reads in either orientation in GRCh38 and GRCm39. All nine samples met the read-level criterion. The two supplemental projects supplied 13 distinct evaluable BioSamples, all screen-negative. The amended gate passed with 32/32 observed specificity and 17/17 sensitivity. All six pure-host controls were correctly called. The observed agreement against the original Methods-claimed labels was 19/28.
+
+For execution, at least 10,000 complete reads must also be long enough to accommodate two distinct 31-mers. This minimum is 32 bases. A barcode-only or other too-short read-one stream lacks the sequence needed for an evaluable microbial screen. Retain that project as missing for the endpoint and keep the frozen read-one file choice. This input-validity check was implemented and the early screening runs repeated before prevalence estimation.
+
+## Amendment 02 ranked eligibility recheck
+
+Recorded at 2026-12-18T02:53:43.710328+00:00. A blind methods review prompted a second eligibility pass using only the archived study, sample, and experiment metadata. Active treatments in structured control fields, documented in vivo exposures, and conflicting co-exposures were checked before applying the same seed and archive-year quotas. Experiments described as technical replicates were excluded from sibling selection. The corrected selection contains 500 projects and fills all 14 host-year quotas. The recheck removed 11 previously selected projects, selected five different primary runs in retained projects, and preserved eligible, unchanged score records. The selection changes were driven by the XML evidence. Screening or confirmation outcomes were never used to decide eligibility or replace a project.
+
+A usable sibling response for deep classification required 10,000 complete reads so that technical availability had the same minimum across assays. Host calls themselves retain the frozen nuclear and mitochondrial support thresholds. The final verification records separately report any triggered host cases with a verified sibling below the minimum.

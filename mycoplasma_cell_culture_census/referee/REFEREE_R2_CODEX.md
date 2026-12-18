@@ -1,0 +1,15 @@
+# Independent Codex referee R2
+
+VERDICT: ACCEPT
+
+I accept the completed audit for the cohort with affirmative eligibility evidence in the indexed archive records. I reviewed the redacted manuscript, protocol, amendments, summary, privacy report, and source code. I used synthetic tests and independent numerical checks. Restricted study identities, source records, and read data remained outside the review.
+
+The metadata-only correction replaced 11 selected projects and changed the ranked primary in five retained projects. The revised cohort fills all 14 host-by-year quotas, and the aggregate verification confirms 500 seeded project and primary ranks and 452 distinct sibling BioSamples. The frontier audit makes the remaining selection uncertainty visible. Among selected projects, 12 have an ambiguously eligible run carrying the other host label, and 251 have an ambiguously eligible run that outranks the selected primary. These are limits on extending the results beyond the frame with affirmative evidence.
+
+Synthetic FASTQ checks passed for concatenated gzip members, incomplete prefix records, complete short files, and malformed sequence and quality bytes. The scorer checks read order across the overlapping prefixes before it considers suffix evidence. The redacted execution record reports zero triggered host cases affected by the short-sibling cutoff. The calibration record preserves the original 19/28 agreement, the supplemental 13/13 agreement, and the amended 32/32 agreement. Those results describe the control set, which contains correlated runs and limited positive species coverage.
+
+The disclosure queue closes against the verified score records. Synthetic tests confirmed that the validator rejects a mismatched primary identity, a mismatched source checksum, omitted matched publications, and unresolved link retrieval failures. The final redacted summary reports matching cached archive XML for 22 conclusive decisions across 20 projects. Twelve disclosure decisions remain unresolved and stay outside the known endpoint denominator where applicable. Sequence confirmation supports host discrepancies in both human–mouse directions in independent projects. Only the human-labeled direction has confirmed undisclosed events.
+
+I independently recomputed 37 pairs of Wilson and Clopper–Pearson intervals, including the calibration and historical estimates, and reconciled selected, known, missing, and unresolved counts. The two pooled estimates are 18/410 for undisclosed mycoplasma signal and 2/409 for undisclosed host mismatches. The selected-project bounds are 3.60%–21.60% and 0.40%–18.60%, respectively. The manuscript distinguishes count pooling from equal host weighting. Its 6.35-percentage-point comparison with the historical series benchmark is descriptive because the sampling and detection rules differ.
+
+The frozen protocol and amendment digests matched the manifest. The privacy report available before this note was added matched the scanned file hashes, recorded zero findings, and detected all 15 positive controls.

@@ -1,0 +1,22 @@
+{
+  "frozen_at_utc": "2026-12-18T00:52:53.193114+00:00",
+  "cohort_cutoff": "2026-12-17",
+  "seed": 20261217,
+  "sha256": {
+    "PROTOCOL_FROZEN.md": "d29ec612121f41b9782a1326a4642f2045b4dbdbc88b338f1be162464b2e861e",
+    "AMENDMENTS.md": "01e2902dcbbfe48161e72f0c2beddbfc530233893ef30800c95115d9460d5c74"
+  },
+  "amendments": [
+    {
+      "id": "01",
+      "recorded_at_utc": "2026-12-18T01:01:13.228794+00:00",
+      "path": "AMENDMENTS.md"
+    },
+    {
+      "id": "02",
+      "recorded_at_utc": "2026-12-18T01:28:12.819818+00:00",
+      "path": "AMENDMENTS.md"
+    }
+  ],
+  "executed_marker_scorer_sha256": "00793f4033724f23b57d7c36c740311b816dce334bf38721e0f231de0a4d4916"
+}

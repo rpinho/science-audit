@@ -20,6 +20,10 @@ This is unrefereed open-science work directed by me and executed with AI agents 
 
 I classified confirmed discrepancies across two probability-sampled corpus audits and four public third-party sleuth datasets under an operational four-tier consequence rubric ([`RUBRIC.md`](RUBRIC.md)) and had an independent cross-model blind AI referee audit every cohort.
 
+## v7.0.0 Update
+
+Release `v7.0.0` adds the [Mycoplasma and host-species census](mycoplasma_cell_culture_census/). In public cell-culture RNA-seq from 2020–2026, 18 of 410 assessable projects (4.39%) had undisclosed Mycoplasma signal and 2 of 409 (0.49%) had an undisclosed host-species mismatch. All nine samples from one project that reported negative testing showed sequence consistent with *Mycoplasma hyorhinis*. The release includes aggregate results, the frozen protocol and amendments, figures, scorer source and a Codex referee's Round 2 ACCEPT.
+
 ## v6.0.0 Update
 
 Release `v6.0.0` adds [Ghost trials and moved goalposts](ghost_trials_and_goalposts/). In a census of 27,961 completed Phase 2–3 trials, the publication check estimated that 5,373 trials representing 845,311 registered enrollments lacked public results in the sources searched. In the separate archive audit, an estimated 18.6% of prospectively registered trials with complete histories had a substantive primary-outcome change after the trial began. The release includes the frozen protocol, aggregate results, figure and two rounds of AI referee review.
@@ -113,6 +117,8 @@ This synthesis builds on two released parent audits (neither private paper cohor
 **Zero private cohort identifiers are shipped.** No DOIs, PMCIDs, PMIDs, NCT IDs, titles, author names, sponsor names, workbook filenames, or internal review packet IDs from the *Nature* Portfolio, Clinical Trials, Arm B *BMJ*/*Lancet*, Oncology & Alzheimer's/dementia, or ClinicalTrials.gov vs. Published Paper cohorts appear anywhere in this repository (verified in [`arm_b_medical_pyramid/results/privacy_scan.json`](arm_b_medical_pyramid/results/privacy_scan.json), [`oncology_alzheimers_pyramid/results/privacy_scan.json`](oncology_alzheimers_pyramid/results/privacy_scan.json), and [`ctgov_pharma_vs_academic/results/privacy_scan.json`](ctgov_pharma_vs_academic/results/privacy_scan.json)). External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, `results/auditsc_rng_summary.json`, and `expanded_thirdparty_audits/` refer strictly to publicly published third-party audit ledgers and named public case studies.
 
 ## Repository Contents
+
+- [`mycoplasma_cell_culture_census/`](mycoplasma_cell_culture_census/) contains the **v7.0.0** census, protocol, aggregate results, figures, privacy scan, source code and referee reports.
 
 - [`science_pnas_cell_elife_plos_pyramid/`](science_pnas_cell_elife_plos_pyramid/) contains the **v5.0.0** spreadsheet source-data audit, aggregate results, privacy receipt, publication figure, and two rounds of AI referee review.
 - [`RUBRIC.md`](RUBRIC.md): Frozen four-tier consequence rubric (`TIER_1`, `TIER_2`, `TIER_3`, `TIER_U`) and tie-break rules.

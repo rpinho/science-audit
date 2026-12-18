@@ -1,0 +1,1385 @@
+{
+  "amendment_sha256": "01e2902dcbbfe48161e72f0c2beddbfc530233893ef30800c95115d9460d5c74",
+  "archive_cutoff_local_date": "2026-12-17",
+  "cohort": {
+    "archive_frame_reconciled": true,
+    "archive_run_rows": 3700763,
+    "archive_windows_verified": 168,
+    "conclusive_disclosure_endpoint_xml_matches": 22,
+    "conclusive_disclosure_project_xml_matches": 20,
+    "disclosure_outcomes": {
+      "disclosed": 1,
+      "undisclosed": 21,
+      "unresolved": 12
+    },
+    "disclosure_outcomes_by_assay": {
+      "host": {
+        "disclosed": 1,
+        "undisclosed": 2,
+        "unresolved": 1
+      },
+      "microbial": {
+        "undisclosed": 19,
+        "unresolved": 11
+      }
+    },
+    "eligible_projects_adjudicated": 702,
+    "host_assay_states": {
+      "disclosure_review": 4,
+      "host_indeterminate": 55,
+      "missing": 35,
+      "screen_negative": 406
+    },
+    "host_discrepancy_patterns": {
+      "replicated": 4
+    },
+    "metadata_eligibility_recheck": {
+      "projects_after": 500,
+      "projects_before": 500,
+      "projects_replaced_for_metadata_eligibility": 11,
+      "retained_projects_with_changed_run_metadata": 7,
+      "retained_projects_with_reselected_primary": 5,
+      "reused_census_disclosure_sources": 9,
+      "reused_census_scores": 286,
+      "superseded_census_scores": 13
+    },
+    "pending_disclosure_decisions": 0,
+    "primary_reads_too_short_for_marker_assay": 9,
+    "primary_standardized_fastq_unavailable": 28,
+    "projects_selected": 500,
+    "projects_selected_by_host": {
+      "Human": 250,
+      "Mouse": 250
+    },
+    "projects_selected_by_year_and_host": {
+      "2020": {
+        "Human": 36,
+        "Mouse": 36
+      },
+      "2021": {
+        "Human": 36,
+        "Mouse": 36
+      },
+      "2022": {
+        "Human": 36,
+        "Mouse": 36
+      },
+      "2023": {
+        "Human": 36,
+        "Mouse": 36
+      },
+      "2024": {
+        "Human": 36,
+        "Mouse": 36
+      },
+      "2025": {
+        "Human": 35,
+        "Mouse": 35
+      },
+      "2026": {
+        "Human": 35,
+        "Mouse": 35
+      }
+    },
+    "projects_triggering_confirmation": 128,
+    "projects_with_disclosure_review": 31,
+    "projects_with_score_records": 500,
+    "projects_with_verified_deep_primary_and_sibling": 100,
+    "projects_with_verified_primary_http_206": 465,
+    "raw_fastq_files_written": 0,
+    "reason_counts": {
+      "active_exposure_in_control_label": 74,
+      "baseline_unresolved": 22004,
+      "culture_or_line_class_unresolved": 59095,
+      "eligible": 5710,
+      "eligible_both_host_projects": 18,
+      "excluded_sample_context": 2338,
+      "in_vivo_exposure_field": 34,
+      "non_bioproject_runs": 651,
+      "nonbaseline_exposure": 2970,
+      "perturbation_conflicts_with_baseline": 315,
+      "projects_awaiting_ranks_beyond_selection": 31026,
+      "projects_xml_adjudicated": 3049,
+      "runs_without_indexed_candidate_terms": 2786747
+    },
+    "selection_frontier_check": {
+      "ambiguous_projects_at_or_before_rank_frontier": {
+        "Human": {
+          "2020": 188,
+          "2021": 111,
+          "2022": 122,
+          "2023": 88,
+          "2024": 104,
+          "2025": 110,
+          "2026": 120
+        },
+        "Mouse": {
+          "2020": 258,
+          "2021": 232,
+          "2022": 229,
+          "2023": 191,
+          "2024": 144,
+          "2025": 191,
+          "2026": 215
+        }
+      },
+      "missing_or_unmatched_xml_in_reviewed_runs": 0,
+      "selected_projects_rechecked": 500,
+      "selected_with_ambiguous_alternate_host_archive_record": 12,
+      "selected_with_ambiguous_earlier_year_record": 0,
+      "selected_with_ambiguous_higher_rank_run": 251,
+      "selected_with_distinct_canonical_sibling_biosample": 452,
+      "selected_with_sibling": 452
+    },
+    "selection_rank_check": {
+      "pass": true,
+      "projects_and_primary_runs_verified": 500
+    },
+    "transfer_recovery": {
+      "additional_verified_ranges": {
+        "deep": 23,
+        "screen": 28,
+        "sibling": 24
+      },
+      "projects_with_retryable_transfer_failure": 79
+    },
+    "triggered_host_cases_with_short_verified_sibling": 0
+  },
+  "control_gate": {
+    "cross_species_false_calls_in_pure_hosts": 0,
+    "discordant_labels_retained_for_audit": 9,
+    "microbial_species_coverage": {
+      "Acholeplasma laidlawii": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma arginini": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma fermentans": {
+        "detected_positive_runs": 7,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma hominis": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma hyorhinis": {
+        "detected_positive_runs": 17,
+        "expected_dominant_runs": 10,
+        "expected_dominant_runs_detected": 10
+      },
+      "Mycoplasma orale": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma pirum": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma salivarium": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      }
+    },
+    "negative_projects": 5,
+    "pass": true,
+    "positive_control_co_calls": {
+      "Mycoplasma fermentans + Mycoplasma hyorhinis": 7
+    },
+    "positive_projects": 2,
+    "pure_host_and_microbial_overlap_runs": 3,
+    "pure_host_calls": {
+      "Human": {
+        "accuracy": {
+          "clopper_pearson_95": [
+            0.15811388300841894,
+            1.0
+          ],
+          "evaluable_runs": 2,
+          "events": 2,
+          "prevalence": 1.0,
+          "wilson_95": [
+            0.3423802275066532,
+            1.0
+          ]
+        },
+        "correct": 2,
+        "indeterminate": 0,
+        "projects": 2,
+        "wrong": 0
+      },
+      "Mouse": {
+        "accuracy": {
+          "clopper_pearson_95": [
+            0.15811388300841894,
+            1.0
+          ],
+          "evaluable_runs": 2,
+          "events": 2,
+          "prevalence": 1.0,
+          "wilson_95": [
+            0.3423802275066532,
+            1.0
+          ]
+        },
+        "correct": 2,
+        "indeterminate": 0,
+        "projects": 2,
+        "wrong": 0
+      },
+      "Rat": {
+        "accuracy": {
+          "clopper_pearson_95": [
+            0.15811388300841894,
+            1.0
+          ],
+          "evaluable_runs": 2,
+          "events": 2,
+          "prevalence": 1.0,
+          "wilson_95": [
+            0.3423802275066532,
+            1.0
+          ]
+        },
+        "correct": 2,
+        "indeterminate": 0,
+        "projects": 2,
+        "wrong": 0
+      }
+    },
+    "pure_host_only_runs": 3,
+    "rules": {
+      "microbial_sensitivity": true,
+      "microbial_specificity": true,
+      "negative_coverage": true,
+      "positive_coverage": true,
+      "pure_host_calls": true,
+      "pure_host_coverage": true,
+      "supplemental_coverage": true
+    },
+    "runs_planned": 60,
+    "runs_scored": 60,
+    "sensitivity": {
+      "clopper_pearson_95": [
+        0.8049356770309068,
+        1.0
+      ],
+      "evaluable_runs": 17,
+      "events": 17,
+      "prevalence": 1.0,
+      "wilson_95": [
+        0.8156818649911484,
+        1.0
+      ]
+    },
+    "specificity": {
+      "clopper_pearson_95": [
+        0.8911188393206471,
+        1.0
+      ],
+      "evaluable_runs": 32,
+      "events": 32,
+      "prevalence": 1.0,
+      "wilson_95": [
+        0.8928208017449296,
+        1.0
+      ]
+    },
+    "status": "passed",
+    "supplemental": {
+      "planned": 13,
+      "projects": 2,
+      "specificity": {
+        "clopper_pearson_95": [
+          0.752947361999529,
+          1.0
+        ],
+        "evaluable_runs": 13,
+        "events": 13,
+        "prevalence": 1.0,
+        "wilson_95": [
+          0.7719046276458017,
+          1.0
+        ]
+      }
+    },
+    "unusable_runs": 0
+  },
+  "discordant_project_audit": {
+    "concordant_sibling_comparisons": 9,
+    "deep_and_suffix_reproduced_runs": 9,
+    "deep_runs_verified": 9,
+    "distinct_samples_with_flagged_negative_runs": 9,
+    "evaluable_sibling_comparisons": 9,
+    "exact_coding_read_audit": {
+      "deep_only": {
+        "max_distinct_genes": 29,
+        "min_distinct_genes": 13,
+        "reads_with_full_host_matches": {
+          "Human": 0,
+          "Mouse": 0
+        },
+        "total_exact_coding_reads": 216
+      },
+      "runs": 9,
+      "runs_with_multiple_coding_genes_at_both_depths": 9,
+      "screen": {
+        "max_distinct_genes": 10,
+        "min_distinct_genes": 3,
+        "reads_with_full_host_matches": {
+          "Human": 0,
+          "Mouse": 0
+        },
+        "total_exact_coding_reads": 62
+      }
+    },
+    "flagged_negative_runs": 9,
+    "prefix_bytes": 12582912,
+    "projects_with_flagged_negative_runs": 1,
+    "reproduced_species": [
+      "Mycoplasma hyorhinis"
+    ],
+    "sibling_comparisons": 9
+  },
+  "historical_benchmark": {
+    "clopper_pearson_95": [
+      0.08128676610497342,
+      0.13849735544551206
+    ],
+    "evaluable_cultured_series": 484,
+    "events": 52,
+    "minimum_mapped_reads_per_million": 100,
+    "prevalence": 0.10743801652892562,
+    "publication_year": 2015,
+    "wilson_95": [
+      0.08287650779455681,
+      0.13818190548870454
+    ]
+  },
+  "marker_index": {
+    "counts": {
+      "Acholeplasma laidlawii": {
+        "non_rrna": 1336039,
+        "rrna": 61
+      },
+      "Human": {
+        "mitochondrial": 10940,
+        "nuclear": 6223
+      },
+      "Mouse": {
+        "mitochondrial": 10954,
+        "nuclear": 4362
+      },
+      "Mycoplasma arginini": {
+        "non_rrna": 575150,
+        "rrna": 287
+      },
+      "Mycoplasma fermentans": {
+        "non_rrna": 782181,
+        "rrna": 479
+      },
+      "Mycoplasma hominis": {
+        "non_rrna": 610821,
+        "rrna": 215
+      },
+      "Mycoplasma hyorhinis": {
+        "non_rrna": 707917,
+        "rrna": 3017
+      },
+      "Mycoplasma orale": {
+        "non_rrna": 574026,
+        "rrna": 1560
+      },
+      "Mycoplasma pirum": {
+        "non_rrna": 748300,
+        "rrna": 3270
+      },
+      "Mycoplasma salivarium": {
+        "non_rrna": 643464,
+        "rrna": 1472
+      },
+      "Rat": {
+        "mitochondrial": 10964,
+        "nuclear": 4589
+      }
+    },
+    "scorer_binary_sha256": "00793f4033724f23b57d7c36c740311b816dce334bf38721e0f231de0a4d4916",
+    "sha256": "e186e467f7e565c4fd9f23413e16be15b625cdd032d03362c2ae1075da731cdd",
+    "total_markers": 6036291,
+    "word_length": 31
+  },
+  "original_control_gate": {
+    "cross_species_false_calls_in_pure_hosts": 0,
+    "microbial_species_coverage": {
+      "Acholeplasma laidlawii": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma arginini": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma fermentans": {
+        "detected_positive_runs": 7,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma hominis": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma hyorhinis": {
+        "detected_positive_runs": 17,
+        "expected_dominant_runs": 10,
+        "expected_dominant_runs_detected": 10
+      },
+      "Mycoplasma orale": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma pirum": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      },
+      "Mycoplasma salivarium": {
+        "detected_positive_runs": 0,
+        "expected_dominant_runs": 0,
+        "expected_dominant_runs_detected": 0
+      }
+    },
+    "negative_projects": 4,
+    "pass": false,
+    "positive_control_co_calls": {
+      "Mycoplasma fermentans + Mycoplasma hyorhinis": 7
+    },
+    "positive_projects": 2,
+    "pure_host_and_microbial_overlap_runs": 4,
+    "pure_host_calls": {
+      "Human": {
+        "accuracy": {
+          "clopper_pearson_95": [
+            0.15811388300841894,
+            1.0
+          ],
+          "evaluable_runs": 2,
+          "events": 2,
+          "prevalence": 1.0,
+          "wilson_95": [
+            0.3423802275066532,
+            1.0
+          ]
+        },
+        "correct": 2,
+        "indeterminate": 0,
+        "projects": 2,
+        "wrong": 0
+      },
+      "Mouse": {
+        "accuracy": {
+          "clopper_pearson_95": [
+            0.15811388300841894,
+            1.0
+          ],
+          "evaluable_runs": 2,
+          "events": 2,
+          "prevalence": 1.0,
+          "wilson_95": [
+            0.3423802275066532,
+            1.0
+          ]
+        },
+        "correct": 2,
+        "indeterminate": 0,
+        "projects": 2,
+        "wrong": 0
+      },
+      "Rat": {
+        "accuracy": {
+          "clopper_pearson_95": [
+            0.15811388300841894,
+            1.0
+          ],
+          "evaluable_runs": 2,
+          "events": 2,
+          "prevalence": 1.0,
+          "wilson_95": [
+            0.3423802275066532,
+            1.0
+          ]
+        },
+        "correct": 2,
+        "indeterminate": 0,
+        "projects": 2,
+        "wrong": 0
+      }
+    },
+    "pure_host_only_runs": 2,
+    "rules": {
+      "microbial_sensitivity": true,
+      "microbial_specificity": false,
+      "negative_coverage": true,
+      "positive_coverage": true,
+      "pure_host_calls": true,
+      "pure_host_coverage": true
+    },
+    "runs_planned": 47,
+    "runs_scored": 47,
+    "sensitivity": {
+      "clopper_pearson_95": [
+        0.8049356770309068,
+        1.0
+      ],
+      "evaluable_runs": 17,
+      "events": 17,
+      "prevalence": 1.0,
+      "wilson_95": [
+        0.8156818649911484,
+        1.0
+      ]
+    },
+    "specificity": {
+      "clopper_pearson_95": [
+        0.4764835932903815,
+        0.8412239621138462
+      ],
+      "evaluable_runs": 28,
+      "events": 19,
+      "prevalence": 0.6785714285714286,
+      "wilson_95": [
+        0.4933884318085762,
+        0.8206675307750504
+      ]
+    },
+    "status": "failed",
+    "unusable_runs": 0
+  },
+  "protocol_sha256": "d29ec612121f41b9782a1326a4642f2045b4dbdbc88b338f1be162464b2e861e",
+  "reference_gate": {
+    "pass": true,
+    "targets": {
+      "Acholeplasma laidlawii": {
+        "archive_levels": {
+          "genbank:Complete Genome": 5,
+          "genbank:Contig": 14,
+          "genbank:Scaffold": 2,
+          "refseq:Complete Genome": 5,
+          "refseq:Contig": 12,
+          "refseq:Scaffold": 2
+        },
+        "eligible_assemblies": 5,
+        "official_name": "Acholeplasma laidlawii",
+        "selected_assembly_level": "Complete Genome",
+        "status": "verified"
+      },
+      "Mycoplasma arginini": {
+        "archive_levels": {
+          "genbank:Complete Genome": 6,
+          "genbank:Contig": 7,
+          "genbank:Scaffold": 10,
+          "refseq:Complete Genome": 6,
+          "refseq:Contig": 7,
+          "refseq:Scaffold": 10
+        },
+        "eligible_assemblies": 6,
+        "official_name": "Mycoplasmopsis arginini",
+        "selected_assembly_level": "Complete Genome",
+        "status": "verified"
+      },
+      "Mycoplasma fermentans": {
+        "archive_levels": {
+          "genbank:Chromosome": 1,
+          "genbank:Complete Genome": 3,
+          "genbank:Contig": 3,
+          "refseq:Chromosome": 1,
+          "refseq:Complete Genome": 2,
+          "refseq:Contig": 3
+        },
+        "eligible_assemblies": 2,
+        "official_name": "Mycoplasmopsis fermentans",
+        "selected_assembly_level": "Complete Genome",
+        "status": "verified"
+      },
+      "Mycoplasma hominis": {
+        "archive_levels": {
+          "genbank:Chromosome": 4,
+          "genbank:Complete Genome": 53,
+          "genbank:Contig": 42,
+          "genbank:Scaffold": 75,
+          "refseq:Chromosome": 4,
+          "refseq:Complete Genome": 52,
+          "refseq:Contig": 35,
+          "refseq:Scaffold": 72
+        },
+        "eligible_assemblies": 52,
+        "official_name": "Metamycoplasma hominis",
+        "selected_assembly_level": "Complete Genome",
+        "status": "verified"
+      },
+      "Mycoplasma hyorhinis": {
+        "archive_levels": {
+          "genbank:Chromosome": 10,
+          "genbank:Complete Genome": 25,
+          "genbank:Contig": 86,
+          "genbank:Scaffold": 8,
+          "refseq:Chromosome": 3,
+          "refseq:Complete Genome": 25,
+          "refseq:Contig": 82,
+          "refseq:Scaffold": 8
+        },
+        "eligible_assemblies": 25,
+        "official_name": "Mesomycoplasma hyorhinis",
+        "selected_assembly_level": "Complete Genome",
+        "status": "verified"
+      },
+      "Mycoplasma orale": {
+        "archive_levels": {
+          "genbank:Complete Genome": 2,
+          "genbank:Contig": 3,
+          "genbank:Scaffold": 2,
+          "refseq:Complete Genome": 2,
+          "refseq:Contig": 1,
+          "refseq:Scaffold": 1
+        },
+        "eligible_assemblies": 2,
+        "official_name": "Metamycoplasma orale",
+        "selected_assembly_level": "Complete Genome",
+        "status": "verified"
+      },
+      "Mycoplasma pirum": {
+        "archive_levels": {
+          "genbank:Contig": 1,
+          "genbank:Scaffold": 1,
+          "refseq:Contig": 1,
+          "refseq:Scaffold": 1
+        },
+        "eligible_assemblies": 1,
+        "official_name": "Mycoplasmoides pirum",
+        "selected_assembly_level": "Scaffold",
+        "status": "verified"
+      },
+      "Mycoplasma salivarium": {
+        "archive_levels": {
+          "genbank:Complete Genome": 3,
+          "genbank:Contig": 10,
+          "genbank:Scaffold": 3,
+          "refseq:Complete Genome": 3,
+          "refseq:Contig": 5,
+          "refseq:Scaffold": 1
+        },
+        "eligible_assemblies": 3,
+        "official_name": "Metamycoplasma salivarium",
+        "selected_assembly_level": "Complete Genome",
+        "status": "verified"
+      }
+    }
+  },
+  "seed": 20261217,
+  "status": "complete",
+  "undisclosed_cross_species_mismatch": {
+    "balanced_host_pooled_prevalence": 0.004784688995215311,
+    "by_direction": {
+      "Human label, mouse signal": {
+        "clopper_pearson_95": [
+          0.001161004319209527,
+          0.03413849664327391
+        ],
+        "eligible_projects": 250,
+        "evaluable_projects": 209,
+        "events": 2,
+        "missing_among_selected": 41,
+        "prevalence": 0.009569377990430622,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.002628203347104105,
+          0.03421357956559464
+        ],
+        "worst_case_bounds": [
+          0.008,
+          0.172
+        ]
+      },
+      "Human label, rat signal": {
+        "clopper_pearson_95": [
+          0.0,
+          0.017495289579186515
+        ],
+        "eligible_projects": 250,
+        "evaluable_projects": 209,
+        "events": 0,
+        "missing_among_selected": 41,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.0,
+          0.018048451847580672
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.164
+        ]
+      },
+      "Mouse label, human signal": {
+        "clopper_pearson_95": [
+          0.0,
+          0.01827534035513627
+        ],
+        "eligible_projects": 250,
+        "evaluable_projects": 200,
+        "events": 0,
+        "missing_among_selected": 49,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 1,
+        "wilson_95": [
+          0.0,
+          0.01884532637726656
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.2
+        ]
+      },
+      "Mouse label, rat signal": {
+        "clopper_pearson_95": [
+          0.0,
+          0.018185250054386273
+        ],
+        "eligible_projects": 250,
+        "evaluable_projects": 201,
+        "events": 0,
+        "missing_among_selected": 49,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.0,
+          0.018753326806057874
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.196
+        ]
+      }
+    },
+    "by_host": {
+      "Human": {
+        "clopper_pearson_95": [
+          0.001161004319209527,
+          0.03413849664327391
+        ],
+        "eligible_projects": 250,
+        "evaluable_projects": 209,
+        "events": 2,
+        "missing_among_selected": 41,
+        "prevalence": 0.009569377990430622,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.002628203347104105,
+          0.03421357956559464
+        ],
+        "worst_case_bounds": [
+          0.008,
+          0.172
+        ]
+      },
+      "Mouse": {
+        "clopper_pearson_95": [
+          0.0,
+          0.01827534035513627
+        ],
+        "eligible_projects": 250,
+        "evaluable_projects": 200,
+        "events": 0,
+        "missing_among_selected": 49,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 1,
+        "wilson_95": [
+          0.0,
+          0.01884532637726656
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.2
+        ]
+      }
+    },
+    "by_year": {
+      "2020": {
+        "clopper_pearson_95": [
+          0.0,
+          0.059629492286166944
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 60,
+        "events": 0,
+        "missing_among_selected": 12,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          6.938893903907228e-18,
+          0.06017185214208982
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.16666666666666666
+        ]
+      },
+      "2021": {
+        "clopper_pearson_95": [
+          0.0003955125140506638,
+          0.08401032643435376
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 64,
+        "events": 1,
+        "missing_among_selected": 8,
+        "prevalence": 0.015625,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.002763541923337512,
+          0.08334101600094261
+        ],
+        "worst_case_bounds": [
+          0.013888888888888888,
+          0.125
+        ]
+      },
+      "2022": {
+        "clopper_pearson_95": [
+          0.0,
+          0.05868122393229262
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 61,
+        "events": 0,
+        "missing_among_selected": 11,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.0,
+          0.059243867898112784
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.1527777777777778
+        ]
+      },
+      "2023": {
+        "clopper_pearson_95": [
+          0.0,
+          0.05280304279363983
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 68,
+        "events": 0,
+        "missing_among_selected": 4,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          3.469446951953614e-18,
+          0.053471336520070495
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.05555555555555555
+        ]
+      },
+      "2024": {
+        "clopper_pearson_95": [
+          0.0004775804124221156,
+          0.10070152676914616
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 53,
+        "events": 1,
+        "missing_among_selected": 18,
+        "prevalence": 0.018867924528301886,
+        "status": "estimated",
+        "unresolved_among_selected": 1,
+        "wilson_95": [
+          0.0033384533882637596,
+          0.09942912052501233
+        ],
+        "worst_case_bounds": [
+          0.013888888888888888,
+          0.2777777777777778
+        ]
+      },
+      "2025": {
+        "clopper_pearson_95": [
+          0.0,
+          0.07251926366427737
+        ],
+        "eligible_projects": 70,
+        "evaluable_projects": 49,
+        "events": 0,
+        "missing_among_selected": 21,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          6.938893903907228e-18,
+          0.07269781922049634
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.3
+        ]
+      },
+      "2026": {
+        "clopper_pearson_95": [
+          0.0,
+          0.06603151424442182
+        ],
+        "eligible_projects": 70,
+        "evaluable_projects": 54,
+        "events": 0,
+        "missing_among_selected": 16,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.0,
+          0.06641358809089636
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.22857142857142856
+        ]
+      }
+    },
+    "independent_human_mouse_findings_in_both_directions": false,
+    "overall": {
+      "clopper_pearson_95": [
+        0.0005927483057624333,
+        0.017551807899637215
+      ],
+      "eligible_projects": 500,
+      "evaluable_projects": 409,
+      "events": 2,
+      "missing_among_selected": 90,
+      "prevalence": 0.004889975550122249,
+      "status": "estimated",
+      "unresolved_among_selected": 1,
+      "wilson_95": [
+        0.0013420335593665005,
+        0.017651840852117538
+      ],
+      "worst_case_bounds": [
+        0.004,
+        0.186
+      ]
+    },
+    "verified_human_mouse_findings_in_both_directions": true
+  },
+  "undisclosed_mycoplasma": {
+    "balanced_host_pooled_prevalence": 0.04391184310738766,
+    "by_host": {
+      "Human": {
+        "clopper_pearson_95": [
+          0.019973511746812958,
+          0.080546831745599
+        ],
+        "eligible_projects": 250,
+        "evaluable_projects": 208,
+        "events": 9,
+        "missing_among_selected": 17,
+        "prevalence": 0.04326923076923077,
+        "status": "estimated",
+        "unresolved_among_selected": 25,
+        "wilson_95": [
+          0.0229284716746781,
+          0.0801743814792037
+        ],
+        "worst_case_bounds": [
+          0.036,
+          0.204
+        ]
+      },
+      "Mouse": {
+        "clopper_pearson_95": [
+          0.020572643007679095,
+          0.08289077341640357
+        ],
+        "eligible_projects": 250,
+        "evaluable_projects": 202,
+        "events": 9,
+        "missing_among_selected": 28,
+        "prevalence": 0.04455445544554455,
+        "status": "estimated",
+        "unresolved_among_selected": 20,
+        "wilson_95": [
+          0.023614611369130335,
+          0.08249355044544338
+        ],
+        "worst_case_bounds": [
+          0.036,
+          0.228
+        ]
+      }
+    },
+    "by_species": {
+      "Acholeplasma laidlawii": {
+        "clopper_pearson_95": [
+          0.0,
+          0.008092364236161373
+        ],
+        "eligible_projects": 500,
+        "evaluable_projects": 454,
+        "events": 0,
+        "missing_among_selected": 45,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 1,
+        "wilson_95": [
+          0.0,
+          0.008390369082321497
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.092
+        ]
+      },
+      "Mycoplasma arginini": {
+        "clopper_pearson_95": [
+          0.0005386967650875124,
+          0.01596192942690082
+        ],
+        "eligible_projects": 500,
+        "evaluable_projects": 450,
+        "events": 2,
+        "missing_among_selected": 45,
+        "prevalence": 0.0044444444444444444,
+        "status": "estimated",
+        "unresolved_among_selected": 5,
+        "wilson_95": [
+          0.0012196743140761778,
+          0.016058295047890296
+        ],
+        "worst_case_bounds": [
+          0.004,
+          0.104
+        ]
+      },
+      "Mycoplasma fermentans": {
+        "clopper_pearson_95": [
+          5.564198595868486e-05,
+          0.012184028788255682
+        ],
+        "eligible_projects": 500,
+        "evaluable_projects": 455,
+        "events": 1,
+        "missing_among_selected": 45,
+        "prevalence": 0.002197802197802198,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.00038807146360277274,
+          0.012342815661784136
+        ],
+        "worst_case_bounds": [
+          0.002,
+          0.092
+        ]
+      },
+      "Mycoplasma hominis": {
+        "clopper_pearson_95": [
+          0.0,
+          0.008074650820035265
+        ],
+        "eligible_projects": 500,
+        "evaluable_projects": 455,
+        "events": 0,
+        "missing_among_selected": 45,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 0,
+        "wilson_95": [
+          0.0,
+          0.008372083095035416
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.09
+        ]
+      },
+      "Mycoplasma hyorhinis": {
+        "clopper_pearson_95": [
+          0.020417929276640837,
+          0.05905553496033307
+        ],
+        "eligible_projects": 500,
+        "evaluable_projects": 414,
+        "events": 15,
+        "missing_among_selected": 45,
+        "prevalence": 0.036231884057971016,
+        "status": "estimated",
+        "unresolved_among_selected": 41,
+        "wilson_95": [
+          0.022077894299320527,
+          0.05891325223795095
+        ],
+        "worst_case_bounds": [
+          0.03,
+          0.202
+        ]
+      },
+      "Mycoplasma orale": {
+        "clopper_pearson_95": [
+          5.6011280832393706e-05,
+          0.012264487587737946
+        ],
+        "eligible_projects": 500,
+        "evaluable_projects": 452,
+        "events": 1,
+        "missing_among_selected": 45,
+        "prevalence": 0.0022123893805309734,
+        "status": "estimated",
+        "unresolved_among_selected": 3,
+        "wilson_95": [
+          0.00039064786380859414,
+          0.012424024228121219
+        ],
+        "worst_case_bounds": [
+          0.002,
+          0.098
+        ]
+      },
+      "Mycoplasma pirum": {
+        "clopper_pearson_95": [
+          0.0,
+          0.008128025242778822
+        ],
+        "eligible_projects": 500,
+        "evaluable_projects": 452,
+        "events": 0,
+        "missing_among_selected": 45,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 3,
+        "wilson_95": [
+          0.0,
+          0.008427181745671725
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.096
+        ]
+      },
+      "Mycoplasma salivarium": {
+        "clopper_pearson_95": [
+          0.0,
+          0.008110155538798056
+        ],
+        "eligible_projects": 500,
+        "evaluable_projects": 453,
+        "events": 0,
+        "missing_among_selected": 45,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 2,
+        "wilson_95": [
+          0.0,
+          0.008408735123582246
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.094
+        ]
+      }
+    },
+    "by_year": {
+      "2020": {
+        "clopper_pearson_95": [
+          0.01701997118302033,
+          0.150133400670509
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 65,
+        "events": 4,
+        "missing_among_selected": 2,
+        "prevalence": 0.06153846153846154,
+        "status": "estimated",
+        "unresolved_among_selected": 5,
+        "wilson_95": [
+          0.024189054966350314,
+          0.14782151865523185
+        ],
+        "worst_case_bounds": [
+          0.05555555555555555,
+          0.1527777777777778
+        ]
+      },
+      "2021": {
+        "clopper_pearson_95": [
+          0.0,
+          0.05600908938663658
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 64,
+        "events": 0,
+        "missing_among_selected": 3,
+        "prevalence": 0.0,
+        "status": "estimated",
+        "unresolved_among_selected": 5,
+        "wilson_95": [
+          0.0,
+          0.0566240597928053
+        ],
+        "worst_case_bounds": [
+          0.0,
+          0.1111111111111111
+        ]
+      },
+      "2022": {
+        "clopper_pearson_95": [
+          0.025853840167968115,
+          0.17297832900420768
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 64,
+        "events": 5,
+        "missing_among_selected": 3,
+        "prevalence": 0.078125,
+        "status": "estimated",
+        "unresolved_among_selected": 5,
+        "wilson_95": [
+          0.03383117690855046,
+          0.170195373541629
+        ],
+        "worst_case_bounds": [
+          0.06944444444444445,
+          0.18055555555555555
+        ]
+      },
+      "2023": {
+        "clopper_pearson_95": [
+          0.004277894940531782,
+          0.12107066319620115
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 57,
+        "events": 2,
+        "missing_among_selected": 1,
+        "prevalence": 0.03508771929824561,
+        "status": "estimated",
+        "unresolved_among_selected": 14,
+        "wilson_95": [
+          0.009675664344932888,
+          0.11920781367625805
+        ],
+        "worst_case_bounds": [
+          0.027777777777777776,
+          0.2361111111111111
+        ]
+      },
+      "2024": {
+        "clopper_pearson_95": [
+          0.004203647239867672,
+          0.11907731088039213
+        ],
+        "eligible_projects": 72,
+        "evaluable_projects": 58,
+        "events": 2,
+        "missing_among_selected": 11,
+        "prevalence": 0.034482758620689655,
+        "status": "estimated",
+        "unresolved_among_selected": 3,
+        "wilson_95": [
+          0.00950792833116542,
+          0.1172914546431269
+        ],
+        "worst_case_bounds": [
+          0.027777777777777776,
+          0.2222222222222222
+        ]
+      },
+      "2025": {
+        "clopper_pearson_95": [
+          0.020946031439045013,
+          0.18210783638486022
+        ],
+        "eligible_projects": 70,
+        "evaluable_projects": 53,
+        "events": 4,
+        "missing_among_selected": 13,
+        "prevalence": 0.07547169811320754,
+        "status": "estimated",
+        "unresolved_among_selected": 4,
+        "wilson_95": [
+          0.0297395550869467,
+          0.1785847748365322
+        ],
+        "worst_case_bounds": [
+          0.05714285714285714,
+          0.3
+        ]
+      },
+      "2026": {
+        "clopper_pearson_95": [
+          0.0005165564975932874,
+          0.10854176396840691
+        ],
+        "eligible_projects": 70,
+        "evaluable_projects": 49,
+        "events": 1,
+        "missing_among_selected": 12,
+        "prevalence": 0.02040816326530612,
+        "status": "estimated",
+        "unresolved_among_selected": 9,
+        "wilson_95": [
+          0.0036116725898252475,
+          0.10693521523391614
+        ],
+        "worst_case_bounds": [
+          0.014285714285714285,
+          0.3142857142857143
+        ]
+      }
+    },
+    "difference_from_historical_percentage_points": -6.353557750453538,
+    "overall": {
+      "clopper_pearson_95": [
+        0.02622370497198183,
+        0.06849906228457885
+      ],
+      "eligible_projects": 500,
+      "evaluable_projects": 410,
+      "events": 18,
+      "missing_among_selected": 45,
+      "prevalence": 0.04390243902439024,
+      "status": "estimated",
+      "unresolved_among_selected": 45,
+      "wilson_95": [
+        0.027948151276880846,
+        0.06832412394230233
+      ],
+      "worst_case_bounds": [
+        0.036,
+        0.216
+      ]
+    }
+  }
+}
