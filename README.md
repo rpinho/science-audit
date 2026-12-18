@@ -1,6 +1,7 @@
 # The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
+[![v7.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25380647.svg)](https://doi.org/10.5281/zenodo.25380647)
 [![v6.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25361836.svg)](https://doi.org/10.5281/zenodo.25361836)
 [![v5.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25349464.svg)](https://doi.org/10.5281/zenodo.25349464)
 [![v4.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25336936.svg)](https://doi.org/10.5281/zenodo.25336936)
@@ -23,6 +24,8 @@ I classified confirmed discrepancies across two probability-sampled corpus audit
 ## v7.0.0 Update
 
 Release `v7.0.0` adds the [Mycoplasma and host-species census](mycoplasma_cell_culture_census/). In public cell-culture RNA-seq from 2020–2026, 18 of 410 assessable projects (4.39%) had undisclosed Mycoplasma signal and 2 of 409 (0.49%) had an undisclosed host-species mismatch. All nine samples from one project that reported negative testing showed sequence consistent with *Mycoplasma hyorhinis*. The release includes aggregate results, the frozen protocol and amendments, figures, scorer source and a Codex referee's Round 2 ACCEPT.
+
+Pinho, R. (2026). *Mycoplasma and Host-Species Mismatches in Public Cell-Culture RNA-seq, 2020–2026* (v7.0.0). Zenodo. [10.5281/zenodo.25380647](https://doi.org/10.5281/zenodo.25380647)
 
 ## v6.0.0 Update
 

@@ -1,5 +1,7 @@
 # Mycoplasma and host-species mismatches in public cell-culture RNA-seq
 
+[![v7.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25380647.svg)](https://doi.org/10.5281/zenodo.25380647)
+
 About **1 in 23** of the projects we could assess had undisclosed traces of Mycoplasma, bacteria that can silently contaminate lab cell cultures. We found the signal in **18 of 410 projects (4.39%)** from 2020–2026. The Wilson 95% confidence interval was **2.79%–6.83%**. If all missing and unresolved projects were counted first as no events and then as events, the range across the 500 selected projects would be **3.6%–21.6%**.
 
 In **2 of 409 projects (0.49%)**, the main species signal in the archived reads differed from the stated host species and the discrepancy was undisclosed. Both were labeled human and showed predominantly mouse sequence.
@@ -16,7 +18,7 @@ Olarerin-George and Hogenesch (2015, *Nucleic Acids Research* 43, 2535–2542) f
 
 The audit drew human and mouse cancer or stem-cell culture projects from public archive records with affirmative evidence of eligible lab cultures. Only projects whose results could be classified contributed to the headline denominators. The archive search and year quotas define the population these numbers describe.
 
-- [Full audit and technical figure](MYCOPLASMA_SPECIES_AUDIT.md) · [Multi-panel PNG](figures/mycoplasma_species_audit.png)
+- [Full audit](MYCOPLASMA_SPECIES_AUDIT.md) · [Multi-panel PNG](figures/mycoplasma_species_audit.png)
 - [Frozen protocol](PROTOCOL_FROZEN.md) · [Amendments](AMENDMENTS.md) · [Freeze manifest](FREEZE_MANIFEST.json)
 - [Aggregate results](results/summary.json) · [Privacy scan](results/privacy_scan.json)
 - [Marker index builder and scorer](src/marker_index.cpp) · [FASTQ parser](src/fastq_prefix.py)
@@ -26,3 +28,7 @@ The source files show how the marker index is built and scored and how reads are
 ## AI assistance and review
 
 Ricardo Pinho directed the audit. Codex CLI assisted with the analysis and a separate Codex CLI referee reviewed the redacted work. Round 1 requested major revisions. Round 2 returned **ACCEPT** after reviewing the amended audit. [Round 1](referee/REFEREE_R1_CODEX.md), [response](referee/RESPONSE_R1.md), [Round 2](referee/REFEREE_R2_CODEX.md).
+
+## Citation
+
+Pinho, R. (2026). *Mycoplasma and Host-Species Mismatches in Public Cell-Culture RNA-seq, 2020–2026* (v7.0.0). Zenodo. [10.5281/zenodo.25380647](https://doi.org/10.5281/zenodo.25380647)
