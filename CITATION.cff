@@ -1,45 +1,28 @@
 cff-version: 1.2.0
-title: "The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits (2026)"
+title: "Screening 200 Economics Replication Packages for Stata and R Random Number Sequences"
 message: "If you use this rubric, synthesis, referee reports, or aggregate results, please cite it using the metadata below."
 type: dataset
 authors:
   - family-names: Pinho
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
-version: "4.0.0"
-date-released: "2026-12-17"
+version: "8.0.0"
+date-released: "2026-12-19"
 license:
   - CC-BY-4.0
   - MIT
-doi: "10.5281/zenodo.25336936"
-repository-code: "https://github.com/rpinho/conclusion-impact-pyramid-2026"
+doi: "10.5281/zenodo.25421814"
+repository-code: "https://github.com/rpinho/science-audit"
 keywords:
   - open science
   - metascience
   - scientific integrity
   - reproducibility
-  - conclusion impact
-  - clinical trials
-  - source data
-  - blind referee
+  - economics
+  - pseudorandom sequences
 abstract: >-
-  Cross-study evaluation of error severity across six scientific datasets: two
-  probability-sampled corpus audits (15,363 PMC Open Access randomized clinical trials
-  and 994 Nature Portfolio papers with Excel Source Data) and four public third-party
-  meta-audits or case series (Simmons Research/008, @melissa Alzheimer's image pairs,
-  Audit Science page 1 outcome filter, and Blacklight/Metascience Observatory RNG cases).
-  Confirmed discrepancies were graded on a four-tier consequence rubric (Tier 1 cosmetic/display,
-  Tier 2 secondary/control, Tier 3 primary conclusion/endpoint affected, Tier U unassessable)
-  and checked by cross-model blind AI referees (Claude and Codex). Release v2.0.0 added the
-  Arm B BMJ/Lancet OA Medical Pyramid and expanded n=30 random-sample audits of Blacklight
-  Science RNG and Simmons Research/009. Release v3.0.0 added a two-phase Oncology (N=1,000;
-  613 checkable) and Alzheimer's/dementia (N=837; 520 checkable) clinical-trial audit
-  comparing regex-only checks (27.3%/20.9%) against full dual-AI blind reads (69.0%/61.6%;
-  conclusion-changing Tier 3a 3.3%/0.9%). Release v4.0.0 adds a ClinicalTrials.gov vs.
-  published paper audit (120 blind Phase 2/3 pairs: Industry 10.0% vs. Academic/NIH 26.7%
-  material discrepancies, p=0.032, 0/60 final conclusion-changing each, with Phase 3 and
-  sponsor-style caveats) plus a 17,269-trial FDA/generic-repurposing/peptide results-submission
-  census (85.7% vs. 87.0% when FDA-regulated; 87% of generic repurposing academic-led with
-  ~60% unposted; peptides 443 vs. 1,011 median days). The analysis and blind referee checks
-  were executed by AI agents under Ricardo Pinho's direction; not peer-reviewed. Zero private
-  cohort identifiers are published.
+  In 105 evaluable deposits among 200 eligible economics replication packages,
+  we found zero matches for the tested Stata and R random number sequences.
+  Separate checks left 1,726 records unresolved. This screen cannot estimate
+  error prevalence. AI agents did the analysis and computational checks
+  under Ricardo Pinho's direction.

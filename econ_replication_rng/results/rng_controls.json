@@ -1,0 +1,16 @@
+{
+  "positive_controls": 10,
+  "recovered": 10,
+  "negative_columns": 28,
+  "negative_windows": 2305,
+  "false_positive_windows": 0,
+  "other_unexpected_hits": 0,
+  "stata_published_prefix_checks": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "deepest_zero_based_offset": 4999999,
+  "pass": true
+}

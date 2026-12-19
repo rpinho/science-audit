@@ -1,6 +1,7 @@
 # The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
+[![v8.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25421814.svg)](https://doi.org/10.5281/zenodo.25421814)
 [![v7.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25380647.svg)](https://doi.org/10.5281/zenodo.25380647)
 [![v6.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25361836.svg)](https://doi.org/10.5281/zenodo.25361836)
 [![v5.0.0 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25349464.svg)](https://doi.org/10.5281/zenodo.25349464)
@@ -20,6 +21,10 @@ This is unrefereed open-science work directed by me and executed with AI agents 
 ## Method in One Sentence
 
 I classified confirmed discrepancies across two probability-sampled corpus audits and four public third-party sleuth datasets under an operational four-tier consequence rubric ([`RUBRIC.md`](RUBRIC.md)) and had an independent cross-model blind AI referee audit every cohort.
+
+## v8.0.0 Update
+
+[Economics replication screening](econ_replication_rng/) covered 200 eligible Harvard Dataverse deposits. We found no matches to the tested Stata and R sequences in 105 evaluable deposits. Separate checks left 1,726 input references and column pairs unresolved. These counts do not measure replication failures. The public archive includes the aggregate checks and omits individual case evidence.
 
 ## v7.0.0 Update
 

@@ -1,0 +1,91 @@
+{
+  "total_hits": 0,
+  "pass": true,
+  "positive_controls_pass": true,
+  "positive_controls": {
+    "text": {
+      "doi": 1,
+      "registry_url": 1,
+      "author_name": 1,
+      "archival_filename": 1,
+      "paper_or_dataset_title": 1,
+      "known_registry_id": 1
+    },
+    "pixels_ocr": {
+      "doi": 1,
+      "author_name": 1,
+      "known_registry_id": 1
+    },
+    "metadata": {
+      "archival_filename": 1
+    }
+  },
+  "observed_vocabulary_size": {
+    "author_name": 7112,
+    "archival_filename": 28681,
+    "paper_or_dataset_title": 3358,
+    "known_registry_id": 2977
+  },
+  "scanned": [
+    {
+      "artifact": "ECON_REPLICATION_AUDIT.md",
+      "channel": "text",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "FREEZE_MANIFEST.json",
+      "channel": "text",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "PROTOCOL_FROZEN.md",
+      "channel": "text",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "figures/econ_replication_audit.png",
+      "channel": "pixels_ocr",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "figures/econ_replication_audit.png",
+      "channel": "metadata",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "figures/econ_replication_eli5_card.png",
+      "channel": "pixels_ocr",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "figures/econ_replication_eli5_card.png",
+      "channel": "metadata",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "referee/REFEREE_R1_CODEX.md",
+      "channel": "text",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "referee/REFEREE_R2_CODEX.md",
+      "channel": "text",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "referee/RESPONSE_R1.md",
+      "channel": "text",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "results/rng_controls.json",
+      "channel": "text",
+      "hits_by_rule": {}
+    },
+    {
+      "artifact": "results/summary.json",
+      "channel": "text",
+      "hits_by_rule": {}
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "frozen_at_utc": "2026-12-18T00:34:05.282017+00:00",
+  "sha256": {
+    "PROTOCOL_FROZEN.md": "d0ba4bd21542e3819821432f7d99d752c91e2d07ebf5b824f4d2b0b96e92d692",
+    "private/probe.json": "c2e5513cdf7b168467d270009883165bac629b4d1b3c9d3a9a92c9f6c0a94b2b",
+    "private/collections.json": "66813c369c5716572b1a0a8ec85c0e4335ac1ab938b3297b47e23cfdc37656cd"
+  }
+}

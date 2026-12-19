@@ -1,0 +1,169 @@
+{
+  "archive_window": [
+    2020,
+    2026
+  ],
+  "sampling_seed": 20261217,
+  "target_packages": 200,
+  "frame_count": 1712,
+  "frame_collections": 5,
+  "contributing_collections": 5,
+  "deposits_attempted": 397,
+  "deposits_screened": 397,
+  "eligible_packages": 200,
+  "minimum_sample_met": true,
+  "target_met": true,
+  "screening_outcomes": {
+    "no_usable_table_and_script": 197,
+    "eligible": 200
+  },
+  "counts": {
+    "code_files": 3431,
+    "table_files": 522,
+    "tables": 759,
+    "examined_rows": 4212109,
+    "partial_tables": 12,
+    "numeric_column_cap_tables": 9,
+    "compared_pairs": 153947,
+    "numeric_columns": 13754,
+    "rng_windows": 2882658,
+    "readme_files": 254,
+    "output_files": 585,
+    "summary_rows": 571,
+    "linked_summary_rows": 0,
+    "bundled_text_files": 388,
+    "bundled_files": 3008
+  },
+  "limits_selected": {
+    "byte_cap": 337,
+    "table_file_limit": 7313,
+    "readme_parse": 67,
+    "output_file_limit": 1717,
+    "table_parse": 133,
+    "code_file_limit": 708,
+    "output_parse": 17,
+    "unsupported_archive": 231,
+    "readme_file_limit": 1,
+    "nested_archive": 4,
+    "code_parse": 27,
+    "zip_uninspected": 31,
+    "malformed_zip": 1
+  },
+  "limits_all_screened": {
+    "unsupported_archive": 312,
+    "byte_cap": 401,
+    "table_file_limit": 7313,
+    "readme_parse": 67,
+    "zip_uninspected": 86,
+    "output_file_limit": 1717,
+    "table_parse": 133,
+    "code_file_limit": 708,
+    "output_parse": 17,
+    "readme_file_limit": 1,
+    "nested_archive": 8,
+    "code_parse": 27,
+    "http_400_curl_0": 1,
+    "malformed_zip": 1
+  },
+  "bytes_downloaded_screened": 638946379,
+  "rng_controls": {
+    "positive_controls": 10,
+    "recovered": 10,
+    "negative_columns": 28,
+    "negative_windows": 2305,
+    "false_positive_windows": 0,
+    "other_unexpected_hits": 0,
+    "stata_published_prefix_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "deepest_zero_based_offset": 4999999,
+    "pass": true
+  },
+  "rng_matched_windows": 0,
+  "package_screen_flag_rates": {
+    "rng": {
+      "packages_with_flag": 0,
+      "packages_evaluated": 105,
+      "proportion": 0.0,
+      "wilson_95": [
+        0,
+        0.035294076929109894
+      ],
+      "clopper_pearson_95": [
+        0,
+        0.03452221412650563
+      ]
+    },
+    "duplicate": {
+      "packages_with_flag": 40,
+      "packages_evaluated": 158,
+      "proportion": 0.25316455696202533,
+      "wilson_95": [
+        0.19177661448256408,
+        0.32627024095009105
+      ],
+      "clopper_pearson_95": [
+        0.18743459334954968,
+        0.3283930967389136
+      ]
+    },
+    "summary_feasibility": {
+      "packages_with_flag": 0,
+      "packages_evaluated": 4,
+      "proportion": 0.0,
+      "wilson_95": [
+        0,
+        0.4898908364545973
+      ],
+      "clopper_pearson_95": [
+        0,
+        0.6023646356164746
+      ]
+    },
+    "summary_link": {
+      "packages_with_flag": 0,
+      "packages_evaluated": 0,
+      "proportion": null,
+      "wilson_95": null,
+      "clopper_pearson_95": null
+    },
+    "artifact": {
+      "packages_with_flag": 119,
+      "packages_evaluated": 200,
+      "proportion": 0.595,
+      "wilson_95": [
+        0.525797100813387,
+        0.6606222871749323
+      ],
+      "clopper_pearson_95": [
+        0.5234750247167229,
+        0.6636651699453826
+      ]
+    }
+  },
+  "packages_with_any_screen_flag": 137,
+  "candidate_decisions_by_check": {
+    "artifact": {
+      "unresolved": 1535,
+      "documented_access_dependency": 6,
+      "declared_simulation": 6
+    },
+    "duplicate": {
+      "unresolved": 191,
+      "documented_derivation": 4
+    }
+  },
+  "candidate_decisions": {
+    "unresolved": 1726,
+    "documented_access_dependency": 6,
+    "declared_simulation": 6,
+    "documented_derivation": 4
+  },
+  "packages_with_unresolved_candidates": 137,
+  "confirmed_unexplained_discrepancies": null,
+  "underlying_discrepancy_prevalence": null,
+  "inference_scope": "bounded package-level screening flags conditional on evaluability"
+}
