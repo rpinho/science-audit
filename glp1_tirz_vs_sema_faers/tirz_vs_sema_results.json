@@ -1,0 +1,4300 @@
+{
+  "schema_version": 1,
+  "source": {
+    "mode": "live_openFDA",
+    "index_last_updated": "2026-10-28"
+  },
+  "scipy_version": "1.18.1",
+  "methods": {
+    "orientation": "Tirzepatide versus semaglutide",
+    "table": "Rows tirzepatide and semaglutide, columns signal and all other reports",
+    "pooling": "Sum of brand counts, cross-brand report overlap unknown",
+    "woolf": "95% log-Woolf CI, with 0.5 added to all four cells if any cell is zero and both outcome categories occur",
+    "tests": "Two-sided Fisher and uncorrected Pearson chi-square with 1 df on original cells. Zero p implies floating-point underflow. Prefer Fisher when any expected cell is below 5.",
+    "missing_joints": "Sharp nonprobabilistic bounds; infinity is encoded as a string",
+    "report_gate": {
+      "required_comparisons": [
+        [
+          "all_reports",
+          "weight_loss"
+        ],
+        [
+          "all_reports",
+          "diabetes"
+        ],
+        [
+          "serious_only",
+          "pooled"
+        ],
+        [
+          "serious_only",
+          "weight_loss"
+        ],
+        [
+          "serious_only",
+          "diabetes"
+        ]
+      ],
+      "alpha": 0.05,
+      "rule": "Common point direction and all Woolf intervals exclude one in that direction. Holm across all 14 on maximum required two-sided Fisher p (1 if directions differ), with unassessed signals treated as 1 for adjustment."
+    }
+  },
+  "cohorts": {
+    "mounjaro_brand": {
+      "name": "Mounjaro",
+      "initial_us_approval_year": 2022,
+      "total": 97103,
+      "serious": 25090,
+      "serious_fraction": 0.2583854257849912,
+      "by_first_receipt_year": {
+        "2016": 6,
+        "2017": 5,
+        "2018": 3,
+        "2019": 22,
+        "2020": 30,
+        "2021": 28,
+        "2022": 5008,
+        "2023": 20673,
+        "2024": 21982,
+        "2025": 30311,
+        "2026": 19035
+      },
+      "unallocated_first_receipt_year": 0,
+      "count_before_us_approval_year": 94,
+      "signal_counts": {
+        "accidental_overdose": {
+          "all": 1397,
+          "serious": 28,
+          "serious_count_bounds": [
+            0,
+            1397
+          ]
+        },
+        "overdose": {
+          "all": 496,
+          "serious": 63,
+          "serious_count_bounds": [
+            0,
+            496
+          ]
+        },
+        "incorrect_dose": {
+          "all": 17403,
+          "serious": 307,
+          "serious_count_bounds": [
+            0,
+            17403
+          ]
+        },
+        "underdose": {
+          "all": 165,
+          "serious": 14,
+          "serious_count_bounds": [
+            0,
+            165
+          ]
+        },
+        "product_quality": {
+          "all": 27,
+          "serious": 10,
+          "serious_count_bounds": [
+            0,
+            27
+          ]
+        },
+        "pancreatitis": {
+          "all": 1369,
+          "serious": 1366,
+          "serious_count_bounds": [
+            0,
+            1369
+          ]
+        },
+        "gastroparesis": {
+          "all": 1613,
+          "serious": 1383,
+          "serious_count_bounds": [
+            0,
+            1613
+          ]
+        },
+        "suicidal_ideation": {
+          "all": 342,
+          "serious": 334,
+          "serious_count_bounds": [
+            0,
+            342
+          ]
+        },
+        "tachycardia_hr": {
+          "all": 1060,
+          "serious": 669,
+          "serious_count_bounds": [
+            0,
+            1060
+          ]
+        },
+        "dysesthesia_skin": {
+          "all": 579,
+          "serious": 267,
+          "serious_count_bounds": [
+            0,
+            579
+          ]
+        },
+        "naion_optic": {
+          "all": 291,
+          "serious": 289,
+          "serious_count_bounds": [
+            0,
+            291
+          ]
+        },
+        "hypoglycaemia": {
+          "all": 657,
+          "serious": 355,
+          "serious_count_bounds": [
+            0,
+            657
+          ]
+        },
+        "vomiting": {
+          "all": 5170,
+          "serious": 2762,
+          "serious_count_bounds": [
+            0,
+            5170
+          ]
+        },
+        "dehydration_aki": {
+          "all": 1728,
+          "serious": 1402,
+          "serious_count_bounds": [
+            0,
+            1728
+          ]
+        }
+      },
+      "top_30_reactions": []
+    },
+    "zepbound_brand": {
+      "name": "Zepbound",
+      "initial_us_approval_year": 2023,
+      "total": 80740,
+      "serious": 5819,
+      "serious_fraction": 0.0720708446866485,
+      "by_first_receipt_year": {
+        "2015": 1,
+        "2017": 1,
+        "2018": 1,
+        "2019": 4,
+        "2020": 3,
+        "2021": 8,
+        "2022": 13,
+        "2023": 40,
+        "2024": 10545,
+        "2025": 30792,
+        "2026": 39332
+      },
+      "unallocated_first_receipt_year": 0,
+      "count_before_us_approval_year": 31,
+      "signal_counts": {
+        "accidental_overdose": {
+          "all": 695,
+          "serious": 11,
+          "serious_count_bounds": [
+            0,
+            695
+          ]
+        },
+        "overdose": {
+          "all": 398,
+          "serious": 15,
+          "serious_count_bounds": [
+            0,
+            398
+          ]
+        },
+        "incorrect_dose": {
+          "all": 14733,
+          "serious": 113,
+          "serious_count_bounds": [
+            0,
+            5819
+          ]
+        },
+        "underdose": {
+          "all": 397,
+          "serious": 0,
+          "serious_count_bounds": [
+            0,
+            397
+          ]
+        },
+        "product_quality": {
+          "all": 7,
+          "serious": 2,
+          "serious_count_bounds": [
+            0,
+            7
+          ]
+        },
+        "pancreatitis": {
+          "all": 373,
+          "serious": 373,
+          "serious_count_bounds": [
+            0,
+            373
+          ]
+        },
+        "gastroparesis": {
+          "all": 220,
+          "serious": 135,
+          "serious_count_bounds": [
+            0,
+            220
+          ]
+        },
+        "suicidal_ideation": {
+          "all": 113,
+          "serious": 105,
+          "serious_count_bounds": [
+            0,
+            113
+          ]
+        },
+        "tachycardia_hr": {
+          "all": 682,
+          "serious": 154,
+          "serious_count_bounds": [
+            0,
+            682
+          ]
+        },
+        "dysesthesia_skin": {
+          "all": 448,
+          "serious": 58,
+          "serious_count_bounds": [
+            0,
+            448
+          ]
+        },
+        "naion_optic": {
+          "all": 72,
+          "serious": 71,
+          "serious_count_bounds": [
+            0,
+            72
+          ]
+        },
+        "hypoglycaemia": {
+          "all": 106,
+          "serious": 28,
+          "serious_count_bounds": [
+            0,
+            106
+          ]
+        },
+        "vomiting": {
+          "all": 3887,
+          "serious": 601,
+          "serious_count_bounds": [
+            0,
+            3887
+          ]
+        },
+        "dehydration_aki": {
+          "all": 822,
+          "serious": 383,
+          "serious_count_bounds": [
+            0,
+            822
+          ]
+        }
+      },
+      "top_30_reactions": []
+    },
+    "ozempic_brand": {
+      "name": "Ozempic",
+      "initial_us_approval_year": 2017,
+      "total": 70735,
+      "serious": 35082,
+      "serious_fraction": 0.49596380858132466,
+      "by_first_receipt_year": {
+        "2013": 2,
+        "2014": 3,
+        "2015": 7,
+        "2016": 12,
+        "2017": 13,
+        "2018": 1140,
+        "2019": 1591,
+        "2020": 3035,
+        "2021": 3735,
+        "2022": 5302,
+        "2023": 8471,
+        "2024": 12882,
+        "2025": 18615,
+        "2026": 15927
+      },
+      "unallocated_first_receipt_year": 0,
+      "count_before_us_approval_year": 24,
+      "signal_counts": {
+        "accidental_overdose": {
+          "all": 137,
+          "serious": 78,
+          "serious_count_bounds": [
+            0,
+            137
+          ]
+        },
+        "overdose": {
+          "all": 201,
+          "serious": 129,
+          "serious_count_bounds": [
+            0,
+            201
+          ]
+        },
+        "incorrect_dose": {
+          "all": 900,
+          "serious": 249,
+          "serious_count_bounds": [
+            0,
+            900
+          ]
+        },
+        "underdose": {
+          "all": 64,
+          "serious": 29,
+          "serious_count_bounds": [
+            0,
+            64
+          ]
+        },
+        "product_quality": {
+          "all": 173,
+          "serious": 49,
+          "serious_count_bounds": [
+            0,
+            173
+          ]
+        },
+        "pancreatitis": {
+          "all": 1436,
+          "serious": 1429,
+          "serious_count_bounds": [
+            0,
+            1436
+          ]
+        },
+        "gastroparesis": {
+          "all": 4025,
+          "serious": 3982,
+          "serious_count_bounds": [
+            0,
+            4025
+          ]
+        },
+        "suicidal_ideation": {
+          "all": 460,
+          "serious": 456,
+          "serious_count_bounds": [
+            0,
+            460
+          ]
+        },
+        "tachycardia_hr": {
+          "all": 944,
+          "serious": 560,
+          "serious_count_bounds": [
+            0,
+            944
+          ]
+        },
+        "dysesthesia_skin": {
+          "all": 592,
+          "serious": 218,
+          "serious_count_bounds": [
+            0,
+            592
+          ]
+        },
+        "naion_optic": {
+          "all": 1109,
+          "serious": 1101,
+          "serious_count_bounds": [
+            0,
+            1109
+          ]
+        },
+        "hypoglycaemia": {
+          "all": 384,
+          "serious": 304,
+          "serious_count_bounds": [
+            0,
+            384
+          ]
+        },
+        "vomiting": {
+          "all": 6675,
+          "serious": 4138,
+          "serious_count_bounds": [
+            0,
+            6675
+          ]
+        },
+        "dehydration_aki": {
+          "all": 2455,
+          "serious": 2205,
+          "serious_count_bounds": [
+            0,
+            2455
+          ]
+        }
+      },
+      "top_30_reactions": []
+    },
+    "wegovy_brand": {
+      "name": "Wegovy",
+      "initial_us_approval_year": 2021,
+      "total": 25919,
+      "serious": 11451,
+      "serious_fraction": 0.44179945213935723,
+      "by_first_receipt_year": {
+        "2016": 1,
+        "2017": 2,
+        "2019": 6,
+        "2020": 9,
+        "2021": 579,
+        "2022": 1288,
+        "2023": 1496,
+        "2024": 3497,
+        "2025": 5842,
+        "2026": 13199
+      },
+      "unallocated_first_receipt_year": 0,
+      "count_before_us_approval_year": 18,
+      "signal_counts": {
+        "accidental_overdose": {
+          "all": 17,
+          "serious": 9,
+          "serious_count_bounds": [
+            0,
+            17
+          ]
+        },
+        "overdose": {
+          "all": 32,
+          "serious": 29,
+          "serious_count_bounds": [
+            0,
+            32
+          ]
+        },
+        "incorrect_dose": {
+          "all": 207,
+          "serious": 65,
+          "serious_count_bounds": [
+            0,
+            207
+          ]
+        },
+        "underdose": {
+          "all": 8,
+          "serious": 3,
+          "serious_count_bounds": [
+            0,
+            8
+          ]
+        },
+        "product_quality": {
+          "all": 116,
+          "serious": 16,
+          "serious_count_bounds": [
+            0,
+            116
+          ]
+        },
+        "pancreatitis": {
+          "all": 324,
+          "serious": 323,
+          "serious_count_bounds": [
+            0,
+            324
+          ]
+        },
+        "gastroparesis": {
+          "all": 390,
+          "serious": 382,
+          "serious_count_bounds": [
+            0,
+            390
+          ]
+        },
+        "suicidal_ideation": {
+          "all": 212,
+          "serious": 207,
+          "serious_count_bounds": [
+            0,
+            212
+          ]
+        },
+        "tachycardia_hr": {
+          "all": 485,
+          "serious": 308,
+          "serious_count_bounds": [
+            0,
+            485
+          ]
+        },
+        "dysesthesia_skin": {
+          "all": 667,
+          "serious": 175,
+          "serious_count_bounds": [
+            0,
+            667
+          ]
+        },
+        "naion_optic": {
+          "all": 366,
+          "serious": 363,
+          "serious_count_bounds": [
+            0,
+            366
+          ]
+        },
+        "hypoglycaemia": {
+          "all": 111,
+          "serious": 75,
+          "serious_count_bounds": [
+            0,
+            111
+          ]
+        },
+        "vomiting": {
+          "all": 2195,
+          "serious": 1160,
+          "serious_count_bounds": [
+            0,
+            2195
+          ]
+        },
+        "dehydration_aki": {
+          "all": 600,
+          "serious": 493,
+          "serious_count_bounds": [
+            0,
+            600
+          ]
+        }
+      },
+      "top_30_reactions": []
+    }
+  },
+  "comparisons": {
+    "pooled": {
+      "brands": {
+        "tirzepatide": [
+          "mounjaro_brand",
+          "zepbound_brand"
+        ],
+        "semaglutide": [
+          "ozempic_brand",
+          "wegovy_brand"
+        ]
+      },
+      "all_reports": [
+        177843,
+        96654
+      ],
+      "serious_only": [
+        30909,
+        46533
+      ]
+    },
+    "weight_loss": {
+      "brands": {
+        "tirzepatide": [
+          "zepbound_brand"
+        ],
+        "semaglutide": [
+          "wegovy_brand"
+        ]
+      },
+      "all_reports": [
+        80740,
+        25919
+      ],
+      "serious_only": [
+        5819,
+        11451
+      ]
+    },
+    "diabetes": {
+      "brands": {
+        "tirzepatide": [
+          "mounjaro_brand"
+        ],
+        "semaglutide": [
+          "ozempic_brand"
+        ]
+      },
+      "all_reports": [
+        97103,
+        70735
+      ],
+      "serious_only": [
+        25090,
+        35082
+      ]
+    }
+  },
+  "common_calendar_windows": {
+    "weight_loss": {
+      "start_year": 2024,
+      "status": "bounded",
+      "total_in_window": [
+        80669,
+        22538
+      ],
+      "fraction_in_window": [
+        0.9991206341342581,
+        0.8695551525907635
+      ]
+    },
+    "diabetes": {
+      "start_year": 2023,
+      "status": "bounded",
+      "total_in_window": [
+        92001,
+        55895
+      ],
+      "fraction_in_window": [
+        0.9474578540312864,
+        0.7902028698664028
+      ]
+    }
+  },
+  "signals": {
+    "accidental_overdose": {
+      "label": "Accidental overdose",
+      "meddra_terms": [
+        "Accidental overdose"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              2092,
+              175751
+            ],
+            [
+              154,
+              96500
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.011763184381729953,
+          "semaglutide_reporting_fraction": 0.0015933122271194157,
+          "point_direction": "higher_tirzepatide",
+          "ror": 7.4588258609971145,
+          "woolf_95_ci": [
+            6.33165281324673,
+            8.786660429056507
+          ],
+          "woolf_log_variance": 0.0069875705281343065,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.1105758588778175e-223,
+          "pearson_chi_square": 798.079143520127,
+          "pearson_p": 1.4115313357421665e-175,
+          "min_expected_cell": 790.8461076077334
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              695,
+              80045
+            ],
+            [
+              17,
+              25902
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.008607877136487491,
+          "semaglutide_reporting_fraction": 0.000655889501909796,
+          "point_direction": "higher_tirzepatide",
+          "ror": 13.229242374693646,
+          "woolf_95_ci": [
+            8.175043397988432,
+            21.408186512068422
+          ],
+          "woolf_log_variance": 0.060313478362700956,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.9238865248165626e-61,
+          "pearson_chi_square": 187.10579090726625,
+          "pearson_p": 1.3617559878931257e-42,
+          "min_expected_cell": 173.0217609390675
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              1397,
+              95706
+            ],
+            [
+              137,
+              70598
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.014386785166266748,
+          "semaglutide_reporting_fraction": 0.0019368063900473598,
+          "point_direction": "higher_tirzepatide",
+          "ror": 7.521926258046045,
+          "woolf_95_ci": [
+            6.309669379712794,
+            8.967090227167809
+          ],
+          "woolf_log_variance": 0.008039703059371,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 3.4442531332729855e-186,
+          "pearson_chi_square": 700.432789567498,
+          "pearson_p": 2.407638396890991e-154,
+          "min_expected_cell": 646.5013286621623
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              39,
+              30870
+            ],
+            [
+              87,
+              46446
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0012617684169659322,
+          "semaglutide_reporting_fraction": 0.001869640900006447,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.6744613116182434,
+          "woolf_95_ci": [
+            0.4621756511795345,
+            0.9842536267517341
+          ],
+          "woolf_log_variance": 0.03718920280389907,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.04485138209851253,
+          "pearson_chi_square": 4.224814195386687,
+          "pearson_p": 0.039836980696343297,
+          "min_expected_cell": 50.28968776632835
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              11,
+              5808
+            ],
+            [
+              9,
+              11442
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.001890359168241966,
+          "semaglutide_reporting_fraction": 0.0007859575582918522,
+          "point_direction": "higher_tirzepatide",
+          "ror": 2.407828282828283,
+          "woolf_95_ci": [
+            0.9972249995689741,
+            5.813770254550059
+          ],
+          "woolf_log_variance": 0.20227977563690486,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.05677555086419931,
+          "pearson_chi_square": 4.068357197114414,
+          "pearson_p": 0.04369374913253837,
+          "min_expected_cell": 6.738853503184713
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              28,
+              25062
+            ],
+            [
+              78,
+              35004
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0011159824631327222,
+          "semaglutide_reporting_fraction": 0.002223362408072516,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.5013781207221475,
+          "woolf_95_ci": [
+            0.3254679431023444,
+            0.7723649141685978
+          ],
+          "woolf_log_variance": 0.04860326774384437,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0014845522787446087,
+          "pearson_chi_square": 10.200892793762614,
+          "pearson_p": 0.0014037267818637314,
+          "min_expected_cell": 44.19896297281127
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 8.323146982261905,
+          "weight_loss_to_diabetes_ror_ratio": 1.75875725457194,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            1.0535714985547395,
+            2.935944152582556
+          ],
+          "woolf_between_strata_p": 0.030805990138781658
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 0.6638581336932028,
+          "weight_loss_to_diabetes_ror_ratio": 4.802419936793866,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            1.799319871794489,
+            12.817752758054013
+          ],
+          "woolf_between_strata_p": 0.0017319922398400288
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            624,
+            695
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            17
+          ],
+          "ror_bounds": [
+            10.327355568375141,
+            "infinity"
+          ],
+          "can_be_below_one": false,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            1397
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            137
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": true,
+        "weight_loss": false,
+        "diabetes": true
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "overdose": {
+      "label": "Overdose",
+      "meddra_terms": [
+        "Overdose"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              894,
+              176949
+            ],
+            [
+              233,
+              96421
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.005026905753951519,
+          "semaglutide_reporting_fraction": 0.00241066070726509,
+          "point_direction": "higher_tirzepatide",
+          "ror": 2.090764495392904,
+          "woolf_95_ci": [
+            1.8096805104489238,
+            2.4155071295491632
+          ],
+          "woolf_log_variance": 0.005426436256792871,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.6324747718890958e-26,
+          "pearson_chi_square": 104.82775365552563,
+          "pearson_p": 1.3322813601887386e-24,
+          "min_expected_cell": 396.83150635526073
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              398,
+              80342
+            ],
+            [
+              32,
+              25887
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.004929403022046074,
+          "semaglutide_reporting_fraction": 0.0012346155330066747,
+          "point_direction": "higher_tirzepatide",
+          "ror": 4.007487522093053,
+          "woolf_95_ci": [
+            2.7947895353857133,
+            5.746392004260548
+          ],
+          "woolf_log_variance": 0.033813639031941393,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 6.433915029677819e-20,
+          "pearson_chi_square": 66.70707136869429,
+          "pearson_p": 3.1500308605757664e-16,
+          "min_expected_cell": 104.49347921881885
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              496,
+              96607
+            ],
+            [
+              201,
+              70534
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.005107978126319475,
+          "semaglutide_reporting_fraction": 0.002841591856930798,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.8016712013750948,
+          "woolf_95_ci": [
+            1.5288985502696208,
+            2.1231095531433026
+          ],
+          "woolf_log_variance": 0.0070157821869114645,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 3.6701773251475975e-13,
+          "pearson_chi_square": 50.82874511218591,
+          "pearson_p": 1.0078680495160078e-12,
+          "min_expected_cell": 293.7492999201611
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              78,
+              30831
+            ],
+            [
+              158,
+              46375
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0025235368339318644,
+          "semaglutide_reporting_fraction": 0.0033954397954140073,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.7425638915952175,
+          "woolf_95_ci": [
+            0.565948284557362,
+            0.9742959704035401
+          ],
+          "woolf_log_variance": 0.01920362497384593,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.03303535416872787,
+          "pearson_chi_square": 4.64724766259749,
+          "pearson_p": 0.031103380080476438,
+          "min_expected_cell": 94.19338343534517
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              15,
+              5804
+            ],
+            [
+              29,
+              11422
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0025777625021481355,
+          "semaglutide_reporting_fraction": 0.002532529910051524,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.0179067943629838,
+          "woolf_95_ci": [
+            0.5453111710093761,
+            1.9000788854048813
+          ],
+          "woolf_log_variance": 0.10140927059778956,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.0,
+          "pearson_chi_square": 0.0031063468180268588,
+          "pearson_p": 0.9555532270772753,
+          "min_expected_cell": 14.82547770700637
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              63,
+              25027
+            ],
+            [
+              129,
+              34953
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0025109605420486248,
+          "semaglutide_reporting_fraction": 0.0036770993671968533,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.682066159245689,
+          "woolf_95_ci": [
+            0.5044331328242265,
+            0.92225156381683
+          ],
+          "woolf_log_variance": 0.023693520551627174,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.01260224116887972,
+          "pearson_chi_square": 6.254207298341484,
+          "pearson_p": 0.012389867897214624,
+          "min_expected_cell": 80.05849896962043
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 2.1820002964090004,
+          "weight_loss_to_diabetes_ror_ratio": 2.2243168004430585,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            1.4969261592644711,
+            3.305163182641078
+          ],
+          "woolf_between_strata_p": 7.607495761108126e-05
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 0.7336928601614445,
+          "weight_loss_to_diabetes_ror_ratio": 1.49238718350828,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.7461267429967807,
+            2.9850417860030873
+          ],
+          "woolf_between_strata_p": 0.2576463056850435
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            327,
+            398
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            32
+          ],
+          "ror_bounds": [
+            2.8625524321027607,
+            "infinity"
+          ],
+          "can_be_below_one": false,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            496
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            201
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": true,
+        "weight_loss": false,
+        "diabetes": true
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "incorrect_dose": {
+      "label": "Incorrect dose administered",
+      "meddra_terms": [
+        "Incorrect dose administered"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              32136,
+              145707
+            ],
+            [
+              1107,
+              95547
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.18069870616217676,
+          "semaglutide_reporting_fraction": 0.011453224905332423,
+          "point_direction": "higher_tirzepatide",
+          "ror": 19.036225332707733,
+          "woolf_95_ci": [
+            17.91927144691948,
+            20.222801802576654
+          ],
+          "woolf_log_variance": 0.0009517892579297443,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0,
+          "pearson_chi_square": 16852.085040415226,
+          "pearson_p": 0.0,
+          "min_expected_cell": 11705.29704149772
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              14733,
+              66007
+            ],
+            [
+              207,
+              25712
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.18247460985880604,
+          "semaglutide_reporting_fraction": 0.007986419229136926,
+          "point_direction": "higher_tirzepatide",
+          "ror": 27.724690596056675,
+          "woolf_95_ci": [
+            24.152507424144638,
+            31.82520370032742
+          ],
+          "woolf_log_variance": 0.004952834967522757,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0,
+          "pearson_chi_square": 4959.371754741425,
+          "pearson_p": 0.0,
+          "min_expected_cell": 3630.5408826259386
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              17403,
+              79700
+            ],
+            [
+              900,
+              69835
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.17922206317003594,
+          "semaglutide_reporting_fraction": 0.012723545628048349,
+          "point_direction": "higher_tirzepatide",
+          "ror": 16.94323860309494,
+          "woolf_95_ci": [
+            15.833102764014127,
+            18.131211464999396
+          ],
+          "woolf_log_variance": 0.0011954389871070958,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0,
+          "pearson_chi_square": 11676.506045330614,
+          "pearson_p": 0.0,
+          "min_expected_cell": 7713.763897329568
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              420,
+              30489
+            ],
+            [
+              314,
+              46219
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.013588275259633116,
+          "semaglutide_reporting_fraction": 0.006747899340253154,
+          "point_direction": "higher_tirzepatide",
+          "ror": 2.0276687446845716,
+          "woolf_95_ci": [
+            1.7505910334686163,
+            2.348601392082027
+          ],
+          "woolf_log_variance": 0.005620100594711042,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.4134988753451656e-21,
+          "pearson_chi_square": 92.56478291235885,
+          "pearson_p": 6.515662763950461e-22,
+          "min_expected_cell": 292.95738746416674
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              113,
+              5706
+            ],
+            [
+              65,
+              11386
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.019419144182849287,
+          "semaglutide_reporting_fraction": 0.0056763601432189325,
+          "point_direction": "higher_tirzepatide",
+          "ror": 3.469001590768152,
+          "woolf_95_ci": [
+            2.5525711085495657,
+            4.714451243471909
+          ],
+          "woolf_log_variance": 0.024497254181367747,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 6.0131312771133715e-16,
+          "pearson_chi_square": 71.43658197091557,
+          "pearson_p": 2.8631426056534505e-17,
+          "min_expected_cell": 59.97579617834395
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              307,
+              24783
+            ],
+            [
+              249,
+              34833
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.01223595057791949,
+          "semaglutide_reporting_fraction": 0.007097656918077647,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.732910093345176,
+          "woolf_95_ci": [
+            1.4650018776009908,
+            2.049811292074999
+          ],
+          "woolf_log_variance": 0.0073424518960329595,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.2729622765917957e-10,
+          "pearson_chi_square": 42.18709974588192,
+          "pearson_p": 8.294536623834719e-11,
+          "min_expected_cell": 231.83606993285912
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 19.429640421387223,
+          "weight_loss_to_diabetes_ror_ratio": 1.6363276965828917,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            1.403223265371851,
+            1.908155599098282
+          ],
+          "woolf_between_strata_p": 3.3763333112476344e-10
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 2.033513331193749,
+          "weight_loss_to_diabetes_ror_ratio": 2.001835873707481,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            1.4110511390066522,
+            2.839972807848249
+          ],
+          "woolf_between_strata_p": 0.00010037073068096701
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            14662,
+            14733
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            207
+          ],
+          "ror_bounds": [
+            23.96299221375218,
+            "infinity"
+          ],
+          "can_be_below_one": false,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            12301,
+            17403
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            900
+          ],
+          "ror_bounds": [
+            9.431109647288443,
+            "infinity"
+          ],
+          "can_be_below_one": false,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": false,
+        "weight_loss": false,
+        "diabetes": false
+      },
+      "report_gate": {
+        "status": "passes",
+        "passes": true,
+        "direction": "higher_tirzepatide",
+        "intersection_union_p": 1.2729622765917957e-10,
+        "holm_p": 1.6548509595693345e-09,
+        "all_woolf_intervals_exclude_one_in_same_direction": true
+      }
+    },
+    "underdose": {
+      "label": "Underdose",
+      "meddra_terms": [
+        "Underdose"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              562,
+              177281
+            ],
+            [
+              72,
+              96582
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0031600906417458097,
+          "semaglutide_reporting_fraction": 0.0007449251970947918,
+          "point_direction": "higher_tirzepatide",
+          "ror": 4.2524363392956195,
+          "woolf_95_ci": [
+            3.3268721222097524,
+            5.435500420662643
+          ],
+          "woolf_log_variance": 0.015684242978070445,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 6.444845445724582e-43,
+          "pearson_chi_square": 158.5131744969531,
+          "pearson_p": 2.3906225192161304e-36,
+          "min_expected_cell": 223.2397293959497
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              397,
+              80343
+            ],
+            [
+              8,
+              25911
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.004917017587317315,
+          "semaglutide_reporting_fraction": 0.0003086538832516687,
+          "point_direction": "higher_tirzepatide",
+          "ror": 16.004298756581157,
+          "woolf_95_ci": [
+            7.947189392753328,
+            32.22995779155145
+          ],
+          "woolf_log_variance": 0.12756993197019525,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.500117650877907e-37,
+          "pearson_chi_square": 110.15334191090614,
+          "pearson_p": 9.069639460228348e-26,
+          "min_expected_cell": 98.41827693865496
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              165,
+              96938
+            ],
+            [
+              64,
+              70671
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0016992265944409544,
+          "semaglutide_reporting_fraction": 0.0009047854668834382,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.8795381777527904,
+          "woolf_95_ci": [
+            1.4080959135794657,
+            2.5088232467417884
+          ],
+          "woolf_log_variance": 0.021710072008309624,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.1754188676566217e-05,
+          "pearson_chi_square": 18.956053345066927,
+          "pearson_p": 1.3376420163501072e-05,
+          "min_expected_cell": 96.51160643000988
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              14,
+              30895
+            ],
+            [
+              32,
+              46501
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0004529425086544372,
+          "semaglutide_reporting_fraction": 0.0006876840091977737,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.6584944974915035,
+          "woolf_95_ci": [
+            0.35133859752304114,
+            1.2341798091174732
+          ],
+          "woolf_log_variance": 0.1027324440394826,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.2285880151817628,
+          "pearson_chi_square": 1.7239551881052806,
+          "pearson_p": 0.18918472050849813,
+          "min_expected_cell": 18.359727279770667
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              0,
+              5819
+            ],
+            [
+              3,
+              11448
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0,
+          "semaglutide_reporting_fraction": 0.00026198585276395077,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.28103788985308015,
+          "woolf_95_ci": [
+            0.014514301650142128,
+            5.441687615214928
+          ],
+          "woolf_log_variance": 2.2859734694701466,
+          "zero_cell_correction": 0.5,
+          "fisher_p_two_sided": 0.5555561037614081,
+          "pearson_chi_square": 1.5247605458864495,
+          "pearson_p": 0.21690049978416384,
+          "min_expected_cell": 1.010828025477707
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              14,
+              25076
+            ],
+            [
+              29,
+              35053
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0005579912315663611,
+          "semaglutide_reporting_fraction": 0.0008266347414628585,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.6748340218150615,
+          "woolf_95_ci": [
+            0.35652690956750605,
+            1.2773256233352104
+          ],
+          "woolf_log_variance": 0.10597973704648699,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.278930972290867,
+          "pearson_chi_square": 1.4783583601730401,
+          "pearson_p": 0.22403154881305742,
+          "min_expected_cell": 17.929767998404575
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 3.8594619637352454,
+          "weight_loss_to_diabetes_ror_ratio": 8.51501658546579,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            3.9930864331690774,
+            18.15776058551634
+          ],
+          "woolf_between_strata_p": 2.9647640681065685e-08
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.6227472678692718,
+          "weight_loss_to_diabetes_ror_ratio": 0.4164548329931396,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.020095769946599305,
+            8.630404726179364
+          ],
+          "woolf_between_strata_p": 0.5711278763676506
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            326,
+            397
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            8
+          ],
+          "ror_bounds": [
+            11.427224524849708,
+            "infinity"
+          ],
+          "can_be_below_one": false,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            165
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            64
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": true,
+        "weight_loss": true,
+        "diabetes": true
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "product_quality": {
+      "label": "Product quality issue",
+      "meddra_terms": [
+        "Product quality issue"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              34,
+              177809
+            ],
+            [
+              289,
+              96365
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.00019117986088853652,
+          "semaglutide_reporting_fraction": 0.00299004697167215,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.06375975807484105,
+          "woolf_95_ci": [
+            0.044686969781993754,
+            0.09097297869143815
+          ],
+          "woolf_log_variance": 0.03288797354226517,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 3.674865112911008e-92,
+          "pearson_chi_square": 417.37840704274237,
+          "pearson_p": 9.079693355173248e-93,
+          "min_expected_cell": 113.73254352506585
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              7,
+              80733
+            ],
+            [
+              116,
+              25803
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 8.669804310131286e-05,
+          "semaglutide_reporting_fraction": 0.004475481307149196,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.019286754935489783,
+          "woolf_95_ci": [
+            0.008993200949548329,
+            0.04136223776477736
+          ],
+          "woolf_log_variance": 0.15152897420443587,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 4.6125553394185255e-62,
+          "pearson_chi_square": 328.0886937521716,
+          "pearson_p": 2.5065479730833405e-73,
+          "min_expected_cell": 29.889995218406323
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              27,
+              97076
+            ],
+            [
+              173,
+              70562
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0002780552609085198,
+          "semaglutide_reporting_fraction": 0.002445748215169294,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.11344273017005685,
+          "woolf_95_ci": [
+            0.07561233283907856,
+            0.17020044938734039
+          ],
+          "woolf_log_variance": 0.04284185699904988,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.0730245294933147e-38,
+          "pearson_chi_square": 161.5661464807933,
+          "pearson_p": 5.146053372343034e-37,
+          "min_expected_cell": 84.28961260262872
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              12,
+              30897
+            ],
+            [
+              65,
+              46468
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.00038823643598951763,
+          "semaglutide_reporting_fraction": 0.0013968581436829776,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.27765503745695996,
+          "woolf_95_ci": [
+            0.14996504764596663,
+            0.5140685848826807
+          ],
+          "woolf_log_variance": 0.09877183450572148,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 6.106661855660141e-06,
+          "pearson_chi_square": 19.021463762604725,
+          "pearson_p": 1.2925630730607904e-05,
+          "min_expected_cell": 30.732586968311768
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              2,
+              5817
+            ],
+            [
+              16,
+              11435
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.00034370166695308474,
+          "semaglutide_reporting_fraction": 0.0013972578814077372,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.24572374075984185,
+          "woolf_95_ci": [
+            0.05648053461527967,
+            1.0690436481221857
+          ],
+          "woolf_log_variance": 0.5627593607281223,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.046093247533966764,
+          "pearson_chi_square": 4.113273438991303,
+          "pearson_p": 0.04254793412436627,
+          "min_expected_cell": 6.064968152866242
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              10,
+              25080
+            ],
+            [
+              49,
+              35033
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.00039856516540454366,
+          "semaglutide_reporting_fraction": 0.0013967276666096574,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.28507144484588093,
+          "woolf_95_ci": [
+            0.1443789585879379,
+            0.5628640728629515
+          ],
+          "woolf_log_variance": 0.120476580188771,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 9.063456700446974e-05,
+          "pearson_chi_square": 14.878581867945503,
+          "pearson_p": 0.0001146574452036915,
+          "min_expected_cell": 24.601309579206276
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.06943658333553109,
+          "weight_loss_to_diabetes_ror_ratio": 0.17001314149067007,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.07164880454562708,
+            0.4034187096746294
+          ],
+          "woolf_between_strata_p": 5.844419802283787e-05
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.27685634278129323,
+          "weight_loss_to_diabetes_ror_ratio": 0.8619724816446919,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.17057150677350782,
+            4.355924228888306
+          ],
+          "woolf_between_strata_p": 0.8573925104504879
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            7
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            116
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            27
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            173
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": false,
+        "weight_loss": false,
+        "diabetes": false
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": "lower_tirzepatide",
+        "intersection_union_p": 0.046093247533966764,
+        "holm_p": 0.5070257228736343,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "pancreatitis": {
+      "label": "Pancreatitis composite",
+      "meddra_terms": [
+        "Pancreatitis",
+        "Pancreatitis acute"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              1742,
+              176101
+            ],
+            [
+              1760,
+              94894
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.009795156401995018,
+          "semaglutide_reporting_fraction": 0.018209282595650463,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.5333501410089562,
+          "woolf_95_ci": [
+            0.49893146548285155,
+            0.5701431811661325
+          ],
+          "woolf_log_variance": 0.001158451264565221,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 4.677600438685873e-75,
+          "pearson_chi_square": 351.99365315902594,
+          "pearson_p": 1.559541221437799e-78,
+          "min_expected_cell": 1233.1002087454508
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              373,
+              80367
+            ],
+            [
+              324,
+              25595
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.004619767153827099,
+          "semaglutide_reporting_fraction": 0.01250048227169258,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.36664114332290737,
+          "woolf_95_ci": [
+            0.31572581768582103,
+            0.4257672969617449
+          ],
+          "woolf_log_variance": 0.005818897949537597,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.546955960575374e-37,
+          "pearson_chi_square": 187.69505291917068,
+          "pearson_p": 1.0126677397163014e-42,
+          "min_expected_cell": 169.37663957096916
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              1369,
+              95734
+            ],
+            [
+              1436,
+              69299
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.014098431562361615,
+          "semaglutide_reporting_fraction": 0.020301123913197144,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.6900964141414817,
+          "woolf_95_ci": [
+            0.640439073689391,
+            0.7436040060258745
+          ],
+          "woolf_log_variance": 0.0014517148523717893,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.4022154120997832e-22,
+          "pearson_chi_square": 95.81072427948862,
+          "pearson_p": 1.264090979853802e-22,
+          "min_expected_cell": 1182.161816751868
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              1739,
+              29170
+            ],
+            [
+              1752,
+              44781
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0562619301821476,
+          "semaglutide_reporting_fraction": 0.037650699503578106,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.5237819982999985,
+          "woolf_95_ci": [
+            1.4236606676666832,
+            1.6309445298848124
+          ],
+          "woolf_log_variance": 0.001202432079573823,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.0628028750852745e-33,
+          "pearson_chi_square": 149.44412677956294,
+          "pearson_p": 2.2933051444093425e-34,
+          "min_expected_cell": 1393.3436507321608
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              373,
+              5446
+            ],
+            [
+              323,
+              11128
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.06410036088675031,
+          "semaglutide_reporting_fraction": 0.028207143480918698,
+          "point_direction": "higher_tirzepatide",
+          "ror": 2.359640216524981,
+          "woolf_95_ci": [
+            2.0259817222253043,
+            2.7482488565229346
+          ],
+          "woolf_log_variance": 0.006050424793514757,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 5.380388654736093e-28,
+          "pearson_chi_square": 128.52047271611497,
+          "pearson_p": 8.635192100941001e-30,
+          "min_expected_cell": 234.51210191082805
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              1366,
+              23724
+            ],
+            [
+              1429,
+              33653
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.05444400159426066,
+          "semaglutide_reporting_fraction": 0.040733139501738784,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.3559832994293248,
+          "woolf_95_ci": [
+            1.2567433125090905,
+            1.4630598707227558
+          ],
+          "woolf_log_variance": 0.0015037209253423462,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 4.873674501986267e-15,
+          "pearson_chi_square": 62.08537780933617,
+          "pearson_p": 3.2888444238339733e-15,
+          "min_expected_cell": 1165.4349198962973
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.6158259063649181,
+          "weight_loss_to_diabetes_ror_ratio": 0.531289738375223,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.4495223293607901,
+            0.6279305112700236
+          ],
+          "woolf_between_strata_p": 1.1963518628614846e-13
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 1.509648886756787,
+          "weight_loss_to_diabetes_ror_ratio": 1.7401690843228321,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            1.46760646689747,
+            2.0633517978662055
+          ],
+          "woolf_between_strata_p": 1.8431692265856384e-10
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            302,
+            373
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            324
+          ],
+          "ror_bounds": [
+            0.25763860757908896,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            1369
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            1436
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": true,
+        "weight_loss": true,
+        "diabetes": true
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "gastroparesis": {
+      "label": "Gastroparesis / impaired gastric emptying",
+      "meddra_terms": [
+        "Gastroparesis",
+        "Impaired gastric emptying"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              1833,
+              176010
+            ],
+            [
+              4415,
+              92239
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.010306843676726102,
+          "semaglutide_reporting_fraction": 0.04567839923852091,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.2175750039426232,
+          "woolf_95_ci": [
+            0.20592348738212202,
+            0.2298857839989281
+          ],
+          "woolf_log_variance": 0.0007885771998067792,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0,
+          "pearson_chi_square": 3522.2761055349088,
+          "pearson_p": 0.0,
+          "min_expected_cell": 2200.002885277435
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              220,
+              80520
+            ],
+            [
+              390,
+              25529
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0027247956403269754,
+          "semaglutide_reporting_fraction": 0.015046876808518846,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.17884965671850916,
+          "woolf_95_ci": [
+            0.15151526960539388,
+            0.211115353532591
+          ],
+          "woolf_log_variance": 0.007161147522976468,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 9.070491269956636e-96,
+          "pearson_chi_square": 523.8852996162728,
+          "pearson_p": 6.042956946400604e-116,
+          "min_expected_cell": 148.23493563599885
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              1613,
+              95490
+            ],
+            [
+              4025,
+              66710
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.016611227253534908,
+          "semaglutide_reporting_fraction": 0.05690252350321623,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.2799635746060366,
+          "woolf_95_ci": [
+            0.26402956500942615,
+            0.2968591911416874
+          ],
+          "woolf_log_variance": 0.0008938725642986715,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0,
+          "pearson_chi_square": 2046.4628220637367,
+          "pearson_p": 0.0,
+          "min_expected_cell": 2376.1241792681035
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              1518,
+              29391
+            ],
+            [
+              4364,
+              42169
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.04911190915267398,
+          "semaglutide_reporting_fraction": 0.09378290675434638,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.4990751765888789,
+          "woolf_95_ci": [
+            0.46988366667709797,
+            0.5300802082537264
+          ],
+          "woolf_log_variance": 0.0009456472230982111,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 5.574624906631203e-123,
+          "pearson_chi_square": 528.0542205640035,
+          "pearson_p": 7.486264184334549e-117,
+          "min_expected_cell": 2347.650344774154
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              135,
+              5684
+            ],
+            [
+              382,
+              11069
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.02319986251933322,
+          "semaglutide_reporting_fraction": 0.03335953191860973,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.6882159345052338,
+          "woolf_95_ci": [
+            0.5641218544870562,
+            0.8396079122614102
+          ],
+          "woolf_log_variance": 0.010291483294157355,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.00018470761539711428,
+          "pearson_chi_square": 13.713873208369375,
+          "pearson_p": 0.0002128761690989126,
+          "min_expected_cell": 174.19936305732483
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              1383,
+              23707
+            ],
+            [
+              3982,
+              31100
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.05512156237544839,
+          "semaglutide_reporting_fraction": 0.11350550139672767,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.45562202899931203,
+          "woolf_95_ci": [
+            0.4276041594694021,
+            0.48547571091694325
+          ],
+          "woolf_log_variance": 0.0010485318593244555,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.5467900272566172e-142,
+          "pearson_chi_square": 613.9888442760667,
+          "pearson_p": 1.5176507330109048e-135,
+          "min_expected_cell": 2237.0512863125705
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.26844443404386165,
+          "weight_loss_to_diabetes_ror_ratio": 0.6388318800764905,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.5357861013526395,
+            0.7616960760493101
+          ],
+          "woolf_between_strata_p": 5.947124911498928e-07
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.47287883971641415,
+          "weight_loss_to_diabetes_ror_ratio": 1.5104974972715224,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            1.225959087233852,
+            1.8610757186127178
+          ],
+          "woolf_between_strata_p": 0.0001074822680206717
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            149,
+            220
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            390
+          ],
+          "ror_bounds": [
+            0.1050878265632364,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            1613
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            4025
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": false,
+        "weight_loss": false,
+        "diabetes": false
+      },
+      "report_gate": {
+        "status": "passes",
+        "passes": true,
+        "direction": "lower_tirzepatide",
+        "intersection_union_p": 0.00018470761539711428,
+        "holm_p": 0.0022164913847653716,
+        "all_woolf_intervals_exclude_one_in_same_direction": true
+      }
+    },
+    "suicidal_ideation": {
+      "label": "Suicidal ideation",
+      "meddra_terms": [
+        "Suicidal ideation"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              455,
+              177388
+            ],
+            [
+              672,
+              95982
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.002558436373655415,
+          "semaglutide_reporting_fraction": 0.006952635172884723,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.3663596889304801,
+          "woolf_95_ci": [
+            0.32517522329568627,
+            0.41276029678063936
+          ],
+          "woolf_log_variance": 0.0037019534159669883,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.6738420603170845e-62,
+          "pearson_chi_square": 295.7187374772772,
+          "pearson_p": 2.821865472218073e-66,
+          "min_expected_cell": 396.83150635526073
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              113,
+              80627
+            ],
+            [
+              212,
+              25707
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0013995541243497648,
+          "semaglutide_reporting_fraction": 0.00817932790616922,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.16994699093028204,
+          "woolf_95_ci": [
+            0.13520167863319058,
+            0.21362145809310348
+          ],
+          "woolf_log_variance": 0.013617841357838579,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 6.632701898231811e-55,
+          "pearson_chi_square": 296.87893849357226,
+          "pearson_p": 1.5767296272835462e-66,
+          "min_expected_cell": 78.97762964213054
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              342,
+              96761
+            ],
+            [
+              460,
+              70275
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.003522033304841251,
+          "semaglutide_reporting_fraction": 0.006503145543224712,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.5399689418526957,
+          "woolf_95_ci": [
+            0.4692963327053153,
+            0.6212843311277332
+          ],
+          "woolf_log_variance": 0.005122454205423594,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 4.4560786325947025e-18,
+          "pearson_chi_square": 76.47676458225938,
+          "pearson_p": 2.2281928164142126e-18,
+          "min_expected_cell": 338.0013465365412
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              439,
+              30470
+            ],
+            [
+              663,
+              45870
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.014202982949949853,
+          "semaglutide_reporting_fraction": 0.014247953065566372,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.9967982749889737,
+          "woolf_95_ci": [
+            0.882784332416297,
+            1.125537421242356
+          ],
+          "woolf_log_variance": 0.0038408198615792833,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.9752923528721669,
+          "pearson_chi_square": 0.0026775452907496543,
+          "pearson_p": 0.9587318783844285,
+          "min_expected_cell": 439.835205702332
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              105,
+              5714
+            ],
+            [
+              207,
+              11244
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.018044337515036948,
+          "semaglutide_reporting_fraction": 0.0180770238407126,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.998158603582353,
+          "woolf_95_ci": [
+            0.787558334247192,
+            1.2650753024635715
+          ],
+          "woolf_log_variance": 0.01461867247023692,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.0,
+          "pearson_chi_square": 0.00023237376337459248,
+          "pearson_p": 0.9878376698644697,
+          "min_expected_cell": 105.12611464968153
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              334,
+              24756
+            ],
+            [
+              456,
+              34626
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.013312076524511758,
+          "semaglutide_reporting_fraction": 0.012998118693347016,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.0244799772091402,
+          "woolf_95_ci": [
+            0.8887738193458192,
+            1.1809069988976126
+          ],
+          "woolf_log_variance": 0.005256268712392996,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.743859236038857,
+          "pearson_chi_square": 0.11128590989350262,
+          "pearson_p": 0.7386848683924868,
+          "min_expected_cell": 329.407365552084
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.400591179777998,
+          "weight_loss_to_diabetes_ror_ratio": 0.31473475186771727,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.24066852371207667,
+            0.4115950125315987
+          ],
+          "woolf_between_strata_p": 3.0509110180681233e-17
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 1.0174407765139335,
+          "weight_loss_to_diabetes_ror_ratio": 0.9743075763193624,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.7390859589489465,
+            1.2843908638492791
+          ],
+          "woolf_between_strata_p": 0.8535227284346488
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            42,
+            113
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            212
+          ],
+          "ror_bounds": [
+            0.054858489981000326,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            342
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            460
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": false,
+        "weight_loss": false,
+        "diabetes": true
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "tachycardia_hr": {
+      "label": "Heart rate / tachycardia / palpitations",
+      "meddra_terms": [
+        "Heart rate increased",
+        "Tachycardia",
+        "Palpitations",
+        "Sinus tachycardia"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              1742,
+              176101
+            ],
+            [
+              1429,
+              95225
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.009795156401995018,
+          "semaglutide_reporting_fraction": 0.01478469592567302,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.6591816073612792,
+          "woolf_95_ci": [
+            0.6143736348362036,
+            0.7072575495516599
+          ],
+          "woolf_log_variance": 0.001290022879251467,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.5815436658554808e-30,
+          "pearson_chi_square": 136.5298113111607,
+          "pearson_p": 1.5280226009751945e-31,
+          "min_expected_cell": 1116.5507601175968
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              682,
+              80058
+            ],
+            [
+              485,
+              25434
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.008446866485013624,
+          "semaglutide_reporting_fraction": 0.018712141672132414,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.44673766158710193,
+          "woolf_95_ci": [
+            0.39730402724583064,
+            0.5023219615058819
+          ],
+          "woolf_log_variance": 0.003579939723076596,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 8.280732841629384e-39,
+          "pearson_chi_square": 191.0536348431962,
+          "pearson_p": 1.8721842129455215e-43,
+          "min_expected_cell": 283.5904424380503
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              1060,
+              96043
+            ],
+            [
+              944,
+              69791
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.010916243576408555,
+          "semaglutide_reporting_fraction": 0.013345585636530714,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.8159575680878816,
+          "woolf_95_ci": [
+            0.7470338101475835,
+            0.891240455085102
+          ],
+          "woolf_log_variance": 0.0020274587583485703,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 7.243576526349906e-06,
+          "pearson_chi_square": 20.472144884441878,
+          "pearson_p": 6.0505420467655486e-06,
+          "min_expected_cell": 844.5819182783399
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              823,
+              30086
+            ],
+            [
+              868,
+              45665
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.026626548901614415,
+          "semaglutide_reporting_fraction": 0.01865342874948961,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.4391269987632995,
+          "woolf_95_ci": [
+            1.3067901270123456,
+            1.5848654468368932
+          ],
+          "woolf_log_variance": 0.002422277221753466,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.9898775669040533e-13,
+          "pearson_chi_square": 55.27734903426512,
+          "pearson_p": 1.046678086084424e-13,
+          "min_expected_cell": 674.919539784613
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              154,
+              5665
+            ],
+            [
+              308,
+              11143
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.026465028355387523,
+          "semaglutide_reporting_fraction": 0.026897214217098942,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.983495145631068,
+          "woolf_95_ci": [
+            0.8083962714264707,
+            1.1965204883652842
+          ],
+          "woolf_log_variance": 0.010006524686078832,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.8811822348489271,
+          "pearson_chi_square": 0.02768007136558799,
+          "pearson_p": 0.8678631930982363,
+          "min_expected_cell": 155.6675159235669
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              669,
+              24421
+            ],
+            [
+              560,
+              34522
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.02666400956556397,
+          "semaglutide_reporting_fraction": 0.01596260190411037,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.6887703498745226,
+          "woolf_95_ci": [
+            1.5076509916457121,
+            1.891648206659692
+          ],
+          "woolf_log_variance": 0.0033503979962525338,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.418888616040703e-19,
+          "pearson_chi_square": 83.72924019888629,
+          "pearson_p": 5.673976704778033e-20,
+          "min_expected_cell": 512.4577876753307
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.6673110651828584,
+          "weight_loss_to_diabetes_ror_ratio": 0.5475010944919463,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.47276447749620965,
+            0.6340523933976878
+          ],
+          "woolf_between_strata_p": 8.661689051334654e-16
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 1.4717336089298716,
+          "weight_loss_to_diabetes_ror_ratio": 0.5823735274036181,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.4643296640888495,
+            0.7304270040253872
+          ],
+          "woolf_between_strata_p": 2.8972684148769656e-06
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            611,
+            682
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            485
+          ],
+          "ror_bounds": [
+            0.3470263182903735,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            1060
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            944
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": true,
+        "weight_loss": false,
+        "diabetes": true
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "dysesthesia_skin": {
+      "label": "Sensory symptoms including allodynia",
+      "meddra_terms": [
+        "Dysaesthesia",
+        "Hyperaesthesia",
+        "Allodynia",
+        "Paraesthesia",
+        "Skin burning sensation"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              1027,
+              176816
+            ],
+            [
+              1259,
+              95395
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.005774756386250794,
+          "semaglutide_reporting_fraction": 0.013025844765865872,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.44009736089639706,
+          "woolf_95_ci": [
+            0.40513046306585915,
+            0.47808225923629805
+          ],
+          "woolf_log_variance": 0.0017841293364868546,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 4.0327767455795428e-84,
+          "pearson_chi_square": 398.6747312058797,
+          "pearson_p": 1.0701143565584694e-88,
+          "min_expected_cell": 804.9306331216735
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              448,
+              80292
+            ],
+            [
+              667,
+              25252
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.005548674758484023,
+          "semaglutide_reporting_fraction": 0.025734017516107873,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.21123976944422723,
+          "woolf_95_ci": [
+            0.18724856402790485,
+            0.23830484589564283
+          ],
+          "woolf_log_variance": 0.0037834485965782053,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.0532281812168758e-141,
+          "pearson_chi_square": 772.8021723632768,
+          "pearson_p": 4.4206506674382456e-170,
+          "min_expected_cell": 270.95402169530934
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              579,
+              96524
+            ],
+            [
+              592,
+              70143
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0059627405950382585,
+          "semaglutide_reporting_fraction": 0.008369265568671803,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.7107320214157633,
+          "woolf_95_ci": [
+            0.6335413080292376,
+            0.7973276562456211
+          ],
+          "woolf_log_variance": 0.003440921613741926,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 6.514874289958291e-09,
+          "pearson_chi_square": 34.20830327415355,
+          "pearson_p": 4.951722319541127e-09,
+          "min_expected_cell": 493.5156817883912
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              325,
+              30584
+            ],
+            [
+              393,
+              46140
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.010514736808049435,
+          "semaglutide_reporting_fraction": 0.008445619237960156,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.2475964082402013,
+          "woolf_95_ci": [
+            1.0763319897387083,
+            1.4461121779272847
+          ],
+          "woolf_log_variance": 0.00567582234257322,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.003597682797826719,
+          "pearson_chi_square": 8.65639815487055,
+          "pearson_p": 0.0032591489820743688,
+          "min_expected_cell": 286.5713953668552
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              58,
+              5761
+            ],
+            [
+              175,
+              11276
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.009967348341639457,
+          "semaglutide_reporting_fraction": 0.015282508077897126,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.6487048379497607,
+          "woolf_95_ci": [
+            0.4812224614586637,
+            0.8744769841038955
+          ],
+          "woolf_log_variance": 0.023217929930627424,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.004133090016621417,
+          "pearson_chi_square": 8.189694597905923,
+          "pearson_p": 0.004212901515751938,
+          "min_expected_cell": 78.5076433121019
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              267,
+              24823
+            ],
+            [
+              218,
+              34864
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.010641689916301315,
+          "semaglutide_reporting_fraction": 0.006214012884100108,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.720195128297336,
+          "woolf_95_ci": [
+            1.4373320360186936,
+            2.0587249189924846
+          ],
+          "woolf_log_variance": 0.008401442416771687,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 3.497984514689588e-09,
+          "pearson_chi_square": 35.86822060646997,
+          "pearson_p": 2.1112437010947853e-09,
+          "min_expected_cell": 202.2311041680516
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.4130709222624156,
+          "weight_loss_to_diabetes_ror_ratio": 0.29721436924066263,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.25160590210596046,
+            0.3510902587886163
+          ],
+          "woolf_between_strata_p": 3.143733664778533e-46
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 1.2984380740364436,
+          "weight_loss_to_diabetes_ror_ratio": 0.3771111935375927,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.26614000051139575,
+            0.5343535433158547
+          ],
+          "woolf_between_strata_p": 4.1503177144037276e-08
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            377,
+            448
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            667
+          ],
+          "ror_bounds": [
+            0.15396141041719463,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            579
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            592
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": true,
+        "weight_loss": false,
+        "diabetes": true
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "naion_optic": {
+      "label": "Optic neuropathy / blindness composite",
+      "meddra_terms": [
+        "Ischaemic optic neuropathy",
+        "Optic ischaemic neuropathy",
+        "Non-arteritic anterior ischaemic optic neuropathy",
+        "Blindness"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              363,
+              177480
+            ],
+            [
+              1475,
+              95179
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.002041126161839375,
+          "semaglutide_reporting_fraction": 0.015260620357150248,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.13197945244725592,
+          "woolf_95_ci": [
+            0.11762978961760616,
+            0.14807963123033907
+          ],
+          "woolf_log_variance": 0.0034489279953123756,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0,
+          "pearson_chi_square": 1645.3509352347096,
+          "pearson_p": 0.0,
+          "min_expected_cell": 647.183947365545
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              72,
+              80668
+            ],
+            [
+              366,
+              25553
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0008917513004706465,
+          "semaglutide_reporting_fraction": 0.014120915158763842,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.06231491635011588,
+          "woolf_95_ci": [
+            0.048381865827816346,
+            0.08026041851179265
+          ],
+          "woolf_log_variance": 0.016672660163579014,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.6663420285158737e-151,
+          "pearson_chi_square": 839.6238946516273,
+          "pearson_p": 1.3102971257334888e-184,
+          "min_expected_cell": 106.43754394847129
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              291,
+              96812
+            ],
+            [
+              1109,
+              69626
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.002996817812014047,
+          "semaglutide_reporting_fraction": 0.015678235668339577,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.188713815928817,
+          "woolf_95_ci": [
+            0.1657984100165383,
+            0.21479641643646075
+          ],
+          "woolf_log_variance": 0.004362831120852851,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 6.163544431532335e-178,
+          "pearson_chi_square": 795.632294900793,
+          "pearson_p": 4.804874699045053e-175,
+          "min_expected_cell": 590.027288218401
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              360,
+              30549
+            ],
+            [
+              1464,
+              45069
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.011647093079685528,
+          "semaglutide_reporting_fraction": 0.03146154342079814,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.3627791739044341,
+          "woolf_95_ci": [
+            0.32297680408714424,
+            0.4074866286164424
+          ],
+          "woolf_log_variance": 0.0035157603831040955,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.679090043874102e-77,
+          "pearson_chi_square": 317.05645951704673,
+          "pearson_p": 6.3398241923882196e-71,
+          "min_expected_cell": 728.0030990935152
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              71,
+              5748
+            ],
+            [
+              363,
+              11088
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.012201409176834507,
+          "semaglutide_reporting_fraction": 0.03170028818443804,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.3773011956728032,
+          "woolf_95_ci": [
+            0.2919898674607941,
+            0.48753812416193276
+          ],
+          "woolf_log_variance": 0.017103489125099715,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.8925457031150163e-16,
+          "pearson_chi_square": 59.87902935064714,
+          "pearson_p": 1.0087052097121311e-14,
+          "min_expected_cell": 146.2331210191083
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              289,
+              24801
+            ],
+            [
+              1101,
+              33981
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.011518533280191312,
+          "semaglutide_reporting_fraction": 0.031383615529331284,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.3596478651262963,
+          "woolf_95_ci": [
+            0.3156243166987685,
+            0.40981185557179634
+          ],
+          "woolf_log_variance": 0.004438221990581275,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.067622284664488e-62,
+          "pearson_chi_square": 255.80028780097194,
+          "pearson_p": 1.4124767592478857e-57,
+          "min_expected_cell": 579.5901748321479
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.15053748889046228,
+          "weight_loss_to_diabetes_ror_ratio": 0.33020855438385655,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.24850395567032418,
+            0.43877647377545304
+          ],
+          "woolf_between_strata_p": 2.177518257980071e-14
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.36335963049815295,
+          "weight_loss_to_diabetes_ror_ratio": 1.0490850419487618,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.7868266072627078,
+            1.3987572548791183
+          ],
+          "woolf_between_strata_p": 0.7440580405412984
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            1,
+            72
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            366
+          ],
+          "ror_bounds": [
+            0.0007509698390027966,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            291
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            1109
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": false,
+        "weight_loss": false,
+        "diabetes": false
+      },
+      "report_gate": {
+        "status": "passes",
+        "passes": true,
+        "direction": "lower_tirzepatide",
+        "intersection_union_p": 2.8925457031150163e-16,
+        "holm_p": 4.049563984361023e-15,
+        "all_woolf_intervals_exclude_one_in_same_direction": true
+      }
+    },
+    "hypoglycaemia": {
+      "label": "Hypoglycaemia",
+      "meddra_terms": [
+        "Hypoglycaemia"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              763,
+              177080
+            ],
+            [
+              495,
+              96159
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.004290300995822158,
+          "semaglutide_reporting_fraction": 0.005121360730026693,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.837027571855898,
+          "woolf_95_ci": [
+            0.7473017056266494,
+            0.9375265047193758
+          ],
+          "woolf_log_variance": 0.0033468646174300777,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.00229994738393461,
+          "pearson_chi_square": 9.480589953021864,
+          "pearson_p": 0.0020765717990763577,
+          "min_expected_cell": 442.95832741341434
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              106,
+              80634
+            ],
+            [
+              111,
+              25808
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0013128560812484518,
+          "semaglutide_reporting_fraction": 0.004282572630116902,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.30564622215786735,
+          "woolf_95_ci": [
+            0.23413239286511478,
+            0.3990033671812172
+          ],
+          "woolf_log_variance": 0.018494120664696995,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.2488090507723295e-17,
+          "pearson_chi_square": 85.22396438376276,
+          "pearson_p": 2.6641338226982608e-20,
+          "min_expected_cell": 52.732755791822534
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              657,
+              96446
+            ],
+            [
+              384,
+              70351
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.0067660113487739825,
+          "semaglutide_reporting_fraction": 0.005428712801300629,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.2480161340283682,
+          "woolf_95_ci": [
+            1.0999677737216125,
+            1.4159908208268184
+          ],
+          "woolf_log_variance": 0.0041508196172751885,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0005937245854111661,
+          "pearson_chi_square": 11.873399547367608,
+          "pearson_p": 0.0005694138029309701,
+          "min_expected_cell": 438.7274335966825
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              383,
+              30526
+            ],
+            [
+              379,
+              46154
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.012391212915332104,
+          "semaglutide_reporting_fraction": 0.008144757483936131,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.5279143502740085,
+          "woolf_95_ci": [
+            1.3246700722080087,
+            1.762342420767443
+          ],
+          "woolf_log_variance": 0.005303914038902015,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 7.382457988154283e-09,
+          "pearson_chi_square": 34.37467752243701,
+          "pearson_p": 4.545995887645947e-09,
+          "min_expected_cell": 304.13287363446193
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              28,
+              5791
+            ],
+            [
+              75,
+              11376
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.004811823337343186,
+          "semaglutide_reporting_fraction": 0.006549646319098768,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.7333862890692454,
+          "woolf_95_ci": [
+            0.4745911608292403,
+            1.1333027106003797
+          ],
+          "woolf_log_variance": 0.04930820515521459,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.17482926684218797,
+          "pearson_chi_square": 1.9654570145718295,
+          "pearson_p": 0.16093090104114535,
+          "min_expected_cell": 34.70509554140127
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              355,
+              24735
+            ],
+            [
+              304,
+              34778
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.014149063371861299,
+          "semaglutide_reporting_fraction": 0.008665412462231344,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.641902854467886,
+          "woolf_95_ci": [
+            1.407524707492244,
+            1.9153091730182983
+          ],
+          "woolf_log_variance": 0.00617555744509208,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.873592005333436e-10,
+          "pearson_chi_square": 40.608953143944206,
+          "pearson_p": 1.859526813986634e-10,
+          "min_expected_cell": 274.7841188592701
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 0.9883779286180241,
+          "weight_loss_to_diabetes_ror_ratio": 0.24490566573951028,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.18235094420563924,
+            0.3289195203929077
+          ],
+          "woolf_between_strata_p": 8.835470548094148e-21
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 1.4896969029302323,
+          "weight_loss_to_diabetes_ror_ratio": 0.44666850238647277,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.28150419887106665,
+            0.708738099908607
+          ],
+          "woolf_between_strata_p": 0.0006227232104931399
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            35,
+            106
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            111
+          ],
+          "ror_bounds": [
+            0.08769968718625613,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            657
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            384
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": true,
+        "weight_loss": false,
+        "diabetes": false
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "vomiting": {
+      "label": "Vomiting",
+      "meddra_terms": [
+        "Vomiting"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              9057,
+              168786
+            ],
+            [
+              8870,
+              87784
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.05092694117845516,
+          "semaglutide_reporting_fraction": 0.09177064580876115,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.5310552333327603,
+          "woolf_95_ci": [
+            0.5151575791667524,
+            0.5474434857510365
+          ],
+          "woolf_log_variance": 0.0002404676672941376,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0,
+          "pearson_chi_square": 1711.3189957168813,
+          "pearson_p": 0.0,
+          "min_expected_cell": 6312.332222210079
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              3887,
+              76853
+            ],
+            [
+              2195,
+              23724
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.04814218479068615,
+          "semaglutide_reporting_fraction": 0.08468690921717659,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.5466471727953733,
+          "woolf_95_ci": [
+            0.5177471700654335,
+            0.5771603377135005
+          ],
+          "woolf_log_variance": 0.0007680119430557217,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.9301533808722564e-99,
+          "pearson_chi_square": 487.31388267342766,
+          "pearson_p": 5.473736603373288e-108,
+          "min_expected_cell": 1477.9752107182703
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              5170,
+              91933
+            ],
+            [
+              6675,
+              64060
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.05324243329248324,
+          "semaglutide_reporting_fraction": 0.09436629674135859,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.5397029289079642,
+          "woolf_95_ci": [
+            0.5197418526593451,
+            0.5604306252834107
+          ],
+          "woolf_log_variance": 0.00036972418390929604,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 6.487527099358149e-228,
+          "pearson_chi_square": 1055.1275009028968,
+          "pearson_p": 1.870041669287726e-231,
+          "min_expected_cell": 4992.052306390687
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              3363,
+              27546
+            ],
+            [
+              5298,
+              41235
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.10880326118606232,
+          "semaglutide_reporting_fraction": 0.1138546837728064,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.950216066048769,
+          "woolf_95_ci": [
+            0.9076547026568618,
+            0.9947731990306705
+          ],
+          "woolf_log_variance": 0.0005466581796208416,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.029485038036747825,
+          "pearson_chi_square": 4.771044275439918,
+          "pearson_p": 0.028942265210289184,
+          "min_expected_cell": 3456.8173471759515
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              601,
+              5218
+            ],
+            [
+              1160,
+              10291
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.10328235091940195,
+          "semaglutide_reporting_fraction": 0.10130119640206095,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.0218096179009,
+          "woolf_95_ci": [
+            0.9208945890121552,
+            1.133783288220626
+          ],
+          "woolf_log_variance": 0.0028147790709604974,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.6899146635535816,
+          "pearson_chi_square": 0.16537796956989925,
+          "pearson_p": 0.6842526525333352,
+          "min_expected_cell": 593.356050955414
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              2762,
+              22328
+            ],
+            [
+              4138,
+              30944
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.11008369868473496,
+          "semaglutide_reporting_fraction": 0.1179522262128727,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.9250385179594911,
+          "woolf_95_ci": [
+            0.8789208726647212,
+            0.9735759911064384
+          ],
+          "woolf_log_variance": 0.0006808223771347559,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0028420369579425613,
+          "pearson_chi_square": 8.92109772530791,
+          "pearson_p": 0.0028189502542501086,
+          "min_expected_cell": 2877.102306720734
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.5417998004180957,
+          "weight_loss_to_diabetes_ror_ratio": 1.0128667893306789,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.9480713227776117,
+            1.082090670059938
+          ],
+          "woolf_between_strata_p": 0.7046677203728564
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 0.9430222713244694,
+          "weight_loss_to_diabetes_ror_ratio": 1.1046130491461834,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.983748447408626,
+            1.2403272315785405
+          ],
+          "woolf_between_strata_p": 0.09240766317815524
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            3816,
+            3887
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            2195
+          ],
+          "ror_bounds": [
+            0.4601802921276773,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            68,
+            5170
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            6675
+          ],
+          "ror_bounds": [
+            0.005454159316724348,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": false,
+        "weight_loss": true,
+        "diabetes": false
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    },
+    "dehydration_aki": {
+      "label": "Dehydration / acute kidney injury",
+      "meddra_terms": [
+        "Dehydration",
+        "Acute kidney injury"
+      ],
+      "all_reports": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              2550,
+              175293
+            ],
+            [
+              3055,
+              93599
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.01433848956664024,
+          "semaglutide_reporting_fraction": 0.031607589960063735,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.44569278224030856,
+          "woolf_95_ci": [
+            0.42261509042963397,
+            0.4700306748137317
+          ],
+          "woolf_log_variance": 0.0007358777141577244,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 1.509370657886666e-194,
+          "pearson_chi_square": 933.6414840272254,
+          "pearson_p": 4.772146569821888e-205,
+          "min_expected_cell": 1973.5941376408484
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              822,
+              79918
+            ],
+            [
+              600,
+              25319
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.010180827347039881,
+          "semaglutide_reporting_fraction": 0.023149041243875148,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.434032758577542,
+          "woolf_95_ci": [
+            0.3903070429043859,
+            0.4826570233440027
+          ],
+          "woolf_log_variance": 0.002935220535127324,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 3.126904165884049e-50,
+          "pearson_chi_square": 250.83998668797074,
+          "pearson_p": 1.7033983109387998e-56,
+          "min_expected_cell": 345.5575056957219
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              1728,
+              95375
+            ],
+            [
+              2455,
+              68280
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.017795536698145268,
+          "semaglutide_reporting_fraction": 0.03470700501873188,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.5039079419058118,
+          "woolf_95_ci": [
+            0.4734607503378888,
+            0.5363131236000804
+          ],
+          "woolf_log_variance": 0.001011166184215641,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 5.183479330513464e-105,
+          "pearson_chi_square": 481.6180899709201,
+          "pearson_p": 9.498436628515335e-107,
+          "min_expected_cell": 1762.9172475839796
+        }
+      },
+      "serious_only": {
+        "pooled": {
+          "status": "estimated",
+          "table": [
+            [
+              1785,
+              29124
+            ],
+            [
+              2698,
+              43835
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.057750169853440746,
+          "semaglutide_reporting_fraction": 0.05798035802548729,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.9957865674737166,
+          "woolf_95_ci": [
+            0.9362905892638745,
+            1.059063179029376
+          ],
+          "woolf_log_variance": 0.0009880177754707042,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.8999887209295294,
+          "pearson_chi_square": 0.01804433844243254,
+          "pearson_p": 0.8931422510678414,
+          "min_expected_cell": 1789.2751607654761
+        },
+        "weight_loss": {
+          "status": "estimated",
+          "table": [
+            [
+              383,
+              5436
+            ],
+            [
+              493,
+              10958
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.06581886922151572,
+          "semaglutide_reporting_fraction": 0.043053008470875904,
+          "point_direction": "higher_tirzepatide",
+          "ror": 1.5660430724775256,
+          "woolf_95_ci": [
+            1.3649948546932593,
+            1.7967034061868097
+          ],
+          "woolf_log_variance": 0.004914579945340612,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 2.4622592503659176e-10,
+          "pearson_chi_square": 41.530123515577124,
+          "pearson_p": 1.1606859047350104e-10,
+          "min_expected_cell": 295.1617834394904
+        },
+        "diabetes": {
+          "status": "estimated",
+          "table": [
+            [
+              1402,
+              23688
+            ],
+            [
+              2205,
+              32877
+            ]
+          ],
+          "tirzepatide_reporting_fraction": 0.05587883618971702,
+          "semaglutide_reporting_fraction": 0.06285274499743458,
+          "point_direction": "lower_tirzepatide",
+          "ror": 0.8824766178001089,
+          "woolf_95_ci": [
+            0.8236380443384574,
+            0.9455184669006156
+          ],
+          "woolf_log_variance": 0.0012394133692684712,
+          "zero_cell_correction": 0.0,
+          "fisher_p_two_sided": 0.0003803009460664183,
+          "pearson_chi_square": 12.625193611590342,
+          "pearson_p": 0.00038058246092187995,
+          "min_expected_cell": 1504.0156551219836
+        }
+      },
+      "brand_stratification": {
+        "all_reports": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": false,
+          "mantel_haenszel_ror": 0.48687813885415,
+          "weight_loss_to_diabetes_ror_ratio": 0.8613334351032504,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            0.761550298103373,
+            0.9741907898591095
+          ],
+          "woolf_between_strata_p": 0.017491939984256376
+        },
+        "serious_only": {
+          "status": "estimated",
+          "strict_simpson_reversal": false,
+          "opposite_matched_directions": true,
+          "mantel_haenszel_ror": 0.9861443585562174,
+          "weight_loss_to_diabetes_ror_ratio": 1.7746000753894788,
+          "weight_loss_to_diabetes_ror_ratio_95_ci": [
+            1.5216891867149962,
+            2.069545775225498
+          ],
+          "woolf_between_strata_p": 2.6400158787225207e-13
+        }
+      },
+      "common_window_bounds": {
+        "weight_loss": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            751,
+            822
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            600
+          ],
+          "ror_bounds": [
+            0.3435904719003645,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        },
+        "diabetes": {
+          "status": "bounded",
+          "tirzepatide_event_bounds": [
+            0,
+            1728
+          ],
+          "semaglutide_event_bounds": [
+            0,
+            2455
+          ],
+          "ror_bounds": [
+            0.0,
+            "infinity"
+          ],
+          "can_be_below_one": true,
+          "can_be_above_one": true
+        }
+      },
+      "serious_vs_all_direction_change": {
+        "pooled": false,
+        "weight_loss": true,
+        "diabetes": false
+      },
+      "report_gate": {
+        "status": "fails",
+        "passes": false,
+        "direction": null,
+        "intersection_union_p": 1.0,
+        "holm_p": 1.0,
+        "all_woolf_intervals_exclude_one_in_same_direction": false
+      }
+    }
+  },
+  "openfda_query_plan": {
+    "endpoint": "https://api.fda.gov/drug/event.json",
+    "queries": {
+      "mounjaro_brand": {
+        "total": "patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\"",
+        "serious": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND serious:1",
+        "signals": {
+          "accidental_overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Accidental overdose\")",
+          "overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Overdose\")",
+          "incorrect_dose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Incorrect dose administered\")",
+          "underdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Underdose\")",
+          "product_quality": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Product quality issue\")",
+          "pancreatitis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Pancreatitis\" OR \"Pancreatitis acute\")",
+          "gastroparesis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Gastroparesis\" OR \"Impaired gastric emptying\")",
+          "suicidal_ideation": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Suicidal ideation\")",
+          "tachycardia_hr": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Heart rate increased\" OR \"Tachycardia\" OR \"Palpitations\" OR \"Sinus tachycardia\")",
+          "dysesthesia_skin": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Dysaesthesia\" OR \"Hyperaesthesia\" OR \"Allodynia\" OR \"Paraesthesia\" OR \"Skin burning sensation\")",
+          "naion_optic": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Ischaemic optic neuropathy\" OR \"Optic ischaemic neuropathy\" OR \"Non-arteritic anterior ischaemic optic neuropathy\" OR \"Blindness\")",
+          "hypoglycaemia": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Hypoglycaemia\")",
+          "vomiting": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Vomiting\")",
+          "dehydration_aki": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Dehydration\" OR \"Acute kidney injury\")"
+        },
+        "signals_serious": {
+          "accidental_overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Accidental overdose\") AND serious:1",
+          "overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Overdose\") AND serious:1",
+          "incorrect_dose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Incorrect dose administered\") AND serious:1",
+          "underdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Underdose\") AND serious:1",
+          "product_quality": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Product quality issue\") AND serious:1",
+          "pancreatitis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Pancreatitis\" OR \"Pancreatitis acute\") AND serious:1",
+          "gastroparesis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Gastroparesis\" OR \"Impaired gastric emptying\") AND serious:1",
+          "suicidal_ideation": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Suicidal ideation\") AND serious:1",
+          "tachycardia_hr": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Heart rate increased\" OR \"Tachycardia\" OR \"Palpitations\" OR \"Sinus tachycardia\") AND serious:1",
+          "dysesthesia_skin": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Dysaesthesia\" OR \"Hyperaesthesia\" OR \"Allodynia\" OR \"Paraesthesia\" OR \"Skin burning sensation\") AND serious:1",
+          "naion_optic": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Ischaemic optic neuropathy\" OR \"Optic ischaemic neuropathy\" OR \"Non-arteritic anterior ischaemic optic neuropathy\" OR \"Blindness\") AND serious:1",
+          "hypoglycaemia": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Hypoglycaemia\") AND serious:1",
+          "vomiting": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Vomiting\") AND serious:1",
+          "dehydration_aki": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"MOUNJARO\") AND patient.reaction.reactionmeddrapt.exact:(\"Dehydration\" OR \"Acute kidney injury\") AND serious:1"
+        }
+      },
+      "zepbound_brand": {
+        "total": "patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\"",
+        "serious": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND serious:1",
+        "signals": {
+          "accidental_overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Accidental overdose\")",
+          "overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Overdose\")",
+          "incorrect_dose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Incorrect dose administered\")",
+          "underdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Underdose\")",
+          "product_quality": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Product quality issue\")",
+          "pancreatitis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Pancreatitis\" OR \"Pancreatitis acute\")",
+          "gastroparesis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Gastroparesis\" OR \"Impaired gastric emptying\")",
+          "suicidal_ideation": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Suicidal ideation\")",
+          "tachycardia_hr": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Heart rate increased\" OR \"Tachycardia\" OR \"Palpitations\" OR \"Sinus tachycardia\")",
+          "dysesthesia_skin": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Dysaesthesia\" OR \"Hyperaesthesia\" OR \"Allodynia\" OR \"Paraesthesia\" OR \"Skin burning sensation\")",
+          "naion_optic": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Ischaemic optic neuropathy\" OR \"Optic ischaemic neuropathy\" OR \"Non-arteritic anterior ischaemic optic neuropathy\" OR \"Blindness\")",
+          "hypoglycaemia": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Hypoglycaemia\")",
+          "vomiting": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Vomiting\")",
+          "dehydration_aki": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Dehydration\" OR \"Acute kidney injury\")"
+        },
+        "signals_serious": {
+          "accidental_overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Accidental overdose\") AND serious:1",
+          "overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Overdose\") AND serious:1",
+          "incorrect_dose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Incorrect dose administered\") AND serious:1",
+          "underdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Underdose\") AND serious:1",
+          "product_quality": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Product quality issue\") AND serious:1",
+          "pancreatitis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Pancreatitis\" OR \"Pancreatitis acute\") AND serious:1",
+          "gastroparesis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Gastroparesis\" OR \"Impaired gastric emptying\") AND serious:1",
+          "suicidal_ideation": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Suicidal ideation\") AND serious:1",
+          "tachycardia_hr": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Heart rate increased\" OR \"Tachycardia\" OR \"Palpitations\" OR \"Sinus tachycardia\") AND serious:1",
+          "dysesthesia_skin": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Dysaesthesia\" OR \"Hyperaesthesia\" OR \"Allodynia\" OR \"Paraesthesia\" OR \"Skin burning sensation\") AND serious:1",
+          "naion_optic": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Ischaemic optic neuropathy\" OR \"Optic ischaemic neuropathy\" OR \"Non-arteritic anterior ischaemic optic neuropathy\" OR \"Blindness\") AND serious:1",
+          "hypoglycaemia": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Hypoglycaemia\") AND serious:1",
+          "vomiting": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Vomiting\") AND serious:1",
+          "dehydration_aki": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"ZEPBOUND\") AND patient.reaction.reactionmeddrapt.exact:(\"Dehydration\" OR \"Acute kidney injury\") AND serious:1"
+        }
+      },
+      "ozempic_brand": {
+        "total": "patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\"",
+        "serious": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND serious:1",
+        "signals": {
+          "accidental_overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Accidental overdose\")",
+          "overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Overdose\")",
+          "incorrect_dose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Incorrect dose administered\")",
+          "underdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Underdose\")",
+          "product_quality": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Product quality issue\")",
+          "pancreatitis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Pancreatitis\" OR \"Pancreatitis acute\")",
+          "gastroparesis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Gastroparesis\" OR \"Impaired gastric emptying\")",
+          "suicidal_ideation": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Suicidal ideation\")",
+          "tachycardia_hr": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Heart rate increased\" OR \"Tachycardia\" OR \"Palpitations\" OR \"Sinus tachycardia\")",
+          "dysesthesia_skin": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Dysaesthesia\" OR \"Hyperaesthesia\" OR \"Allodynia\" OR \"Paraesthesia\" OR \"Skin burning sensation\")",
+          "naion_optic": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Ischaemic optic neuropathy\" OR \"Optic ischaemic neuropathy\" OR \"Non-arteritic anterior ischaemic optic neuropathy\" OR \"Blindness\")",
+          "hypoglycaemia": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Hypoglycaemia\")",
+          "vomiting": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Vomiting\")",
+          "dehydration_aki": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Dehydration\" OR \"Acute kidney injury\")"
+        },
+        "signals_serious": {
+          "accidental_overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Accidental overdose\") AND serious:1",
+          "overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Overdose\") AND serious:1",
+          "incorrect_dose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Incorrect dose administered\") AND serious:1",
+          "underdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Underdose\") AND serious:1",
+          "product_quality": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Product quality issue\") AND serious:1",
+          "pancreatitis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Pancreatitis\" OR \"Pancreatitis acute\") AND serious:1",
+          "gastroparesis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Gastroparesis\" OR \"Impaired gastric emptying\") AND serious:1",
+          "suicidal_ideation": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Suicidal ideation\") AND serious:1",
+          "tachycardia_hr": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Heart rate increased\" OR \"Tachycardia\" OR \"Palpitations\" OR \"Sinus tachycardia\") AND serious:1",
+          "dysesthesia_skin": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Dysaesthesia\" OR \"Hyperaesthesia\" OR \"Allodynia\" OR \"Paraesthesia\" OR \"Skin burning sensation\") AND serious:1",
+          "naion_optic": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Ischaemic optic neuropathy\" OR \"Optic ischaemic neuropathy\" OR \"Non-arteritic anterior ischaemic optic neuropathy\" OR \"Blindness\") AND serious:1",
+          "hypoglycaemia": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Hypoglycaemia\") AND serious:1",
+          "vomiting": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Vomiting\") AND serious:1",
+          "dehydration_aki": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"OZEMPIC\") AND patient.reaction.reactionmeddrapt.exact:(\"Dehydration\" OR \"Acute kidney injury\") AND serious:1"
+        }
+      },
+      "wegovy_brand": {
+        "total": "patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\"",
+        "serious": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND serious:1",
+        "signals": {
+          "accidental_overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Accidental overdose\")",
+          "overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Overdose\")",
+          "incorrect_dose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Incorrect dose administered\")",
+          "underdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Underdose\")",
+          "product_quality": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Product quality issue\")",
+          "pancreatitis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Pancreatitis\" OR \"Pancreatitis acute\")",
+          "gastroparesis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Gastroparesis\" OR \"Impaired gastric emptying\")",
+          "suicidal_ideation": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Suicidal ideation\")",
+          "tachycardia_hr": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Heart rate increased\" OR \"Tachycardia\" OR \"Palpitations\" OR \"Sinus tachycardia\")",
+          "dysesthesia_skin": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Dysaesthesia\" OR \"Hyperaesthesia\" OR \"Allodynia\" OR \"Paraesthesia\" OR \"Skin burning sensation\")",
+          "naion_optic": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Ischaemic optic neuropathy\" OR \"Optic ischaemic neuropathy\" OR \"Non-arteritic anterior ischaemic optic neuropathy\" OR \"Blindness\")",
+          "hypoglycaemia": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Hypoglycaemia\")",
+          "vomiting": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Vomiting\")",
+          "dehydration_aki": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Dehydration\" OR \"Acute kidney injury\")"
+        },
+        "signals_serious": {
+          "accidental_overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Accidental overdose\") AND serious:1",
+          "overdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Overdose\") AND serious:1",
+          "incorrect_dose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Incorrect dose administered\") AND serious:1",
+          "underdose": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Underdose\") AND serious:1",
+          "product_quality": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Product quality issue\") AND serious:1",
+          "pancreatitis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Pancreatitis\" OR \"Pancreatitis acute\") AND serious:1",
+          "gastroparesis": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Gastroparesis\" OR \"Impaired gastric emptying\") AND serious:1",
+          "suicidal_ideation": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Suicidal ideation\") AND serious:1",
+          "tachycardia_hr": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Heart rate increased\" OR \"Tachycardia\" OR \"Palpitations\" OR \"Sinus tachycardia\") AND serious:1",
+          "dysesthesia_skin": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Dysaesthesia\" OR \"Hyperaesthesia\" OR \"Allodynia\" OR \"Paraesthesia\" OR \"Skin burning sensation\") AND serious:1",
+          "naion_optic": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Ischaemic optic neuropathy\" OR \"Optic ischaemic neuropathy\" OR \"Non-arteritic anterior ischaemic optic neuropathy\" OR \"Blindness\") AND serious:1",
+          "hypoglycaemia": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Hypoglycaemia\") AND serious:1",
+          "vomiting": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Vomiting\") AND serious:1",
+          "dehydration_aki": "(patient.drug.drugcharacterization:1 AND patient.drug.medicinalproduct:\"WEGOVY\") AND patient.reaction.reactionmeddrapt.exact:(\"Dehydration\" OR \"Acute kidney injury\") AND serious:1"
+        }
+      }
+    }
+  }
+}
